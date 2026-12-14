@@ -210,6 +210,76 @@ async def gemini_search(question: str) -> str:
     return json.dumps({"model": _chosen["model"], "result": text, "sources": src}, ensure_ascii=False)
 
 
+# ---------------- Stapel-Aufträge (laufen im Hintergrund, Abfrage per Status) ----------------
+import time
+import uuid
+
+JOBS = {}
+BATCH_CONCURRENCY = int(os.environ.get("BATCH_CONCURRENCY", "3"))
+
+
+async def _run_job(job):
+    sem = asyncio.Semaphore(BATCH_CONCURRENCY)
+
+    async def one(item):
+        async with sem:
+            if job["cancel"]:
+                return
+            prompt = (f"{job['instruction']}\n\n{item['prompt']}\n\n"
+                      "Antworte ausschließlich mit gültigem JSON, ohne Markdown-Codeblock.")
+            for attempt in range(3):
+                text, src = await _ask(prompt, False, job["search"])
+                if not text.startswith("Gemini-Fehler") or attempt == 2:
+                    break
+                await asyncio.sleep(20 * (attempt + 1))
+            t = text.strip()
+            if t.startswith("```"):
+                t = t.strip("`")
+                t = t[t.find("\n") + 1:] if "\n" in t else t
+            ok = not text.startswith("Gemini-Fehler")
+            job["results"][item["id"]] = {"ok": ok, "result": t,
+                                          "sources": [x.get("title") for x in src if x.get("title")][:5]}
+            job["done"] += 1
+
+    await asyncio.gather(*[one(it) for it in job["items"]])
+    job["finished"] = time.time()
+
+
+@mcp.tool()
+async def gemini_batch_start(items: list[dict], instruction: str, use_search: bool = True) -> str:
+    """Startet einen Stapel im Hintergrund. `items`: Liste von {"id": str, "prompt": str} (max. 500).
+    `instruction`: gemeinsame Anweisung vor jedem Prompt. Gibt eine Auftrags-ID zurück; Stand und Ergebnisse
+    mit gemini_batch_status abfragen."""
+    items = [{"id": str(i.get("id")), "prompt": str(i.get("prompt", ""))} for i in items if i.get("prompt")][:500]
+    if not items:
+        return "Fehler: keine Einträge."
+    jid = uuid.uuid4().hex[:8]
+    job = {"id": jid, "items": items, "instruction": instruction, "search": use_search, "results": {},
+           "done": 0, "total": len(items), "started": time.time(), "finished": None, "cancel": False}
+    JOBS[jid] = job
+    job["task"] = asyncio.get_running_loop().create_task(_run_job(job))
+    return json.dumps({"job": jid, "total": len(items)})
+
+
+@mcp.tool()
+async def gemini_batch_status(job: str, offset: int = 0, limit: int = 0, only_problems: bool = False) -> str:
+    """Stand eines Stapels. Mit `limit` > 0 werden Ergebnisse ab `offset` mitgeliefert. `only_problems`: nur
+    Ergebnisse, deren Antwort nicht "ok": true enthält oder die fehlgeschlagen sind."""
+    j = JOBS.get(job)
+    if not j:
+        return json.dumps({"error": "unbekannter Auftrag (Server neu gestartet?)"})
+    out = {"job": job, "done": j["done"], "total": j["total"], "finished": bool(j["finished"]),
+           "seconds": int((j["finished"] or time.time()) - j["started"]),
+           "failed": sum(1 for r in j["results"].values() if not r["ok"])}
+    if limit > 0:
+        res = list(j["results"].items())
+        if only_problems:
+            res = [(k, v) for k, v in res if not v["ok"] or '"ok": true' not in v["result"].replace('"ok":true', '"ok": true')]
+        out["count"] = len(res)
+        out["results"] = [{"id": k, **v} for k, v in res[offset:offset + limit]]
+    return json.dumps(out, ensure_ascii=False)
+
+
 @mcp.tool()
 async def gemini_models() -> str:
     """Listet die Gemini-Modelle, die dein Schlüssel nutzen darf, und das aktuell verwendete."""
