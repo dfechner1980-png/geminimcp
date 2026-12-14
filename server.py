@@ -57,48 +57,58 @@ def _sources(resp):
     return out
 
 
-_chosen = {"model": MODEL or None}
+_chosen = {"model": MODEL or None, "ranked": []}
 
 
 def _rank(name):
     """Bevorzugt aktuelle, stabile Flash-Modelle (kein lite/preview/image/tts/embedding)."""
-    n = name.lower()
-    bad = any(w in n for w in ("lite", "image", "tts", "audio", "embed", "live", "thinking", "exp", "learnlm", "gemma", "nano"))
     import re
+    n = name.lower()
+    bad = any(w in n for w in ("image", "tts", "audio", "embed", "live", "thinking", "exp", "learnlm", "gemma", "nano", "robotics", "computer"))
     m = re.search(r"gemini-(\d+(?:\.\d+)?)", n)
     ver = float(m.group(1)) if m else 0.0
-    return (not bad, "flash" in n, "preview" not in n, ver)
+    return (not bad, "flash" in n, "lite" not in n, "preview" not in n, ver)
 
 
-async def _pick_model():
+async def _ranked_models():
+    if _chosen["ranked"]:
+        return _chosen["ranked"]
     names = []
     async for m in await client.aio.models.list():
         acts = getattr(m, "supported_actions", None) or []
         if "generateContent" in acts and "gemini" in (m.name or ""):
             names.append(m.name.split("/", 1)[-1])
-    if not names:
-        raise RuntimeError("Für diesen Schlüssel ist kein Gemini-Modell verfügbar.")
     names.sort(key=_rank, reverse=True)
-    print(f"Modell gewählt: {names[0]} (verfügbar: {', '.join(names[:12])})", file=sys.stderr, flush=True)
-    return names[0]
+    _chosen["ranked"] = [n for n in names if _rank(n)[0]][:8]
+    print(f"Modell-Reihenfolge: {', '.join(_chosen['ranked'])}", file=sys.stderr, flush=True)
+    return _chosen["ranked"]
+
+
+TEMP = ("429", "RESOURCE_EXHAUSTED", "503", "UNAVAILABLE", "404", "NOT_FOUND", "overloaded")
 
 
 async def _ask(prompt, use_urls, use_search):
-    if not _chosen["model"]:
-        try:
-            _chosen["model"] = await _pick_model()
-        except Exception as e:
-            return f"Gemini-Fehler beim Modell-Abruf ({type(e).__name__}): {e}", []
+    """Probiert das gemerkte Modell, dann der Reihe nach weitere, bis eins antwortet."""
     try:
-        return await _ask_model(_chosen["model"], prompt, use_urls, use_search)
+        order = await _ranked_models() if not MODEL else [MODEL]
     except Exception as e:
-        if "NOT_FOUND" in str(e) or "404" in str(e):
-            try:
-                _chosen["model"] = await _pick_model()
-                return await _ask_model(_chosen["model"], prompt, use_urls, use_search)
-            except Exception as e2:
-                e = e2
-        return f"Gemini-Fehler ({type(e).__name__}): {e}", []
+        return f"Gemini-Fehler beim Modell-Abruf ({type(e).__name__}): {e}", []
+    if _chosen["model"] in order:
+        order = [_chosen["model"]] + [m for m in order if m != _chosen["model"]]
+    errors = []
+    for model in order:
+        try:
+            text, src = await _ask_model(model, prompt, use_urls, use_search)
+            if _chosen["model"] != model:
+                print(f"Modell gewählt: {model}", file=sys.stderr, flush=True)
+            _chosen["model"] = model
+            return text, src
+        except Exception as e:
+            msg = str(e)
+            errors.append(f"{model}: {msg[:160]}")
+            if not any(t in msg for t in TEMP):
+                break
+    return "Gemini-Fehler, alle Modelle versucht:\n" + "\n".join(errors), []
 
 
 async def _ask_model(model, prompt, use_urls, use_search):
