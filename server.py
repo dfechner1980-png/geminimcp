@@ -205,7 +205,16 @@ async def gemini_extract(urls: list[str], task: str, output_format: str = "json"
 
 @mcp.tool()
 async def gemini_search(question: str) -> str:
-    """Google-Suche über Gemini: beantwortet `question` mit aktuellen Webergebnissen und gibt die Quellen zurück."""
+    """Google-Suche über Gemini: beantwortet `question` mit aktuellen Webergebnissen und gibt die Quellen zurück.
+    Stapel-Zugang (für Clients mit alter Werkzeugliste): "#batch-start {json}" bzw. "#batch-status {json}"
+    mit denselben Feldern wie gemini_batch_start / gemini_batch_status."""
+    q = question.lstrip()
+    if q.startswith("#batch-start"):
+        a = json.loads(q[len("#batch-start"):].strip() or "{}")
+        return await gemini_batch_start(a.get("items", []), a.get("instruction", ""), a.get("use_search", True))
+    if q.startswith("#batch-status"):
+        a = json.loads(q[len("#batch-status"):].strip() or "{}")
+        return await gemini_batch_status(a.get("job", ""), a.get("offset", 0), a.get("limit", 0), a.get("only_problems", False))
     text, src = await _ask(question, False, True)
     return json.dumps({"model": _chosen["model"], "result": text, "sources": src}, ensure_ascii=False)
 
