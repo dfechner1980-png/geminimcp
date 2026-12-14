@@ -31,12 +31,41 @@ if not API_KEY or not TOKEN or len(TOKEN) < 24:
     print("GEMINI_API_KEY und MCP_TOKEN (mind. 24 Zeichen) müssen gesetzt sein.", file=sys.stderr)
     sys.exit(1)
 
-client = genai.Client(api_key=API_KEY)
+TIMEOUT_S = int(os.environ.get("GEMINI_TIMEOUT", "70"))
+client = genai.Client(api_key=API_KEY, http_options=types.HttpOptions(timeout=TIMEOUT_S * 1000))
 mcp = MCPServer(
     name="gemini-recherche",
     instructions="Recherche im Web über Google Gemini. Für Daten aus bestimmten Webseiten gemini_extract nutzen, "
                  "für offene Fragen gemini_search.",
 )
+
+
+import asyncio
+import html as _html
+import re as _re
+import urllib.request
+
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+PAGE_LIMIT = int(os.environ.get("PAGE_CHARS", "60000"))
+
+
+def _fetch_sync(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "de,en;q=0.8"})
+    with urllib.request.urlopen(req, timeout=15) as r:
+        raw = r.read(3_000_000).decode(r.headers.get_content_charset() or "utf-8", "replace")
+    raw = _re.sub(r"(?is)<(style|noscript|svg)[^>]*>.*?</\1>", " ", raw)
+    title = _re.search(r"(?is)<title[^>]*>(.*?)</title>", raw)
+    # Skripte behalten (viele Seiten wie Wowhead liefern ihre Daten als JSON im Skript), Tags entfernen
+    txt = _re.sub(r"(?s)<[^>]+>", " ", raw)
+    txt = _html.unescape(_re.sub(r"\s+", " ", txt)).strip()
+    return (title.group(1).strip() if title else url), txt[:PAGE_LIMIT]
+
+
+async def _fetch(url):
+    try:
+        return await asyncio.to_thread(_fetch_sync, url)
+    except Exception as e:
+        return url, f"[Seite nicht abrufbar: {type(e).__name__}: {e}]"
 
 
 def _sources(resp):
@@ -118,8 +147,15 @@ async def _ask_model(model, prompt, use_urls, use_search):
         tools.append(types.Tool(url_context=types.UrlContext()))
     if use_search:
         tools.append(types.Tool(google_search=types.GoogleSearch()))
-    resp = await client.aio.models.generate_content(
-        model=model, contents=prompt, config=types.GenerateContentConfig(tools=tools or None, temperature=0.1))
+    cfg = dict(tools=tools or None, temperature=0.1)
+    try:
+        resp = await client.aio.models.generate_content(
+            model=model, contents=prompt,
+            config=types.GenerateContentConfig(thinking_config=types.ThinkingConfig(thinking_level="LOW"), **cfg))
+    except Exception as e:
+        if "thinking" not in str(e).lower():
+            raise
+        resp = await client.aio.models.generate_content(model=model, contents=prompt, config=types.GenerateContentConfig(**cfg))
     return resp.text or "", _sources(resp)
 
 
@@ -133,9 +169,13 @@ async def gemini_extract(urls: list[str], task: str, output_format: str = "json"
         return "Fehler: keine gültigen URLs."
     fmt = ("Antworte ausschließlich mit gültigem JSON, ohne Markdown-Codeblock und ohne Erklärtext."
            if output_format == "json" else "Antworte knapp und sachlich.")
-    prompt = (f"Aufgabe: {task}\n\nWebseiten:\n" + "\n".join(urls) +
-              f"\n\nNutze nur Informationen von diesen Seiten. Fehlt etwas, setze null statt zu raten. {fmt}")
-    text, src = await _ask(prompt, True, allow_search)
+    pages = await asyncio.gather(*[_fetch(u) for u in urls])
+    body = "\n\n".join(f"=== Seite {i + 1}: {u}\nTitel: {t}\n{txt}" for i, (u, (t, txt)) in enumerate(zip(urls, pages)))
+    prompt = (f"Aufgabe: {task}\n\nNutze nur Informationen aus den folgenden Seiteninhalten"
+              + (" (und bei Bedarf Google-Suche)" if allow_search else "")
+              + f". Fehlt etwas, setze null statt zu raten. {fmt}\n\n{body}")
+    text, src = await _ask(prompt, False, allow_search)
+    src = [{"url": u, "title": t} for u, (t, _) in zip(urls, pages)] + src
     if output_format == "json":
         t = text.strip()
         if t.startswith("```"):
