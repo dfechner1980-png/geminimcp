@@ -23,7 +23,7 @@ from mcp.server.mcpserver import MCPServer
 from mcp.server.transport_security import TransportSecuritySettings
 
 API_KEY = os.environ.get("GEMINI_API_KEY", "")
-TOKEN = os.environ.get("MCP_TOKEN", "")
+TOKEN = os.environ.get("MCP_TOKEN", "").strip().strip('"').strip("'")
 MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-latest")
 PORT = int(os.environ.get("PORT", "8080"))
 
@@ -106,6 +106,12 @@ app = mcp.streamable_http_app(
 )
 
 
+async def _plain(send, status, body, extra=None):
+    await send({"type": "http.response.start", "status": status,
+                "headers": [(b"content-type", b"text/plain")] + (extra or [])})
+    await send({"type": "http.response.body", "body": body})
+
+
 class TokenGuard:
     """Lässt nur Anfragen mit dem richtigen Token durch (Header Authorization: Bearer … oder X-API-Key)."""
 
@@ -115,17 +121,23 @@ class TokenGuard:
     async def __call__(self, scope, receive, send):
         if scope["type"] == "http":
             h = {k.decode().lower(): v.decode() for k, v in scope.get("headers", [])}
-            if scope.get("path") == "/health":
-                await send({"type": "http.response.start", "status": 200, "headers": [(b"content-type", b"text/plain")]})
-                await send({"type": "http.response.body", "body": b"ok"})
+            path = scope.get("path", "")
+            if path == "/health":
+                await _plain(send, 200, b"ok")
                 return
-            given = h.get("x-api-key", "")
-            auth = h.get("authorization", "")
+            # OAuth-Erkennung: kein OAuth hier -> 404, damit der Client beim API-Schlüssel bleibt
+            if path.startswith("/.well-known/") or path == "/favicon.ico":
+                await _plain(send, 404, b"not found")
+                return
+            given = h.get("x-api-key", "").strip()
+            auth = h.get("authorization", "").strip()
             if auth.lower().startswith("bearer "):
                 given = auth[7:].strip()
-            if not secrets.compare_digest(given, TOKEN):
-                await send({"type": "http.response.start", "status": 401, "headers": [(b"content-type", b"text/plain")]})
-                await send({"type": "http.response.body", "body": b"unauthorized"})
+            if not given or not secrets.compare_digest(given.encode(), TOKEN.encode()):
+                why = "kein Token im Header" if not given else (
+                    f"falsches Token (Länge {len(given)} statt {len(TOKEN)})")
+                print(f"401 für {path}: {why}", file=sys.stderr, flush=True)
+                await _plain(send, 401, b"unauthorized", [(b"www-authenticate", b'Bearer realm="gemini-mcp"')])
                 return
         await self.inner(scope, receive, send)
 
