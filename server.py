@@ -119,21 +119,22 @@ async def _ranked_models():
 TEMP = ("429", "RESOURCE_EXHAUSTED", "503", "UNAVAILABLE", "404", "NOT_FOUND", "overloaded")
 
 
-async def _ask(prompt, use_urls, use_search):
+async def _ask(prompt, use_urls, use_search, models=None):
     """Probiert das gemerkte Modell, dann der Reihe nach weitere, bis eins antwortet."""
     try:
-        order = list(MODELS) if MODELS else await _ranked_models()
+        order = list(models) if models else (list(MODELS) if MODELS else await _ranked_models())
     except Exception as e:
         return f"Gemini-Fehler beim Modell-Abruf ({type(e).__name__}): {e}", []
-    if _chosen["model"] in order:
+    if not models and _chosen["model"] in order:
         order = [_chosen["model"]] + [m for m in order if m != _chosen["model"]]
     errors = []
     for model in order:
         try:
             text, src = await _ask_model(model, prompt, use_urls, use_search)
-            if _chosen["model"] != model:
-                print(f"Modell gewählt: {model}", file=sys.stderr, flush=True)
-            _chosen["model"] = model
+            if not models:
+                if _chosen["model"] != model:
+                    print(f"Modell gewählt: {model}", file=sys.stderr, flush=True)
+                _chosen["model"] = model
             return text, src
         except Exception as e:
             msg = str(e)
@@ -217,7 +218,8 @@ async def gemini_search(question: str) -> str:
             data = json.loads(raw)
             a["items"] = data.get("items", data) if isinstance(data, dict) else data
             a.setdefault("instruction", data.get("instruction", "") if isinstance(data, dict) else "")
-        return await gemini_batch_start(a.get("items", []), a.get("instruction", ""), a.get("use_search", True))
+        return await gemini_batch_start(a.get("items", []), a.get("instruction", ""), a.get("use_search", True),
+                                        a.get("models"), a.get("concurrency", 0))
     if q.startswith("#batch-status"):
         a = json.loads(q[len("#batch-status"):].strip() or "{}")
         return await gemini_batch_status(a.get("job", ""), a.get("offset", 0), a.get("limit", 0), a.get("only_problems", False))
@@ -234,7 +236,7 @@ BATCH_CONCURRENCY = int(os.environ.get("BATCH_CONCURRENCY", "3"))
 
 
 async def _run_job(job):
-    sem = asyncio.Semaphore(BATCH_CONCURRENCY)
+    sem = asyncio.Semaphore(job.get("concurrency") or BATCH_CONCURRENCY)
 
     async def one(item):
         async with sem:
@@ -243,7 +245,7 @@ async def _run_job(job):
             prompt = (f"{job['instruction']}\n\n{item['prompt']}\n\n"
                       "Antworte ausschließlich mit gültigem JSON, ohne Markdown-Codeblock.")
             for attempt in range(3):
-                text, src = await _ask(prompt, False, job["search"])
+                text, src = await _ask(prompt, False, job["search"], job.get("models"))
                 if not text.startswith("Gemini-Fehler") or attempt == 2:
                     break
                 await asyncio.sleep(20 * (attempt + 1))
@@ -253,7 +255,7 @@ async def _run_job(job):
                 t = t[t.find("\n") + 1:] if "\n" in t else t
             ok = not text.startswith("Gemini-Fehler")
             job["results"][item["id"]] = {"ok": ok, "result": t,
-                                          "sources": [x.get("title") for x in src if x.get("title")][:5]}
+                                          "sources": [x.get("title") or x.get("url") for x in src][:5]}
             job["done"] += 1
 
     await asyncio.gather(*[one(it) for it in job["items"]])
@@ -261,7 +263,8 @@ async def _run_job(job):
 
 
 @mcp.tool()
-async def gemini_batch_start(items: list[dict], instruction: str, use_search: bool = True) -> str:
+async def gemini_batch_start(items: list[dict], instruction: str, use_search: bool = True,
+                             models: list[str] | None = None, concurrency: int = 0) -> str:
     """Startet einen Stapel im Hintergrund. `items`: Liste von {"id": str, "prompt": str} (max. 500).
     `instruction`: gemeinsame Anweisung vor jedem Prompt. Gibt eine Auftrags-ID zurück; Stand und Ergebnisse
     mit gemini_batch_status abfragen."""
@@ -270,7 +273,8 @@ async def gemini_batch_start(items: list[dict], instruction: str, use_search: bo
         return "Fehler: keine Einträge."
     jid = uuid.uuid4().hex[:8]
     job = {"id": jid, "items": items, "instruction": instruction, "search": use_search, "results": {},
-           "done": 0, "total": len(items), "started": time.time(), "finished": None, "cancel": False}
+           "done": 0, "total": len(items), "started": time.time(), "finished": None, "cancel": False,
+           "models": [m for m in (models or []) if m] or None, "concurrency": max(0, min(int(concurrency or 0), 10))}
     JOBS[jid] = job
     job["task"] = asyncio.get_running_loop().create_task(_run_job(job))
     return json.dumps({"job": jid, "total": len(items)})
@@ -285,7 +289,9 @@ async def gemini_batch_status(job: str, offset: int = 0, limit: int = 0, only_pr
         return json.dumps({"error": "unbekannter Auftrag (Server neu gestartet?)"})
     out = {"job": job, "done": j["done"], "total": j["total"], "finished": bool(j["finished"]),
            "seconds": int((j["finished"] or time.time()) - j["started"]),
-           "failed": sum(1 for r in j["results"].values() if not r["ok"])}
+           "failed": sum(1 for r in j["results"].values() if not r["ok"]),
+           "with_sources": sum(1 for r in j["results"].values() if r["sources"]),
+           "models": j.get("models") or MODELS or "auto"}
     if limit > 0:
         res = list(j["results"].items())
         if only_problems:
