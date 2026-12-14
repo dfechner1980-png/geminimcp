@@ -47,7 +47,7 @@ Prüfen: `curl http://localhost:8765/health` → `ok`.
 *(Mit dem Plugin „Docker Compose Manager“ geht es auch über `docker-compose.yml`; dort Schlüssel,
 Token und ggf. den Port 8080 → 8765 anpassen.)*
 
-Optional: `-e GEMINI_MODEL="…"`, falls du ein bestimmtes Gemini-Modell willst (Standard: `gemini-flash-latest`).
+Optional: `-e GEMINI_MODEL="…"` für ein festes Modell. Ohne Angabe wählt der Server selbst das beste verfügbare Flash-Modell (Werkzeug `gemini_models` zeigt die Auswahl).
 
 ## 3. Von außen erreichbar machen (ohne Portfreigabe)
 

@@ -8,7 +8,7 @@ Werkzeuge:
 Umgebung:
   GEMINI_API_KEY  (Pflicht)  Schlüssel aus Google AI Studio
   MCP_TOKEN       (Pflicht)  geheimes Token; Claude schickt es als "Authorization: Bearer <Token>"
-  GEMINI_MODEL    (optional) Standard: gemini-flash-latest
+  GEMINI_MODEL    (optional) fester Modellname; leer = bestes verfügbares Flash-Modell automatisch
   PORT            (optional) Standard: 8080
 """
 import json
@@ -24,7 +24,7 @@ from mcp.server.transport_security import TransportSecuritySettings
 
 API_KEY = os.environ.get("GEMINI_API_KEY", "")
 TOKEN = os.environ.get("MCP_TOKEN", "").strip().strip('"').strip("'")
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-latest")
+MODEL = os.environ.get("GEMINI_MODEL", "").strip()
 PORT = int(os.environ.get("PORT", "8080"))
 
 if not API_KEY or not TOKEN or len(TOKEN) < 24:
@@ -57,17 +57,58 @@ def _sources(resp):
     return out
 
 
+_chosen = {"model": MODEL or None}
+
+
+def _rank(name):
+    """Bevorzugt aktuelle, stabile Flash-Modelle (kein lite/preview/image/tts/embedding)."""
+    n = name.lower()
+    bad = any(w in n for w in ("lite", "image", "tts", "audio", "embed", "live", "thinking", "exp", "learnlm", "gemma", "nano"))
+    import re
+    m = re.search(r"gemini-(\d+(?:\.\d+)?)", n)
+    ver = float(m.group(1)) if m else 0.0
+    return (not bad, "flash" in n, "preview" not in n, ver)
+
+
+async def _pick_model():
+    names = []
+    async for m in await client.aio.models.list():
+        acts = getattr(m, "supported_actions", None) or []
+        if "generateContent" in acts and "gemini" in (m.name or ""):
+            names.append(m.name.split("/", 1)[-1])
+    if not names:
+        raise RuntimeError("Für diesen Schlüssel ist kein Gemini-Modell verfügbar.")
+    names.sort(key=_rank, reverse=True)
+    print(f"Modell gewählt: {names[0]} (verfügbar: {', '.join(names[:12])})", file=sys.stderr, flush=True)
+    return names[0]
+
+
 async def _ask(prompt, use_urls, use_search):
+    if not _chosen["model"]:
+        try:
+            _chosen["model"] = await _pick_model()
+        except Exception as e:
+            return f"Gemini-Fehler beim Modell-Abruf ({type(e).__name__}): {e}", []
+    try:
+        return await _ask_model(_chosen["model"], prompt, use_urls, use_search)
+    except Exception as e:
+        if "NOT_FOUND" in str(e) or "404" in str(e):
+            try:
+                _chosen["model"] = await _pick_model()
+                return await _ask_model(_chosen["model"], prompt, use_urls, use_search)
+            except Exception as e2:
+                e = e2
+        return f"Gemini-Fehler ({type(e).__name__}): {e}", []
+
+
+async def _ask_model(model, prompt, use_urls, use_search):
     tools = []
     if use_urls:
         tools.append(types.Tool(url_context=types.UrlContext()))
     if use_search:
         tools.append(types.Tool(google_search=types.GoogleSearch()))
-    try:
-        resp = await client.aio.models.generate_content(
-            model=MODEL, contents=prompt, config=types.GenerateContentConfig(tools=tools or None, temperature=0.1))
-    except Exception as e:  # Fehler an Claude weitergeben statt nur "Error executing tool"
-        return f"Gemini-Fehler ({type(e).__name__}): {e}", []
+    resp = await client.aio.models.generate_content(
+        model=model, contents=prompt, config=types.GenerateContentConfig(tools=tools or None, temperature=0.1))
     return resp.text or "", _sources(resp)
 
 
@@ -90,14 +131,27 @@ async def gemini_extract(urls: list[str], task: str, output_format: str = "json"
             t = t.strip("`")
             t = t[t.find("\n") + 1:] if "\n" in t else t
         text = t
-    return json.dumps({"model": MODEL, "result": text, "sources": src}, ensure_ascii=False)
+    return json.dumps({"model": _chosen["model"], "result": text, "sources": src}, ensure_ascii=False)
 
 
 @mcp.tool()
 async def gemini_search(question: str) -> str:
     """Google-Suche über Gemini: beantwortet `question` mit aktuellen Webergebnissen und gibt die Quellen zurück."""
     text, src = await _ask(question, False, True)
-    return json.dumps({"model": MODEL, "result": text, "sources": src}, ensure_ascii=False)
+    return json.dumps({"model": _chosen["model"], "result": text, "sources": src}, ensure_ascii=False)
+
+
+@mcp.tool()
+async def gemini_models() -> str:
+    """Listet die Gemini-Modelle, die dein Schlüssel nutzen darf, und das aktuell verwendete."""
+    names = []
+    try:
+        async for m in await client.aio.models.list():
+            if "generateContent" in (getattr(m, "supported_actions", None) or []):
+                names.append(m.name.split("/", 1)[-1])
+    except Exception as e:
+        return f"Fehler: {e}"
+    return json.dumps({"in_use": _chosen["model"], "available": sorted(names, key=_rank, reverse=True)}, ensure_ascii=False)
 
 
 app = mcp.streamable_http_app(

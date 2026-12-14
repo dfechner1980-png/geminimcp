@@ -9,4 +9,4 @@ services:
     environment:
       GEMINI_API_KEY: "HIER_DEIN_GEMINI_SCHLUESSEL"
       MCP_TOKEN: "HIER_EIN_LANGES_ZUFALLSTOKEN"
-      GEMINI_MODEL: "gemini-flash-latest"
+      GEMINI_MODEL: ""   # leer = automatisch
