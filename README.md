@@ -47,7 +47,10 @@ Prüfen: `curl http://localhost:8765/health` → `ok`.
 *(Mit dem Plugin „Docker Compose Manager“ geht es auch über `docker-compose.yml`; dort Schlüssel,
 Token und ggf. den Port 8080 → 8765 anpassen.)*
 
-Optional: `-e GEMINI_MODEL="…"` für ein festes Modell. Ohne Angabe wählt der Server selbst ein Modell der neuesten Generation (bei Kontingentfehlern das nächste) (Werkzeug `gemini_models` zeigt die Auswahl).
+Empfohlen: `-e GEMINI_MODEL="…"` mit den Modellen, für die dein Schlüssel Kontingent hat (AI Studio → Rate limit),
+als kommagetrennte Liste in Wunschreihenfolge, z. B. `gemini-3.5-flash-lite,gemini-3.8-flash,gemini-3.6-flash,gemini-4-hydrogen`.
+Ist ein Modell überlastet oder sein Kontingent erschöpft, nimmt der Server das nächste. Ohne Angabe wählt er selbst
+(Werkzeug `gemini_models` zeigt, was dein Schlüssel kennt).
 
 ## 3. Von außen erreichbar machen (ohne Portfreigabe)
 

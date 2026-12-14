@@ -8,7 +8,7 @@ Werkzeuge:
 Umgebung:
   GEMINI_API_KEY  (Pflicht)  Schlüssel aus Google AI Studio
   MCP_TOKEN       (Pflicht)  geheimes Token; Claude schickt es als "Authorization: Bearer <Token>"
-  GEMINI_MODEL    (optional) fester Modellname; leer = bestes verfügbares Flash-Modell automatisch
+  GEMINI_MODEL    (optional) Modell oder kommagetrennte Liste in Wunschreihenfolge; leer = automatisch
   PORT            (optional) Standard: 8080
 """
 import json
@@ -24,7 +24,9 @@ from mcp.server.transport_security import TransportSecuritySettings
 
 API_KEY = os.environ.get("GEMINI_API_KEY", "")
 TOKEN = os.environ.get("MCP_TOKEN", "").strip().strip('"').strip("'")
-MODEL = os.environ.get("GEMINI_MODEL", "").strip()
+# ein Modell oder eine Liste in Wunschreihenfolge, z. B. "gemini-3.5-flash-lite,gemini-3.8-flash"
+MODELS = [m.strip() for m in os.environ.get("GEMINI_MODEL", "").split(",") if m.strip()]
+MODEL = MODELS[0] if MODELS else ""
 PORT = int(os.environ.get("PORT", "8080"))
 
 if not API_KEY or not TOKEN or len(TOKEN) < 24:
@@ -120,7 +122,7 @@ TEMP = ("429", "RESOURCE_EXHAUSTED", "503", "UNAVAILABLE", "404", "NOT_FOUND", "
 async def _ask(prompt, use_urls, use_search):
     """Probiert das gemerkte Modell, dann der Reihe nach weitere, bis eins antwortet."""
     try:
-        order = await _ranked_models() if not MODEL else [MODEL]
+        order = list(MODELS) if MODELS else await _ranked_models()
     except Exception as e:
         return f"Gemini-Fehler beim Modell-Abruf ({type(e).__name__}): {e}", []
     if _chosen["model"] in order:
