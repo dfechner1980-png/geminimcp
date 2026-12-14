@@ -61,13 +61,14 @@ _chosen = {"model": MODEL or None, "ranked": []}
 
 
 def _rank(name):
-    """Bevorzugt aktuelle, stabile Flash-Modelle (kein lite/preview/image/tts/embedding)."""
+    """Bevorzugt die neueste Generation, stabile Modelle (kein lite/preview/image/tts/embedding)."""
     import re
     n = name.lower()
     bad = any(w in n for w in ("image", "tts", "audio", "embed", "live", "thinking", "exp", "learnlm", "gemma", "nano", "robotics", "computer"))
     m = re.search(r"gemini-(\d+(?:\.\d+)?)", n)
     ver = float(m.group(1)) if m else 0.0
-    return (not bad, "flash" in n, "lite" not in n, "preview" not in n, ver)
+    # neueste Generation zuerst (z. B. gemini-4-…), innerhalb einer Generation flash vor pro, lite zuletzt
+    return (not bad, int(ver), "lite" not in n, "preview" not in n, "flash" in n or "pro" not in n, ver)
 
 
 async def _ranked_models():
@@ -79,7 +80,7 @@ async def _ranked_models():
         if "generateContent" in acts and "gemini" in (m.name or ""):
             names.append(m.name.split("/", 1)[-1])
     names.sort(key=_rank, reverse=True)
-    _chosen["ranked"] = [n for n in names if _rank(n)[0]][:8]
+    _chosen["ranked"] = [n for n in names if _rank(n)[0]][:6]
     print(f"Modell-Reihenfolge: {', '.join(_chosen['ranked'])}", file=sys.stderr, flush=True)
     return _chosen["ranked"]
 
