@@ -1,0 +1,1477 @@
+{
+"instruction": "Suche diese Quest aus World of Warcraft (WoW Forever bzw. Classic/Season of Discovery) mit Google, z. B. auf Wowhead, wowforever.gg oder Wikis. Finde heraus: Wer bzw. was startet die Quest (NPC, Objekt oder Gegenstand), in welcher Zone, mit Kartenkoordinaten; bei welchem NPC wird sie abgegeben, Zone und Koordinaten. Antworte nur mit JSON: {\"start\": {\"typ\": \"NPC|Objekt|Gegenstand\", \"name\": \"…\", \"zone\": \"…\", \"x\": …, \"y\": …}, \"abgabe\": {\"name\": \"…\", \"zone\": \"…\", \"x\": …, \"y\": …}, \"gefunden\": true|false}. Unbekannte Werte als null, nichts erfinden.",
+"items": [
+{
+"id": "1062",
+"prompt": "Quest-ID 1062: \"Goblin Invaders\" (Horde, Questlevel 19)"
+},
+{
+"id": "1068",
+"prompt": "Quest-ID 1068: \"Shredding Machines\" (Horde, Questlevel 23)"
+},
+{
+"id": "1069",
+"prompt": "Quest-ID 1069: \"Deepmoss Spider Eggs\" (Horde, Questlevel 20)"
+},
+{
+"id": "1093",
+"prompt": "Quest-ID 1093: \"Super Reaper 6000\" (Horde, Questlevel 21)"
+},
+{
+"id": "1094",
+"prompt": "Quest-ID 1094: \"Further Instructions\" (Horde, Questlevel 21)"
+},
+{
+"id": "1095",
+"prompt": "Quest-ID 1095: \"Further Instructions\" (Horde, Questlevel 27)"
+},
+{
+"id": "1483",
+"prompt": "Quest-ID 1483: \"Ziz Fizziks\" (Horde, Questlevel 21)"
+},
+{
+"id": "6461",
+"prompt": "Quest-ID 6461: \"Blood Feeders\" (Horde, Questlevel 19)"
+},
+{
+"id": "843",
+"prompt": "Quest-ID 843: \"Gann's Reclamation\" (Horde, Questlevel 23)"
+},
+{
+"id": "846",
+"prompt": "Quest-ID 846: \"Revenge of Gann\" (Horde, Questlevel 26)"
+},
+{
+"id": "849",
+"prompt": "Quest-ID 849: \"Revenge of Gann\" (Horde, Questlevel 26)"
+},
+{
+"id": "868",
+"prompt": "Quest-ID 868: \"Egg Hunt\" (Horde, Questlevel 22)"
+},
+{
+"id": "878",
+"prompt": "Quest-ID 878: \"Tribes at War\" (Horde, Questlevel 21)"
+},
+{
+"id": "879",
+"prompt": "Quest-ID 879: \"Betrayal from Within\" (Horde, Questlevel 25)"
+},
+{
+"id": "893",
+"prompt": "Quest-ID 893: \"Weapons of Choice\" (Horde, Questlevel 24)"
+},
+{
+"id": "899",
+"prompt": "Quest-ID 899: \"Consumed by Hatred\" (Horde, Questlevel 20)"
+},
+{
+"id": "906",
+"prompt": "Quest-ID 906: \"Betrayal from Within\" (Horde, Questlevel 25)"
+},
+{
+"id": "5052",
+"prompt": "Quest-ID 5052: \"Blood Shards of Agamaggan\" (Horde, Questlevel 21)"
+},
+{
+"id": "98093",
+"prompt": "Quest-ID 98093: \"Field to Clear\" (Horde, Questlevel 23)"
+},
+{
+"id": "1087",
+"prompt": "Quest-ID 1087: \"Cenarius' Legacy\" (Horde, Questlevel 25)"
+},
+{
+"id": "1096",
+"prompt": "Quest-ID 1096: \"Gerenzo Wrenchwhistle\" (Horde, Questlevel 27)"
+},
+{
+"id": "6282",
+"prompt": "Quest-ID 6282: \"Harpies Threaten\" (Horde, Questlevel 26)"
+},
+{
+"id": "6301",
+"prompt": "Quest-ID 6301: \"Cycle of Rebirth\" (Horde, Questlevel 23)"
+},
+{
+"id": "6381",
+"prompt": "Quest-ID 6381: \"New Life\" (Horde, Questlevel 25)"
+},
+{
+"id": "6393",
+"prompt": "Quest-ID 6393: \"Elemental War\" (Horde, Questlevel 25)"
+},
+{
+"id": "86576",
+"prompt": "Quest-ID 86576: \"Bloodfury Trinkets\" (Horde, Questlevel 26)"
+},
+{
+"id": "25",
+"prompt": "Quest-ID 25: \"Stonetalon Standstill\" (Horde, Questlevel 25)"
+},
+{
+"id": "6441",
+"prompt": "Quest-ID 6441: \"Satyr Horns\" (Horde, Questlevel 26)"
+},
+{
+"id": "6503",
+"prompt": "Quest-ID 6503: \"Ashenvale Outrunners\" (Horde, Questlevel 24)"
+},
+{
+"id": "6541",
+"prompt": "Quest-ID 6541: \"Report to Kadrak\" (Horde, Questlevel 19)"
+},
+{
+"id": "6542",
+"prompt": "Quest-ID 6542: \"Report to Kadrak\" (Horde, Questlevel 19)"
+},
+{
+"id": "857",
+"prompt": "Quest-ID 857: \"The Tear of the Moons\" (Horde, Questlevel 30)"
+},
+{
+"id": "1149",
+"prompt": "Quest-ID 1149: \"Test of Faith\" (Horde, Questlevel 26)"
+},
+{
+"id": "4542",
+"prompt": "Quest-ID 4542: \"Message to Freewind Post\" (Horde, Questlevel 25)"
+},
+{
+"id": "4767",
+"prompt": "Quest-ID 4767: \"Wind Rider\" (Horde, Questlevel 29)"
+},
+{
+"id": "4770",
+"prompt": "Quest-ID 4770: \"Homeward Bound\" (Horde, Questlevel 29)"
+},
+{
+"id": "4821",
+"prompt": "Quest-ID 4821: \"Alien Egg\" (Horde, Questlevel 26)"
+},
+{
+"id": "4841",
+"prompt": "Quest-ID 4841: \"Pacify the Centaur\" (Horde, Questlevel 25)"
+},
+{
+"id": "4865",
+"prompt": "Quest-ID 4865: \"Serpent Wild\" (Horde, Questlevel 26)"
+},
+{
+"id": "4904",
+"prompt": "Quest-ID 4904: \"Free at Last\" (Horde, Questlevel 29)"
+},
+{
+"id": "5064",
+"prompt": "Quest-ID 5064: \"Grimtotem Spying\" (Horde, Questlevel 28)"
+},
+{
+"id": "5147",
+"prompt": "Quest-ID 5147: \"WANTED: Arnak Grimtotem\" (Horde, Questlevel 29)"
+},
+{
+"id": "98069",
+"prompt": "Quest-ID 98069: \"Stolen Freewind Supplies\" (Horde, Questlevel 30)"
+},
+{
+"id": "98070",
+"prompt": "Quest-ID 98070: \"Stop the Screeching\" (Horde, Questlevel 30)"
+},
+{
+"id": "1104",
+"prompt": "Quest-ID 1104: \"Salt Flat Venom\" (Horde, Questlevel 30)"
+},
+{
+"id": "1105",
+"prompt": "Quest-ID 1105: \"Hardened Shells\" (Horde, Questlevel 30)"
+},
+{
+"id": "1110",
+"prompt": "Quest-ID 1110: \"Rocket Car Parts\" (Horde, Questlevel 31)"
+},
+{
+"id": "1175",
+"prompt": "Quest-ID 1175: \"A Bump in the Road\" (Horde, Questlevel 33)"
+},
+{
+"id": "1176",
+"prompt": "Quest-ID 1176: \"Load Lightening\" (Horde, Questlevel 30)"
+},
+{
+"id": "1178",
+"prompt": "Quest-ID 1178: \"Goblin Sponsorship\" (Horde, Questlevel 37)"
+},
+{
+"id": "1180",
+"prompt": "Quest-ID 1180: \"Goblin Sponsorship\" (Horde, Questlevel 37)"
+},
+{
+"id": "5762",
+"prompt": "Quest-ID 5762: \"Hemet Nesingwary\" (Horde, Questlevel 31)"
+},
+{
+"id": "501",
+"prompt": "Quest-ID 501: \"Elixir of Pain\" (Horde, Questlevel 24)"
+},
+{
+"id": "509",
+"prompt": "Quest-ID 509: \"Elixir of Agony\" (Horde, Questlevel 28)"
+},
+{
+"id": "527",
+"prompt": "Quest-ID 527: \"Battle of Hillsbrad\" (Horde, Questlevel 24)"
+},
+{
+"id": "528",
+"prompt": "Quest-ID 528: \"Battle of Hillsbrad\" (Horde, Questlevel 25)"
+},
+{
+"id": "529",
+"prompt": "Quest-ID 529: \"Battle of Hillsbrad\" (Horde, Questlevel 26)"
+},
+{
+"id": "544",
+"prompt": "Quest-ID 544: \"Prison Break In\" (Horde, Questlevel 33)"
+},
+{
+"id": "552",
+"prompt": "Quest-ID 552: \"Helcular's Revenge\" (Horde, Questlevel 33)"
+},
+{
+"id": "556",
+"prompt": "Quest-ID 556: \"Stone Tokens\" (Horde, Questlevel 33)"
+},
+{
+"id": "557",
+"prompt": "Quest-ID 557: \"Bracers of Binding\" (Horde, Questlevel 33)"
+},
+{
+"id": "567",
+"prompt": "Quest-ID 567: \"Dangerous!\" (Horde, Questlevel 28)"
+},
+{
+"id": "676",
+"prompt": "Quest-ID 676: \"The Hammer May Fall\" (Horde, Questlevel 32)"
+},
+{
+"id": "1431",
+"prompt": "Quest-ID 1431: \"Alliance Relations\" (Horde, Questlevel 30)"
+},
+{
+"id": "79948",
+"prompt": "Quest-ID 79948: \"Defensive Magics 101\" (Horde, Questlevel 35)"
+},
+{
+"id": "79949",
+"prompt": "Quest-ID 79949: \"A Web of Lies: Debunking Myths and Legends\" (Horde, Questlevel 35)"
+},
+{
+"id": "93680",
+"prompt": "Quest-ID 93680: \"Key to the City\" (Horde, Questlevel 33)"
+},
+{
+"id": "96986",
+"prompt": "Quest-ID 96986: \"The Grave Knight\" (Horde, Questlevel 33)"
+},
+{
+"id": "655",
+"prompt": "Quest-ID 655: \"Hammerfall\" (Horde, Questlevel 34)"
+},
+{
+"id": "671",
+"prompt": "Quest-ID 671: \"Foul Magics\" (Horde, Questlevel 33)"
+},
+{
+"id": "672",
+"prompt": "Quest-ID 672: \"Raising Spirits\" (Horde, Questlevel 34)"
+},
+{
+"id": "674",
+"prompt": "Quest-ID 674: \"Raising Spirits\" (Horde, Questlevel 34)"
+},
+{
+"id": "675",
+"prompt": "Quest-ID 675: \"Raising Spirits\" (Horde, Questlevel 34)"
+},
+{
+"id": "677",
+"prompt": "Quest-ID 677: \"Call to Arms\" (Horde, Questlevel 32)"
+},
+{
+"id": "701",
+"prompt": "Quest-ID 701: \"Guile of the Raptor\" (Horde, Questlevel 37)"
+},
+{
+"id": "702",
+"prompt": "Quest-ID 702: \"Guile of the Raptor\" (Horde, Questlevel 37)"
+},
+{
+"id": "847",
+"prompt": "Quest-ID 847: \"Guile of the Raptor\" (Horde, Questlevel 37)"
+},
+{
+"id": "97539",
+"prompt": "Quest-ID 97539: \"Silky Sutures\" (Horde, Questlevel 36)"
+},
+{
+"id": "185",
+"prompt": "Quest-ID 185: \"Tiger Mastery\" (Horde, Questlevel 31)"
+},
+{
+"id": "186",
+"prompt": "Quest-ID 186: \"Tiger Mastery\" (Horde, Questlevel 33)"
+},
+{
+"id": "187",
+"prompt": "Quest-ID 187: \"Tiger Mastery\" (Horde, Questlevel 35)"
+},
+{
+"id": "189",
+"prompt": "Quest-ID 189: \"Bloodscalp Ears\" (Horde, Questlevel 35)"
+},
+{
+"id": "190",
+"prompt": "Quest-ID 190: \"Panther Mastery\" (Horde, Questlevel 31)"
+},
+{
+"id": "191",
+"prompt": "Quest-ID 191: \"Panther Mastery\" (Horde, Questlevel 33)"
+},
+{
+"id": "194",
+"prompt": "Quest-ID 194: \"Raptor Mastery\" (Horde, Questlevel 34)"
+},
+{
+"id": "195",
+"prompt": "Quest-ID 195: \"Raptor Mastery\" (Horde, Questlevel 36)"
+},
+{
+"id": "201",
+"prompt": "Quest-ID 201: \"Investigate the Camp\" (Horde, Questlevel 32)"
+},
+{
+"id": "213",
+"prompt": "Quest-ID 213: \"Hostile Takeover\" (Horde, Questlevel 36)"
+},
+{
+"id": "568",
+"prompt": "Quest-ID 568: \"The Defense of Grom'gol\" (Horde, Questlevel 36)"
+},
+{
+"id": "569",
+"prompt": "Quest-ID 569: \"The Defense of Grom'gol\" (Horde, Questlevel 37)"
+},
+{
+"id": "575",
+"prompt": "Quest-ID 575: \"Supply and Demand\" (Horde, Questlevel 31)"
+},
+{
+"id": "581",
+"prompt": "Quest-ID 581: \"Hunt for Yenniku\" (Horde, Questlevel 34)"
+},
+{
+"id": "582",
+"prompt": "Quest-ID 582: \"Headhunting\" (Horde, Questlevel 37)"
+},
+{
+"id": "583",
+"prompt": "Quest-ID 583: \"Welcome to the Jungle\" (Horde, Questlevel 30)"
+},
+{
+"id": "596",
+"prompt": "Quest-ID 596: \"Bloody Bone Necklaces\" (Horde, Questlevel 37)"
+},
+{
+"id": "605",
+"prompt": "Quest-ID 605: \"Singing Blue Shards\" (Horde, Questlevel 35)"
+},
+{
+"id": "629",
+"prompt": "Quest-ID 629: \"The Vile Reef\" (Horde, Questlevel 37)"
+},
+{
+"id": "97328",
+"prompt": "Quest-ID 97328: \"Anything of Value\" (Horde, Questlevel 35)"
+},
+{
+"id": "97329",
+"prompt": "Quest-ID 97329: \"Where's the Key?\" (Horde, Questlevel 35)"
+},
+{
+"id": "97453",
+"prompt": "Quest-ID 97453: \"Weed Whacked\" (Horde, Questlevel 38)"
+},
+{
+"id": "570",
+"prompt": "Quest-ID 570: \"Mok'thardin's Enchantment\" (Horde, Questlevel 38)"
+},
+{
+"id": "577",
+"prompt": "Quest-ID 577: \"Some Assembly Required\" (Horde, Questlevel 36)"
+},
+{
+"id": "93786",
+"prompt": "Quest-ID 93786: \"A Message in Blood\" (Horde, Questlevel 36)"
+},
+{
+"id": "93787",
+"prompt": "Quest-ID 93787: \"Food for the Taking\" (Horde, Questlevel 36)"
+},
+{
+"id": "93788",
+"prompt": "Quest-ID 93788: \"Borrowed Blades\" (Horde, Questlevel 38)"
+},
+{
+"id": "93976",
+"prompt": "Quest-ID 93976: \"The Goblin Trader\" (Horde, Questlevel 36)"
+},
+{
+"id": "94480",
+"prompt": "Quest-ID 94480: \"A Gift From Our Enemies\" (Horde, Questlevel 36)"
+},
+{
+"id": "94481",
+"prompt": "Quest-ID 94481: \"A Serving of Strength\" (Horde, Questlevel 38)"
+},
+{
+"id": "94483",
+"prompt": "Quest-ID 94483: \"Show Them How It's Done\" (Horde, Questlevel 39)"
+},
+{
+"id": "94532",
+"prompt": "Quest-ID 94532: \"Gnoll Infestation\" (Horde, Questlevel 38)"
+},
+{
+"id": "94535",
+"prompt": "Quest-ID 94535: \"Bristle Hills Bandits\" (Horde, Questlevel 38)"
+},
+{
+"id": "94961",
+"prompt": "Quest-ID 94961: \"Biting the Hand\" (Horde, Questlevel 40)"
+},
+{
+"id": "95062",
+"prompt": "Quest-ID 95062: \"Frazzlespark's Crate\" (Horde, Questlevel 36)"
+},
+{
+"id": "95121",
+"prompt": "Quest-ID 95121: \"A Taste of the Sea\" (Horde, Questlevel 40)"
+},
+{
+"id": "95141",
+"prompt": "Quest-ID 95141: \"Report to Rog'mar\" (Horde, Questlevel 38)"
+},
+{
+"id": "95144",
+"prompt": "Quest-ID 95144: \"Overseas Delivery\" (Horde, Questlevel 38)"
+},
+{
+"id": "95951",
+"prompt": "Quest-ID 95951: \"Fetch 'n' Fletch\" (Horde, Questlevel 38)"
+},
+{
+"id": "95955",
+"prompt": "Quest-ID 95955: \"Stick 'Em\" (Horde, Questlevel 39)"
+},
+{
+"id": "96103",
+"prompt": "Quest-ID 96103: \"A Feast for Buzzards\" (Horde, Questlevel 38)"
+},
+{
+"id": "96104",
+"prompt": "Quest-ID 96104: \"Song of the Strider\" (Horde, Questlevel 39)"
+},
+{
+"id": "96107",
+"prompt": "Quest-ID 96107: \"Feathers for Fletching\" (Horde, Questlevel 40)"
+},
+{
+"id": "96108",
+"prompt": "Quest-ID 96108: \"Poison Tips\" (Horde, Questlevel 40)"
+},
+{
+"id": "96109",
+"prompt": "Quest-ID 96109: \"A Hunter's Quiver\" (Horde, Questlevel 40)"
+},
+{
+"id": "94556",
+"prompt": "Quest-ID 94556: \"Jom-jom's Escape\" (Horde, Questlevel 42)"
+},
+{
+"id": "94672",
+"prompt": "Quest-ID 94672: \"Encroaching Twilight\" (Horde, Questlevel 41)"
+},
+{
+"id": "94680",
+"prompt": "Quest-ID 94680: \"Twilight Missives\" (Horde, Questlevel 41)"
+},
+{
+"id": "94727",
+"prompt": "Quest-ID 94727: \"Digging for Answers\" (Horde, Questlevel 40)"
+},
+{
+"id": "95118",
+"prompt": "Quest-ID 95118: \"Saltwater Savages\" (Horde, Questlevel 41)"
+},
+{
+"id": "95162",
+"prompt": "Quest-ID 95162: \"Paletusk Harvesting\" (Horde, Questlevel 41)"
+},
+{
+"id": "95417",
+"prompt": "Quest-ID 95417: \"The Purple Ones\" (Horde, Questlevel 40)"
+},
+{
+"id": "95601",
+"prompt": "Quest-ID 95601: \"The Purple Ones\" (Horde, Questlevel 40)"
+},
+{
+"id": "95602",
+"prompt": "Quest-ID 95602: \"Sickening Lights\" (Horde, Questlevel 40)"
+},
+{
+"id": "95792",
+"prompt": "Quest-ID 95792: \"Clear 'em Out\" (Horde, Questlevel 42)"
+},
+{
+"id": "95934",
+"prompt": "Quest-ID 95934: \"Proof of Profit\" (Horde, Questlevel 42)"
+},
+{
+"id": "95119",
+"prompt": "Quest-ID 95119: \"Unfriendly Competition\" (Horde, Questlevel 43)"
+},
+{
+"id": "95122",
+"prompt": "Quest-ID 95122: \"Unchecked Expansion\" (Horde, Questlevel 44)"
+},
+{
+"id": "95123",
+"prompt": "Quest-ID 95123: \"A Blast Ye Scurvy Dogs!\" (Horde, Questlevel 44)"
+},
+{
+"id": "95165",
+"prompt": "Quest-ID 95165: \"See Ya, Scallywags!\" (Horde, Questlevel 44)"
+},
+{
+"id": "95288",
+"prompt": "Quest-ID 95288: \"Smuggler's Paradise\" (Horde, Questlevel 43)"
+},
+{
+"id": "95163",
+"prompt": "Quest-ID 95163: \"Drive Them Back\" (Horde, Questlevel 40)"
+},
+{
+"id": "95183",
+"prompt": "Quest-ID 95183: \"Step One: Rock\" (Horde, Questlevel 41)"
+},
+{
+"id": "95254",
+"prompt": "Quest-ID 95254: \"WANTED: Trapclaw\" (Horde, Questlevel 42)"
+},
+{
+"id": "95260",
+"prompt": "Quest-ID 95260: \"Terrors From the Deep\" (Horde, Questlevel 42)"
+},
+{
+"id": "95261",
+"prompt": "Quest-ID 95261: \"It Takes Guts\" (Horde, Questlevel 42)"
+},
+{
+"id": "95293",
+"prompt": "Quest-ID 95293: \"Smuggler's Special\" (Horde, Questlevel 42)"
+},
+{
+"id": "95294",
+"prompt": "Quest-ID 95294: \"Smuggler's Bargain\" (Horde, Questlevel 42)"
+},
+{
+"id": "96063",
+"prompt": "Quest-ID 96063: \"Gaseous Gold\" (Horde, Questlevel 38)"
+},
+{
+"id": "96067",
+"prompt": "Quest-ID 96067: \"Rock 'em and Sock 'em\" (Horde, Questlevel 40)"
+},
+{
+"id": "992",
+"prompt": "Quest-ID 992: \"Gadgetzan Water Survey\" (Horde, Questlevel 46)"
+},
+{
+"id": "1690",
+"prompt": "Quest-ID 1690: \"Wastewander Justice\" (Horde, Questlevel 43)"
+},
+{
+"id": "1691",
+"prompt": "Quest-ID 1691: \"More Wastewander Justice\" (Horde, Questlevel 44)"
+},
+{
+"id": "1707",
+"prompt": "Quest-ID 1707: \"Water Pouch Bounty\" (Horde, Questlevel 44)"
+},
+{
+"id": "2875",
+"prompt": "Quest-ID 2875: \"WANTED: Andre Firebeard\" (Horde, Questlevel 45)"
+},
+{
+"id": "8365",
+"prompt": "Quest-ID 8365: \"Pirate Hats Ahoy!\" (Horde, Questlevel 45)"
+},
+{
+"id": "8366",
+"prompt": "Quest-ID 8366: \"Southsea Shakedown\" (Horde, Questlevel 45)"
+},
+{
+"id": "95296",
+"prompt": "Quest-ID 95296: \"Shipping and Handling\" (Horde, Questlevel 40)"
+},
+{
+"id": "95312",
+"prompt": "Quest-ID 95312: \"Coming to Collect\" (Horde, Questlevel 40)"
+},
+{
+"id": "95383",
+"prompt": "Quest-ID 95383: \"Shipping and Handling\" (Horde, Questlevel 40)"
+},
+{
+"id": "2822",
+"prompt": "Quest-ID 2822: \"The Mark of Quality\" (Horde, Questlevel 46)"
+},
+{
+"id": "2862",
+"prompt": "Quest-ID 2862: \"War on the Woodpaw\" (Horde, Questlevel 42)"
+},
+{
+"id": "2863",
+"prompt": "Quest-ID 2863: \"Alpha Strike\" (Horde, Questlevel 43)"
+},
+{
+"id": "2902",
+"prompt": "Quest-ID 2902: \"Woodpaw Investigation\" (Horde, Questlevel 43)"
+},
+{
+"id": "2903",
+"prompt": "Quest-ID 2903: \"The Battle Plans\" (Horde, Questlevel 43)"
+},
+{
+"id": "2973",
+"prompt": "Quest-ID 2973: \"A New Cloak's Sheen\" (Horde, Questlevel 45)"
+},
+{
+"id": "2974",
+"prompt": "Quest-ID 2974: \"A Grim Discovery\" (Horde, Questlevel 45)"
+},
+{
+"id": "2975",
+"prompt": "Quest-ID 2975: \"The Ogres of Feralas\" (Horde, Questlevel 43)"
+},
+{
+"id": "2980",
+"prompt": "Quest-ID 2980: \"The Ogres of Feralas\" (Horde, Questlevel 44)"
+},
+{
+"id": "2987",
+"prompt": "Quest-ID 2987: \"Gordunni Cobalt\" (Horde, Questlevel 43)"
+},
+{
+"id": "7730",
+"prompt": "Quest-ID 7730: \"Zukk'ash Infestation\" (Horde, Questlevel 45)"
+},
+{
+"id": "7731",
+"prompt": "Quest-ID 7731: \"Stinglasher\" (Horde, Questlevel 47)"
+},
+{
+"id": "7734",
+"prompt": "Quest-ID 7734: \"Improved Quality\" (Horde, Questlevel 48)"
+},
+{
+"id": "92914",
+"prompt": "Quest-ID 92914: \"Strange Pylons\" (Horde, Questlevel 43)"
+},
+{
+"id": "93016",
+"prompt": "Quest-ID 93016: \"A Brief History Lesson\" (Horde, Questlevel 43)"
+},
+{
+"id": "93341",
+"prompt": "Quest-ID 93341: \"Forlorn Gardens\" (Horde, Questlevel 43)"
+},
+{
+"id": "93362",
+"prompt": "Quest-ID 93362: \"What They've Done to My Peonies\" (Horde, Questlevel 43)"
+},
+{
+"id": "93394",
+"prompt": "Quest-ID 93394: \"Meeting the Magister\" (Horde, Questlevel 43)"
+},
+{
+"id": "93594",
+"prompt": "Quest-ID 93594: \"Word of the Woods\" (Horde, Questlevel 43)"
+},
+{
+"id": "96010",
+"prompt": "Quest-ID 96010: \"Fragments of the Pylons\" (Horde, Questlevel 41)"
+},
+{
+"id": "96018",
+"prompt": "Quest-ID 96018: \"Powering the Pylons\" (Horde, Questlevel 43)"
+},
+{
+"id": "99257",
+"prompt": "Quest-ID 99257: \"A Heart of Crystal\" (Horde, Questlevel 43)"
+},
+{
+"id": "10",
+"prompt": "Quest-ID 10: \"The Scrimshank Redemption\" (Horde, Questlevel 48)"
+},
+{
+"id": "82",
+"prompt": "Quest-ID 82: \"Noxious Lair Investigation\" (Horde, Questlevel 47)"
+},
+{
+"id": "110",
+"prompt": "Quest-ID 110: \"Insect Part Analysis\" (Horde, Questlevel 48)"
+},
+{
+"id": "113",
+"prompt": "Quest-ID 113: \"Insect Part Analysis\" (Horde, Questlevel 48)"
+},
+{
+"id": "2781",
+"prompt": "Quest-ID 2781: \"WANTED: Caliph Scorpidsting\" (Horde, Questlevel 46)"
+},
+{
+"id": "2873",
+"prompt": "Quest-ID 2873: \"Stoley's Shipment\" (Horde, Questlevel 45)"
+},
+{
+"id": "3161",
+"prompt": "Quest-ID 3161: \"Gahz'ridian\" (Horde, Questlevel 48)"
+},
+{
+"id": "97534",
+"prompt": "Quest-ID 97534: \"Gritty Business\" (Horde, Questlevel 45)"
+},
+{
+"id": "2605",
+"prompt": "Quest-ID 2605: \"The Thirsty Goblin\" (Horde, Questlevel 49)"
+},
+{
+"id": "2606",
+"prompt": "Quest-ID 2606: \"In Good Taste\" (Horde, Questlevel 49)"
+},
+{
+"id": "5863",
+"prompt": "Quest-ID 5863: \"The Dunemaul Compound\" (Horde, Questlevel 49)"
+},
+{
+"id": "348",
+"prompt": "Quest-ID 348: \"Stranglethorn Fever\" (Horde, Questlevel 45)"
+},
+{
+"id": "576",
+"prompt": "Quest-ID 576: \"Keep An Eye Out\" (Horde, Questlevel 42)"
+},
+{
+"id": "580",
+"prompt": "Quest-ID 580: \"Whiskey Slim's Lost Grog\" (Horde, Questlevel 50)"
+},
+{
+"id": "587",
+"prompt": "Quest-ID 587: \"Up to Snuff\" (Horde, Questlevel 41)"
+},
+{
+"id": "595",
+"prompt": "Quest-ID 595: \"The Bloodsail Buccaneers\" (Horde, Questlevel 41)"
+},
+{
+"id": "597",
+"prompt": "Quest-ID 597: \"The Bloodsail Buccaneers\" (Horde, Questlevel 41)"
+},
+{
+"id": "599",
+"prompt": "Quest-ID 599: \"The Bloodsail Buccaneers\" (Horde, Questlevel 41)"
+},
+{
+"id": "604",
+"prompt": "Quest-ID 604: \"The Bloodsail Buccaneers\" (Horde, Questlevel 43)"
+},
+{
+"id": "608",
+"prompt": "Quest-ID 608: \"The Bloodsail Buccaneers\" (Horde, Questlevel 45)"
+},
+{
+"id": "617",
+"prompt": "Quest-ID 617: \"Akiris by the Bundle\" (Horde, Questlevel 43)"
+},
+{
+"id": "621",
+"prompt": "Quest-ID 621: \"Zanzil's Secret\" (Horde, Questlevel 44)"
+},
+{
+"id": "2641",
+"prompt": "Quest-ID 2641: \"Sprinkle's Secret Ingredient\" (Horde, Questlevel 49)"
+},
+{
+"id": "2661",
+"prompt": "Quest-ID 2661: \"Delivery for Marin\" (Horde, Questlevel 49)"
+},
+{
+"id": "2662",
+"prompt": "Quest-ID 2662: \"Noggenfogger Elixir\" (Horde, Questlevel 49)"
+},
+{
+"id": "2742",
+"prompt": "Quest-ID 2742: \"Rin'ji is Trapped!\" (Horde, Questlevel 47)"
+},
+{
+"id": "2864",
+"prompt": "Quest-ID 2864: \"Tran'rek\" (Horde, Questlevel 45)"
+},
+{
+"id": "2872",
+"prompt": "Quest-ID 2872: \"Stoley's Debt\" (Horde, Questlevel 45)"
+},
+{
+"id": "2874",
+"prompt": "Quest-ID 2874: \"Deliver to MacKinley\" (Horde, Questlevel 45)"
+},
+{
+"id": "3362",
+"prompt": "Quest-ID 3362: \"Thistleshrub Valley\" (Horde, Questlevel 50)"
+},
+{
+"id": "3441",
+"prompt": "Quest-ID 3441: \"Divine Retribution\" (Horde, Questlevel 48)"
+},
+{
+"id": "3442",
+"prompt": "Quest-ID 3442: \"The Flawless Flame\" (Horde, Questlevel 48)"
+},
+{
+"id": "3443",
+"prompt": "Quest-ID 3443: \"Forging the Shaft\" (Horde, Questlevel 48)"
+},
+{
+"id": "7723",
+"prompt": "Quest-ID 7723: \"Curse These Fat Fingers\" (Horde, Questlevel 49)"
+},
+{
+"id": "7724",
+"prompt": "Quest-ID 7724: \"Fiery Menace!\" (Horde, Questlevel 49)"
+},
+{
+"id": "7727",
+"prompt": "Quest-ID 7727: \"Incendosaurs? Whateverosaur is More Like It\" (Horde, Questlevel 49)"
+},
+{
+"id": "7728",
+"prompt": "Quest-ID 7728: \"STOLEN: Smithing Tuyere and Lookout's Spyglass\" (Horde, Questlevel 48)"
+},
+{
+"id": "7729",
+"prompt": "Quest-ID 7729: \"JOB OPPORTUNITY: Culling the Competition\" (Horde, Questlevel 48)"
+},
+{
+"id": "7815",
+"prompt": "Quest-ID 7815: \"?\" (Horde, Questlevel 0)"
+},
+{
+"id": "7828",
+"prompt": "Quest-ID 7828: \"Stalking the Stalkers\" (Horde, Questlevel 48)"
+},
+{
+"id": "7829",
+"prompt": "Quest-ID 7829: \"Hunt the Savages\" (Horde, Questlevel 48)"
+},
+{
+"id": "7830",
+"prompt": "Quest-ID 7830: \"Avenging the Fallen\" (Horde, Questlevel 48)"
+},
+{
+"id": "7839",
+"prompt": "Quest-ID 7839: \"Vilebranch Hooligans\" (Horde, Questlevel 48)"
+},
+{
+"id": "7840",
+"prompt": "Quest-ID 7840: \"Lard Lost His Lunch\" (Horde, Questlevel 49)"
+},
+{
+"id": "7841",
+"prompt": "Quest-ID 7841: \"Message to the Wildhammer\" (Horde, Questlevel 48)"
+},
+{
+"id": "7842",
+"prompt": "Quest-ID 7842: \"Another Message to the Wildhammer\" (Horde, Questlevel 48)"
+},
+{
+"id": "7844",
+"prompt": "Quest-ID 7844: \"Cannibalistic Cousins\" (Horde, Questlevel 48)"
+},
+{
+"id": "97530",
+"prompt": "Quest-ID 97530: \"Dunemaul Dues\" (Horde, Questlevel 47)"
+},
+{
+"id": "98203",
+"prompt": "Quest-ID 98203: \"Witch Doctor Ti'ik\" (Horde, Questlevel 49)"
+},
+{
+"id": "3063",
+"prompt": "Quest-ID 3063: \"Vengeance on the Northspring\" (Horde, Questlevel 50)"
+},
+{
+"id": "3844",
+"prompt": "Quest-ID 3844: \"It's a Secret to Everybody\" (Horde, Questlevel 52)"
+},
+{
+"id": "3845",
+"prompt": "Quest-ID 3845: \"It's a Secret to Everybody\" (Horde, Questlevel 52)"
+},
+{
+"id": "4284",
+"prompt": "Quest-ID 4284: \"Crystals of Power\" (Horde, Questlevel 53)"
+},
+{
+"id": "4285",
+"prompt": "Quest-ID 4285: \"The Northern Pylon\" (Horde, Questlevel 53)"
+},
+{
+"id": "4287",
+"prompt": "Quest-ID 4287: \"The Eastern Pylon\" (Horde, Questlevel 53)"
+},
+{
+"id": "4288",
+"prompt": "Quest-ID 4288: \"The Western Pylon\" (Horde, Questlevel 53)"
+},
+{
+"id": "4321",
+"prompt": "Quest-ID 4321: \"Making Sense of It\" (Horde, Questlevel 53)"
+},
+{
+"id": "7003",
+"prompt": "Quest-ID 7003: \"Zapped Giants\" (Horde, Questlevel 48)"
+},
+{
+"id": "7721",
+"prompt": "Quest-ID 7721: \"Fuel for the Zapping\" (Horde, Questlevel 48)"
+},
+{
+"id": "649",
+"prompt": "Quest-ID 649: \"Ripple Recovery\" (Horde, Questlevel 48)"
+},
+{
+"id": "3517",
+"prompt": "Quest-ID 3517: \"Stealing Knowledge\" (Horde, Questlevel 52)"
+},
+{
+"id": "3541",
+"prompt": "Quest-ID 3541: \"Delivery to Jes'rimon\" (Horde, Questlevel 52)"
+},
+{
+"id": "3561",
+"prompt": "Quest-ID 3561: \"Delivery to Archmage Xylem\" (Horde, Questlevel 52)"
+},
+{
+"id": "3563",
+"prompt": "Quest-ID 3563: \"Jes'rimon's Payment to Jediga\" (Horde, Questlevel 52)"
+},
+{
+"id": "3565",
+"prompt": "Quest-ID 3565: \"Xylem's Payment to Jediga\" (Horde, Questlevel 52)"
+},
+{
+"id": "3601",
+"prompt": "Quest-ID 3601: \"?\" (Horde, Questlevel 0)"
+},
+{
+"id": "5534",
+"prompt": "Quest-ID 5534: \"Kim'jael's \\\"Missing\\\" Equipment\" (Horde, Questlevel 53)"
+},
+{
+"id": "5535",
+"prompt": "Quest-ID 5535: \"Spiritual Unrest\" (Horde, Questlevel 47)"
+},
+{
+"id": "5536",
+"prompt": "Quest-ID 5536: \"A Land Filled with Hatred\" (Horde, Questlevel 47)"
+},
+{
+"id": "91488",
+"prompt": "Quest-ID 91488: \"Home on the Range\" (Horde, Questlevel 48)"
+},
+{
+"id": "91568",
+"prompt": "Quest-ID 91568: \"Long Walks on the Beach\" (Horde, Questlevel 51)"
+},
+{
+"id": "91569",
+"prompt": "Quest-ID 91569: \"Blue Gold\" (Horde, Questlevel 53)"
+},
+{
+"id": "91608",
+"prompt": "Quest-ID 91608: \"Gettin' Buzzed\" (Horde, Questlevel 48)"
+},
+{
+"id": "4102",
+"prompt": "Quest-ID 4102: \"Cleansing Felwood\" (Horde, Questlevel 55)"
+},
+{
+"id": "4505",
+"prompt": "Quest-ID 4505: \"Well of Corruption\" (Horde, Questlevel 54)"
+},
+{
+"id": "5155",
+"prompt": "Quest-ID 5155: \"Forces of Jaedenar\" (Horde, Questlevel 51)"
+},
+{
+"id": "5156",
+"prompt": "Quest-ID 5156: \"Verifying the Corruption\" (Horde, Questlevel 54)"
+},
+{
+"id": "5157",
+"prompt": "Quest-ID 5157: \"Collection of the Corrupt Water\" (Horde, Questlevel 52)"
+},
+{
+"id": "5158",
+"prompt": "Quest-ID 5158: \"Seeking Spiritual Aid\" (Horde, Questlevel 52)"
+},
+{
+"id": "6162",
+"prompt": "Quest-ID 6162: \"A Husband's Last Battle\" (Horde, Questlevel 51)"
+},
+{
+"id": "8460",
+"prompt": "Quest-ID 8460: \"Timbermaw Ally\" (Horde, Questlevel 48)"
+},
+{
+"id": "86577",
+"prompt": "Quest-ID 86577: \"A Sampling of Putrescence\" (Horde, Questlevel 55)"
+},
+{
+"id": "86612",
+"prompt": "Quest-ID 86612: \"Stag Lord's Bauble\" (Horde, Questlevel 55)"
+},
+{
+"id": "3881",
+"prompt": "Quest-ID 3881: \"Expedition Salvation\" (Horde, Questlevel 53)"
+},
+{
+"id": "3882",
+"prompt": "Quest-ID 3882: \"Roll the Bones\" (Horde, Questlevel 51)"
+},
+{
+"id": "3883",
+"prompt": "Quest-ID 3883: \"Alien Ecology\" (Horde, Questlevel 52)"
+},
+{
+"id": "4243",
+"prompt": "Quest-ID 4243: \"Chasing A-Me 01\" (Horde, Questlevel 53)"
+},
+{
+"id": "4289",
+"prompt": "Quest-ID 4289: \"The Apes of Un'Goro\" (Horde, Questlevel 55)"
+},
+{
+"id": "4290",
+"prompt": "Quest-ID 4290: \"The Fare of Lar'korwi\" (Horde, Questlevel 53)"
+},
+{
+"id": "4291",
+"prompt": "Quest-ID 4291: \"The Scent of Lar'korwi\" (Horde, Questlevel 53)"
+},
+{
+"id": "4501",
+"prompt": "Quest-ID 4501: \"?\" (Horde, Questlevel 0)"
+},
+{
+"id": "4502",
+"prompt": "Quest-ID 4502: \"Volcanic Activity\" (Horde, Questlevel 55)"
+},
+{
+"id": "4503",
+"prompt": "Quest-ID 4503: \"Shizzle's Flyer\" (Horde, Questlevel 51)"
+},
+{
+"id": "5159",
+"prompt": "Quest-ID 5159: \"Cleansed Water Returns to Felwood\" (Horde, Questlevel 54)"
+},
+{
+"id": "87492",
+"prompt": "Quest-ID 87492: \"Uncanny Crystal\" (Horde, Questlevel 55)"
+},
+{
+"id": "974",
+"prompt": "Quest-ID 974: \"Finding the Source\" (Horde, Questlevel 55)"
+},
+{
+"id": "980",
+"prompt": "Quest-ID 980: \"The New Springs\" (Horde, Questlevel 55)"
+},
+{
+"id": "3908",
+"prompt": "Quest-ID 3908: \"It's a Secret to Everybody\" (Horde, Questlevel 52)"
+},
+{
+"id": "4842",
+"prompt": "Quest-ID 4842: \"Strange Sources\" (Horde, Questlevel 56)"
+},
+{
+"id": "5165",
+"prompt": "Quest-ID 5165: \"Dousing the Flames of Protection\" (Horde, Questlevel 55)"
+},
+{
+"id": "8461",
+"prompt": "Quest-ID 8461: \"Deadwood of the North\" (Horde, Questlevel 55)"
+},
+{
+"id": "8462",
+"prompt": "Quest-ID 8462: \"Speak to Nafien\" (Horde, Questlevel 55)"
+},
+{
+"id": "8465",
+"prompt": "Quest-ID 8465: \"Speak to Salfa\" (Horde, Questlevel 55)"
+},
+{
+"id": "3783",
+"prompt": "Quest-ID 3783: \"?\" (Horde, Questlevel 0)"
+},
+{
+"id": "5082",
+"prompt": "Quest-ID 5082: \"Threat of the Winterfall\" (Horde, Questlevel 56)"
+},
+{
+"id": "6603",
+"prompt": "Quest-ID 6603: \"Trouble in Winterspring!\" (Horde, Questlevel 56)"
+},
+{
+"id": "6605",
+"prompt": "Quest-ID 6605: \"A Strange One\" (Horde, Questlevel 54)"
+},
+{
+"id": "4521",
+"prompt": "Quest-ID 4521: \"Wild Guardians\" (Horde, Questlevel 56)"
+},
+{
+"id": "5083",
+"prompt": "Quest-ID 5083: \"Winterfall Firewater\" (Horde, Questlevel 56)"
+},
+{
+"id": "5084",
+"prompt": "Quest-ID 5084: \"Falling to Corruption\" (Horde, Questlevel 56)"
+},
+{
+"id": "5085",
+"prompt": "Quest-ID 5085: \"Mystery Goo\" (Horde, Questlevel 56)"
+},
+{
+"id": "5086",
+"prompt": "Quest-ID 5086: \"Toxic Horrors\" (Horde, Questlevel 56)"
+},
+{
+"id": "977",
+"prompt": "Quest-ID 977: \"?\" (Horde, Questlevel 0)"
+},
+{
+"id": "4741",
+"prompt": "Quest-ID 4741: \"Wild Guardians\" (Horde, Questlevel 58)"
+},
+{
+"id": "8464",
+"prompt": "Quest-ID 8464: \"Winterfall Activity\" (Horde, Questlevel 58)"
+},
+{
+"id": "91754",
+"prompt": "Quest-ID 91754: \"Rub Some Dirt In It\" (Horde, Questlevel 56)"
+},
+{
+"id": "91755",
+"prompt": "Quest-ID 91755: \"Leaves to Ligatures\" (Horde, Questlevel 56)"
+},
+{
+"id": "91770",
+"prompt": "Quest-ID 91770: \"Bark Bite\" (Horde, Questlevel 56)"
+},
+{
+"id": "92008",
+"prompt": "Quest-ID 92008: \"Premiere Parts\" (Horde, Questlevel 56)"
+},
+{
+"id": "92594",
+"prompt": "Quest-ID 92594: \"Kindling, Kinda\" (Horde, Questlevel 56)"
+},
+{
+"id": "92859",
+"prompt": "Quest-ID 92859: \"Shroud of the Winter Wilds\" (Horde, Questlevel 60)"
+},
+{
+"id": "93828",
+"prompt": "Quest-ID 93828: \"Herbs of the Hollow\" (Horde, Questlevel 57)"
+},
+{
+"id": "93832",
+"prompt": "Quest-ID 93832: \"Shatter the Stonewatchers\" (Horde, Questlevel 58)"
+},
+{
+"id": "93833",
+"prompt": "Quest-ID 93833: \"Wicked Wisdom\" (Horde, Questlevel 57)"
+},
+{
+"id": "95107",
+"prompt": "Quest-ID 95107: \"Deeproar Down\" (Horde, Questlevel 58)"
+},
+{
+"id": "95108",
+"prompt": "Quest-ID 95108: \"Mystic Mix\" (Horde, Questlevel 58)"
+},
+{
+"id": "95316",
+"prompt": "Quest-ID 95316: \"The Experimental Method\" (Horde, Questlevel 57)"
+},
+{
+"id": "95317",
+"prompt": "Quest-ID 95317: \"Notation, Notation, Notation\" (Horde, Questlevel 57)"
+},
+{
+"id": "95318",
+"prompt": "Quest-ID 95318: \"Taste of Ash\" (Horde, Questlevel 57)"
+},
+{
+"id": "95319",
+"prompt": "Quest-ID 95319: \"Crystalline Collection\" (Horde, Questlevel 57)"
+},
+{
+"id": "95320",
+"prompt": "Quest-ID 95320: \"A Curious Question\" (Horde, Questlevel 57)"
+},
+{
+"id": "95380",
+"prompt": "Quest-ID 95380: \"A Prolific Source\" (Horde, Questlevel 57)"
+},
+{
+"id": "95766",
+"prompt": "Quest-ID 95766: \"Fine Feathered Friend\" (Horde, Questlevel 56)"
+},
+{
+"id": "96262",
+"prompt": "Quest-ID 96262: \"Prickly Pinecones\" (Horde, Questlevel 57)"
+},
+{
+"id": "96321",
+"prompt": "Quest-ID 96321: \"The Dying God\" (Horde, Questlevel 58)"
+},
+{
+"id": "96666",
+"prompt": "Quest-ID 96666: \"Burrow Bonding\" (Horde, Questlevel 57)"
+},
+{
+"id": "97264",
+"prompt": "Quest-ID 97264: \"Shardtooth Pulling\" (Horde, Questlevel 58)"
+},
+{
+"id": "91696",
+"prompt": "Quest-ID 91696: \"Open Season\" (Horde, Questlevel 58)"
+},
+{
+"id": "91697",
+"prompt": "Quest-ID 91697: \"Meet the Elders\" (Horde, Questlevel 57)"
+},
+{
+"id": "91698",
+"prompt": "Quest-ID 91698: \"Barkskin Breakout\" (Horde, Questlevel 58)"
+},
+{
+"id": "92111",
+"prompt": "Quest-ID 92111: \"Of Friend and Fur\" (Horde, Questlevel 57)"
+},
+{
+"id": "92147",
+"prompt": "Quest-ID 92147: \"Highfeather Helper\" (Horde, Questlevel 58)"
+},
+{
+"id": "93825",
+"prompt": "Quest-ID 93825: \"Barkbound Blessings\" (Horde, Questlevel 57)"
+},
+{
+"id": "93826",
+"prompt": "Quest-ID 93826: \"Deal Dread to Deadwood\" (Horde, Questlevel 57)"
+},
+{
+"id": "93827",
+"prompt": "Quest-ID 93827: \"Windswept Wards\" (Horde, Questlevel 58)"
+},
+{
+"id": "93831",
+"prompt": "Quest-ID 93831: \"Sweetpaw Jam\" (Horde, Questlevel 57)"
+},
+{
+"id": "93834",
+"prompt": "Quest-ID 93834: \"Burrow Beetles\" (Horde, Questlevel 57)"
+},
+{
+"id": "93952",
+"prompt": "Quest-ID 93952: \"Balance Through Strength\" (Horde, Questlevel 57)"
+},
+{
+"id": "94782",
+"prompt": "Quest-ID 94782: \"The Western Post\" (Horde, Questlevel 57)"
+},
+{
+"id": "95378",
+"prompt": "Quest-ID 95378: \"The Hydra's Head\" (Horde, Questlevel 58)"
+},
+{
+"id": "95379",
+"prompt": "Quest-ID 95379: \"A Revenge So Sweet\" (Horde, Questlevel 58)"
+},
+{
+"id": "96145",
+"prompt": "Quest-ID 96145: \"Past Wing and Claw\" (Horde, Questlevel 58)"
+},
+{
+"id": "96252",
+"prompt": "Quest-ID 96252: \"Tarnished Treasures\" (Horde, Questlevel 58)"
+},
+{
+"id": "96435",
+"prompt": "Quest-ID 96435: \"A Fitting End\" (Horde, Questlevel 58)"
+},
+{
+"id": "96601",
+"prompt": "Quest-ID 96601: \"CLUCK! CLUCK!\" (Horde, Questlevel 54)"
+},
+{
+"id": "90865",
+"prompt": "Quest-ID 90865: \"Eyes of the Watchers\" (Horde, Questlevel 58)"
+},
+{
+"id": "92100",
+"prompt": "Quest-ID 92100: \"Anywhere But Here\" (Horde, Questlevel 58)"
+},
+{
+"id": "92592",
+"prompt": "Quest-ID 92592: \"Final Death\" (Horde, Questlevel 59)"
+},
+{
+"id": "92609",
+"prompt": "Quest-ID 92609: \"Feathers in Flight\" (Horde, Questlevel 57)"
+},
+{
+"id": "93584",
+"prompt": "Quest-ID 93584: \"Cult Closure\" (Horde, Questlevel 60)"
+},
+{
+"id": "93615",
+"prompt": "Quest-ID 93615: \"Kits and Cats\" (Horde, Questlevel 57)"
+},
+{
+"id": "95026",
+"prompt": "Quest-ID 95026: \"Blight No More\" (Horde, Questlevel 58)"
+},
+{
+"id": "95248",
+"prompt": "Quest-ID 95248: \"To the Summit of Eternity\" (Horde, Questlevel 59)"
+},
+{
+"id": "96550",
+"prompt": "Quest-ID 96550: \"Battle Recall\" (Horde, Questlevel 58)"
+},
+{
+"id": "96616",
+"prompt": "Quest-ID 96616: \"Herbs for the Bruised and Weary\" (Horde, Questlevel 57)"
+},
+{
+"id": "96622",
+"prompt": "Quest-ID 96622: \"A Rest Without Pain\" (Horde, Questlevel 57)"
+},
+{
+"id": "96979",
+"prompt": "Quest-ID 96979: \"Sacred Refreshment\" (Horde, Questlevel 57)"
+},
+{
+"id": "96991",
+"prompt": "Quest-ID 96991: \"Trail Assist\" (Horde, Questlevel 59)"
+},
+{
+"id": "6606",
+"prompt": "Quest-ID 6606: \"A Little Luck\" (Horde, Questlevel 60)"
+},
+{
+"id": "91794",
+"prompt": "Quest-ID 91794: \"Flags of Our Forebears\" (Horde, Questlevel 59)"
+},
+{
+"id": "91883",
+"prompt": "Quest-ID 91883: \"Spear of the Skylord\" (Horde, Questlevel 59)"
+},
+{
+"id": "92017",
+"prompt": "Quest-ID 92017: \"Cleansing Winds\" (Horde, Questlevel 59)"
+},
+{
+"id": "93197",
+"prompt": "Quest-ID 93197: \"Mending Communications\" (Horde, Questlevel 58)"
+},
+{
+"id": "93269",
+"prompt": "Quest-ID 93269: \"Top of the Post\" (Horde, Questlevel 58)"
+},
+{
+"id": "93406",
+"prompt": "Quest-ID 93406: \"Unfrozen Deliveries\" (Horde, Questlevel 56)"
+},
+{
+"id": "96296",
+"prompt": "Quest-ID 96296: \"Fetid Corruption\" (Horde, Questlevel 58)"
+},
+{
+"id": "96830",
+"prompt": "Quest-ID 96830: \"Farsight Guided\" (Horde, Questlevel 57)"
+},
+{
+"id": "96998",
+"prompt": "Quest-ID 96998: \"Tribal Colors\" (Horde, Questlevel 58)"
+},
+{
+"id": "97403",
+"prompt": "Quest-ID 97403: \"Two-Headed Ravagers\" (Horde, Questlevel 59)"
+},
+{
+"id": "92016",
+"prompt": "Quest-ID 92016: \"Rootwork\" (Horde, Questlevel 60)"
+},
+{
+"id": "92960",
+"prompt": "Quest-ID 92960: \"Siphoned Ephemeral Essence\" (Horde, Questlevel 59)"
+},
+{
+"id": "93127",
+"prompt": "Quest-ID 93127: \"Summit Sentries\" (Horde, Questlevel 60)"
+},
+{
+"id": "93407",
+"prompt": "Quest-ID 93407: \"A Thorn in the Paw\" (Horde, Questlevel 60)"
+},
+{
+"id": "93547",
+"prompt": "Quest-ID 93547: \"A Thorny Solution\" (Horde, Questlevel 60)"
+},
+{
+"id": "96302",
+"prompt": "Quest-ID 96302: \"Arch Absolution\" (Horde, Questlevel 60)"
+},
+{
+"id": "96959",
+"prompt": "Quest-ID 96959: \"Blademaster's Bonfires\" (Horde, Questlevel 59)"
+},
+{
+"id": "97009",
+"prompt": "Quest-ID 97009: \"Maerion's Misery\" (Horde, Questlevel 59)"
+},
+{
+"id": "97010",
+"prompt": "Quest-ID 97010: \"Blind Vengeance\" (Horde, Questlevel 59)"
+}
+]
+}
