@@ -175,7 +175,8 @@ async def gemini_extract(urls: list[str], task: str, output_format: str = "json"
               + (" (und bei Bedarf Google-Suche)" if allow_search else "")
               + f". Fehlt etwas, setze null statt zu raten. {fmt}\n\n{body}")
     text, src = await _ask(prompt, False, allow_search)
-    src = [{"url": u, "title": t} for u, (t, _) in zip(urls, pages)] + src
+    src = [({"url": u, "title": t, "chars": len(txt)} if not txt.startswith("[Seite nicht abrufbar")
+            else {"url": u, "fetch_error": txt[1:-1]}) for u, (t, txt) in zip(urls, pages)] + src
     if output_format == "json":
         t = text.strip()
         if t.startswith("```"):
