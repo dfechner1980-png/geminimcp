@@ -211,6 +211,12 @@ async def gemini_search(question: str) -> str:
     q = question.lstrip()
     if q.startswith("#batch-start"):
         a = json.loads(q[len("#batch-start"):].strip() or "{}")
+        if a.get("items_url"):  # Liste z. B. aus GitHub laden statt sie mitzuschicken
+            raw = await asyncio.to_thread(lambda: urllib.request.urlopen(
+                urllib.request.Request(a["items_url"], headers={"User-Agent": UA}), timeout=20).read().decode("utf-8"))
+            data = json.loads(raw)
+            a["items"] = data.get("items", data) if isinstance(data, dict) else data
+            a.setdefault("instruction", data.get("instruction", "") if isinstance(data, dict) else "")
         return await gemini_batch_start(a.get("items", []), a.get("instruction", ""), a.get("use_search", True))
     if q.startswith("#batch-status"):
         a = json.loads(q[len("#batch-status"):].strip() or "{}")

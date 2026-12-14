@@ -1,0 +1,1477 @@
+{
+"instruction": "Schlage die folgende Quest aus WoW Forever (Classic-basiert, mit Season-of-Discovery-Inhalten und eigenen neuen Quests) per Google-Suche nach (z. B. Wowhead, wowforever.gg, Wikis) und vergleiche mit den Guide-Angaben. Antworte nur mit JSON: {\"ok\": true|false, \"sicher\": true|false, \"start\": {\"typ\": \"NPC|Objekt|Gegenstand\", \"name\": \"…\", \"zone\": \"…\", \"x\": …, \"y\": …}, \"abgabe\": {\"name\": \"…\", \"zone\": \"…\", \"x\": …, \"y\": …}, \"grund\": \"kurz, nur bei ok=false\"}. ok=false nur, wenn die Quellen eindeutig etwas anderes sagen: anderer Questgeber, Start an Objekt/Gegenstand statt NPC, anderer Abgabe-NPC, andere Zone oder Koordinaten mehr als 3 Einheiten daneben. Findest du nichts Belastbares: ok=true, sicher=false.",
+"items": [
+{
+"id": "1062",
+"prompt": "Quest 1062 \"Goblin Invaders\" (Level 19, Horde). Laut Guide: Start NPC \"Seereth Stonebreak\" in The Barrens bei 35.26, 27.88; Abgabe \"Seereth Stonebreak\" in The Barrens bei 35.26, 27.88."
+},
+{
+"id": "1068",
+"prompt": "Quest 1068 \"Shredding Machines\" (Level 23, Horde). Laut Guide: Start NPC \"Seereth Stonebreak\" in The Barrens bei 35.26, 27.88; Abgabe \"Seereth Stonebreak\" in The Barrens bei 35.26, 27.88."
+},
+{
+"id": "1069",
+"prompt": "Quest 1069 \"Deepmoss Spider Eggs\" (Level 20, Horde). Laut Guide: Start NPC \"Mebok Mizzyrix\" in The Barrens bei 62.37, 37.62; Abgabe \"Mebok Mizzyrix\" in The Barrens bei 62.37, 37.62."
+},
+{
+"id": "1093",
+"prompt": "Quest 1093 \"Super Reaper 6000\" (Level 21, Horde). Laut Guide: Start NPC \"Ziz Fizziks\" in Stonetalon Mountains bei 58.99, 62.6; Abgabe \"Ziz Fizziks\" in Stonetalon Mountains bei 58.99, 62.6."
+},
+{
+"id": "1094",
+"prompt": "Quest 1094 \"Further Instructions\" (Level 21, Horde). Laut Guide: Start NPC \"Ziz Fizziks\" in Stonetalon Mountains bei 58.99, 62.6; Abgabe \"Sputtervalve\" in The Barrens bei 62.98, 37.22."
+},
+{
+"id": "1095",
+"prompt": "Quest 1095 \"Further Instructions\" (Level 27, Horde). Laut Guide: Start NPC \"Sputtervalve\" in The Barrens bei 62.98, 37.22; Abgabe \"Ziz Fizziks\" in Stonetalon Mountains bei 58.99, 62.6."
+},
+{
+"id": "1483",
+"prompt": "Quest 1483 \"Ziz Fizziks\" (Level 21, Horde). Laut Guide: Start NPC \"Sputtervalve\" in The Barrens bei 62.98, 37.22; Abgabe \"Ziz Fizziks\" in Stonetalon Mountains bei 58.99, 62.6."
+},
+{
+"id": "6461",
+"prompt": "Quest 6461 \"Blood Feeders\" (Level 19, Horde). Laut Guide: Start NPC \"Xen'Zilla\" in Stonetalon Mountains bei 71.25, 95.02; Abgabe \"Xen'Zilla\" in Stonetalon Mountains bei 71.25, 95.02."
+},
+{
+"id": "843",
+"prompt": "Quest 843 \"Gann's Reclamation\" (Level 23, Horde). Laut Guide: Start NPC \"Gann Stonespire\" in The Barrens bei 45.89, 77; Abgabe \"Gann Stonespire\" in The Barrens bei 45.89, 77."
+},
+{
+"id": "846",
+"prompt": "Quest 846 \"Revenge of Gann\" (Level 26, Horde). Laut Guide: Start NPC \"Gann Stonespire\" in The Barrens bei 45.89, 77; Abgabe \"Gann Stonespire\" in The Barrens bei 45.89, 77."
+},
+{
+"id": "849",
+"prompt": "Quest 849 \"Revenge of Gann\" (Level 26, Horde). Laut Guide: Start NPC \"Gann Stonespire\" in The Barrens bei 45.89, 77; Abgabe \"Gann Stonespire\" in The Barrens bei 45.89, 77."
+},
+{
+"id": "868",
+"prompt": "Quest 868 \"Egg Hunt\" (Level 22, Horde). Laut Guide: Start NPC \"Korran\" in The Barrens bei 51.07, 29.63; Abgabe \"Korran\" in The Barrens bei 51.07, 29.63."
+},
+{
+"id": "878",
+"prompt": "Quest 878 \"Tribes at War\" (Level 21, Horde). Laut Guide: Start NPC \"Mangletooth\" in The Barrens bei 44.55, 59.26; Abgabe \"Mangletooth\" in The Barrens bei 44.55, 59.26."
+},
+{
+"id": "879",
+"prompt": "Quest 879 \"Betrayal from Within\" (Level 25, Horde). Laut Guide: Start NPC \"Mangletooth\" in The Barrens bei 44.55, 59.26; Abgabe \"Mangletooth\" in The Barrens bei 44.55, 59.26."
+},
+{
+"id": "893",
+"prompt": "Quest 893 \"Weapons of Choice\" (Level 24, Horde). Laut Guide: Start NPC \"Tatternack Steelforge\" in The Barrens bei 45.1, 57.68; Abgabe \"Tatternack Steelforge\" in The Barrens bei 45.1, 57.68."
+},
+{
+"id": "899",
+"prompt": "Quest 899 \"Consumed by Hatred\" (Level 20, Horde). Laut Guide: Start NPC \"Mankrik\" in The Barrens bei 51.95, 31.58; Abgabe \"Mankrik\" in The Barrens bei 51.95, 31.58."
+},
+{
+"id": "906",
+"prompt": "Quest 906 \"Betrayal from Within\" (Level 25, Horde). Laut Guide: Start NPC \"Mangletooth\" in The Barrens bei 44.55, 59.26; Abgabe \"Thork\" in The Barrens bei 51.5, 30.87."
+},
+{
+"id": "5052",
+"prompt": "Quest 5052 \"Blood Shards of Agamaggan\" (Level 21, Horde). Laut Guide: Start NPC \"Mangletooth\" in The Barrens bei 44.55, 59.26; Abgabe \"Mangletooth\" in The Barrens bei 44.55, 59.26."
+},
+{
+"id": "98093",
+"prompt": "Quest 98093 \"Field to Clear\" (Level 23, Horde). Laut Guide: Start NPC \"Sulhasa\" in The Barrens bei 47.93, 77.62; Abgabe \"Sulhasa\" in The Barrens bei 47.93, 77.62."
+},
+{
+"id": "1087",
+"prompt": "Quest 1087 \"Cenarius' Legacy\" (Level 25, Horde). Laut Guide: Start NPC \"Braelyn Firehand\" in Stonetalon Mountains bei 45.94, 60.42; Abgabe \"Braelyn Firehand\" in Stonetalon Mountains bei 45.94, 60.42."
+},
+{
+"id": "1096",
+"prompt": "Quest 1096 \"Gerenzo Wrenchwhistle\" (Level 27, Horde). Laut Guide: Start NPC \"Ziz Fizziks\" in Stonetalon Mountains bei 58.99, 62.6; Abgabe \"Ziz Fizziks\" in Stonetalon Mountains bei 58.99, 62.6."
+},
+{
+"id": "6282",
+"prompt": "Quest 6282 \"Harpies Threaten\" (Level 26, Horde). Laut Guide: Start NPC \"Maggran Earthbinder\" in Stonetalon Mountains bei 47.2, 61.16; Abgabe \"Maggran Earthbinder\" in Stonetalon Mountains bei 47.2, 61.16."
+},
+{
+"id": "6301",
+"prompt": "Quest 6301 \"Cycle of Rebirth\" (Level 23, Horde). Laut Guide: Start NPC \"Tammra Windfield\" in Stonetalon Mountains bei 47.46, 58.38; Abgabe \"Tammra Windfield\" in Stonetalon Mountains bei 47.46, 58.38."
+},
+{
+"id": "6381",
+"prompt": "Quest 6381 \"New Life\" (Level 25, Horde). Laut Guide: Start NPC \"Tammra Windfield\" in Stonetalon Mountains bei 47.46, 58.38; Abgabe \"Tammra Windfield\" in Stonetalon Mountains bei 47.46, 58.38."
+},
+{
+"id": "6393",
+"prompt": "Quest 6393 \"Elemental War\" (Level 25, Horde). Laut Guide: Start NPC \"Tsunaman\" in Stonetalon Mountains bei 47.36, 64.25; Abgabe \"Tsunaman\" in Stonetalon Mountains bei 47.36, 64.25."
+},
+{
+"id": "86576",
+"prompt": "Quest 86576 \"Bloodfury Trinkets\" (Level 26, Horde). Laut Guide: Start NPC \"Maggran Earthbinder\" in Stonetalon Mountains bei 47.2, 61.16; Abgabe \"Mor'rogal\" in Stonetalon Mountains bei 47.22, 64.04."
+},
+{
+"id": "25",
+"prompt": "Quest 25 \"Stonetalon Standstill\" (Level 25, Horde). Laut Guide: Start NPC \"Mastok Wrilehiss\" in Ashenvale bei 73.67, 60; Abgabe \"Mastok Wrilehiss\" in Ashenvale bei 73.67, 60."
+},
+{
+"id": "6441",
+"prompt": "Quest 6441 \"Satyr Horns\" (Level 26, Horde). Laut Guide: Start NPC \"Pixel\" in Ashenvale bei 73.06, 61.48; Abgabe \"Pixel\" in Ashenvale bei 73.06, 61.48."
+},
+{
+"id": "6503",
+"prompt": "Quest 6503 \"Ashenvale Outrunners\" (Level 24, Horde). Laut Guide: Start NPC \"Kuray'bin\" in Ashenvale bei 71.11, 68.12; Abgabe \"Kuray'bin\" in Ashenvale bei 71.11, 68.12."
+},
+{
+"id": "6541",
+"prompt": "Quest 6541 \"Report to Kadrak\" (Level 19, Horde). Laut Guide: Start NPC \"Thork\" in The Barrens bei 51.5, 30.87; Abgabe \"Kadrak\" in The Barrens bei 48.12, 5.42."
+},
+{
+"id": "6542",
+"prompt": "Quest 6542 \"Report to Kadrak\" (Level 19, Horde). Laut Guide: Start unbekannt; Abgabe \"Kadrak\" in The Barrens bei 48.12, 5.42."
+},
+{
+"id": "857",
+"prompt": "Quest 857 \"The Tear of the Moons\" (Level 30, Horde). Laut Guide: Start NPC \"Feegly the Exiled\" in The Barrens bei 48.97, 86.31; Abgabe \"Feegly the Exiled\" in The Barrens bei 48.97, 86.31."
+},
+{
+"id": "1149",
+"prompt": "Quest 1149 \"Test of Faith\" (Level 26, Horde). Laut Guide: Start NPC \"Dorn Plainstalker\" in Thousand Needles bei 53.95, 41.49; Abgabe \"Dorn Plainstalker\" in Thousand Needles bei 53.95, 41.49."
+},
+{
+"id": "4542",
+"prompt": "Quest 4542 \"Message to Freewind Post\" (Level 25, Horde). Laut Guide: Start NPC \"Brave Moonhorn\" in Thousand Needles bei 32.24, 22.17; Abgabe \"Cliffwatcher Longhorn\" in Thousand Needles bei 45.67, 50.74."
+},
+{
+"id": "4767",
+"prompt": "Quest 4767 \"Wind Rider\" (Level 29, Horde). Laut Guide: Start NPC \"Elu\" in Thousand Needles bei 44.93, 48.92; Abgabe \"Elu\" in Thousand Needles bei 44.93, 48.92."
+},
+{
+"id": "4770",
+"prompt": "Quest 4770 \"Homeward Bound\" (Level 29, Horde). Laut Guide: Start NPC \"Pao'ka Swiftmountain\" in Thousand Needles bei 17.89, 40.57; Abgabe \"Motega Firemane\" in Thousand Needles bei 21.54, 32.35."
+},
+{
+"id": "4821",
+"prompt": "Quest 4821 \"Alien Egg\" (Level 26, Horde). Laut Guide: Start NPC \"Hagar Lightninghoof\" in Thousand Needles bei 44.64, 50.29; Abgabe \"Hagar Lightninghoof\" in Thousand Needles bei 44.64, 50.29."
+},
+{
+"id": "4841",
+"prompt": "Quest 4841 \"Pacify the Centaur\" (Level 25, Horde). Laut Guide: Start NPC \"Cliffwatcher Longhorn\" in Thousand Needles bei 45.67, 50.74; Abgabe \"Cliffwatcher Longhorn\" in Thousand Needles bei 45.67, 50.74."
+},
+{
+"id": "4865",
+"prompt": "Quest 4865 \"Serpent Wild\" (Level 26, Horde). Laut Guide: Start NPC \"Hagar Lightninghoof\" in Thousand Needles bei 44.64, 50.29; Abgabe \"Motega Firemane\" in Thousand Needles bei 21.54, 32.35."
+},
+{
+"id": "4904",
+"prompt": "Quest 4904 \"Free at Last\" (Level 29, Horde). Laut Guide: Start NPC \"Lakota Windsong\" in Thousand Needles bei 37.95, 26.45; Abgabe \"Thalia Amberhide\" in Thousand Needles bei 45.97, 51.61."
+},
+{
+"id": "5064",
+"prompt": "Quest 5064 \"Grimtotem Spying\" (Level 28, Horde). Laut Guide: Start NPC \"Cliffwatcher Longhorn\" in Thousand Needles bei 45.67, 50.74; Abgabe \"Cliffwatcher Longhorn\" in Thousand Needles bei 45.67, 50.74."
+},
+{
+"id": "5147",
+"prompt": "Quest 5147 \"WANTED: Arnak Grimtotem\" (Level 29, Horde). Laut Guide: Start Objekt \"Wanted Poster - Arnak Grimtotem\" in Thousand Needles bei 46, 50.86; Abgabe \"Cliffwatcher Longhorn\" in Thousand Needles bei 45.67, 50.74."
+},
+{
+"id": "98069",
+"prompt": "Quest 98069 \"Stolen Freewind Supplies\" (Level 30, Horde). Laut Guide: Start NPC \"Jandia\" in Thousand Needles bei 46.21, 51.51; Abgabe \"Jandia\" in Thousand Needles bei 46.21, 51.51."
+},
+{
+"id": "98070",
+"prompt": "Quest 98070 \"Stop the Screeching\" (Level 30, Horde). Laut Guide: Start NPC \"Jandia\" in Thousand Needles bei 46.21, 51.51; Abgabe \"Jandia\" in Thousand Needles bei 46.21, 51.51."
+},
+{
+"id": "1104",
+"prompt": "Quest 1104 \"Salt Flat Venom\" (Level 30, Horde). Laut Guide: Start NPC \"Fizzle Brassbolts\" in Thousand Needles bei 78.06, 77.13; Abgabe \"Fizzle Brassbolts\" in Thousand Needles bei 78.06, 77.13."
+},
+{
+"id": "1105",
+"prompt": "Quest 1105 \"Hardened Shells\" (Level 30, Horde). Laut Guide: Start NPC \"Wizzle Brassbolts\" in Thousand Needles bei 78.14, 77.12; Abgabe \"Wizzle Brassbolts\" in Thousand Needles bei 78.14, 77.12."
+},
+{
+"id": "1110",
+"prompt": "Quest 1110 \"Rocket Car Parts\" (Level 31, Horde). Laut Guide: Start NPC \"Kravel Koalbeard\" in Thousand Needles bei 77.79, 77.27; Abgabe \"Kravel Koalbeard\" in Thousand Needles bei 77.79, 77.27."
+},
+{
+"id": "1175",
+"prompt": "Quest 1175 \"A Bump in the Road\" (Level 33, Horde). Laut Guide: Start NPC \"Trackmaster Zherin\" in Thousand Needles bei 81.63, 77.95; Abgabe \"Trackmaster Zherin\" in Thousand Needles bei 81.63, 77.95."
+},
+{
+"id": "1176",
+"prompt": "Quest 1176 \"Load Lightening\" (Level 30, Horde). Laut Guide: Start NPC \"Pozzik\" in Thousand Needles bei 80.18, 75.88; Abgabe \"Pozzik\" in Thousand Needles bei 80.18, 75.88."
+},
+{
+"id": "1178",
+"prompt": "Quest 1178 \"Goblin Sponsorship\" (Level 37, Horde). Laut Guide: Start NPC \"Pozzik\" in Thousand Needles bei 80.18, 75.88; Abgabe \"Gazlowe\" in The Barrens bei 62.68, 36.23."
+},
+{
+"id": "1180",
+"prompt": "Quest 1180 \"Goblin Sponsorship\" (Level 37, Horde). Laut Guide: Start NPC \"Gazlowe\" in The Barrens bei 62.68, 36.23; Abgabe \"Wharfmaster Lozgil\" in Stranglethorn Vale bei 26.35, 73.56."
+},
+{
+"id": "5762",
+"prompt": "Quest 5762 \"Hemet Nesingwary\" (Level 31, Horde). Laut Guide: Start NPC \"Kravel Koalbeard\" in Thousand Needles bei 77.79, 77.27; Abgabe \"Hemet Nesingwary\" in Stranglethorn Vale bei 35.66, 10.81."
+},
+{
+"id": "501",
+"prompt": "Quest 501 \"Elixir of Pain\" (Level 24, Horde). Laut Guide: Start NPC \"Apothecary Lydon\" in Hillsbrad Foothills bei 61.44, 19.06; Abgabe \"Apothecary Lydon\" in Hillsbrad Foothills bei 61.44, 19.06."
+},
+{
+"id": "509",
+"prompt": "Quest 509 \"Elixir of Agony\" (Level 28, Horde). Laut Guide: Start NPC \"Apothecary Lydon\" in Hillsbrad Foothills bei 61.44, 19.06; Abgabe \"Apothecary Lydon\" in Hillsbrad Foothills bei 61.44, 19.06."
+},
+{
+"id": "527",
+"prompt": "Quest 527 \"Battle of Hillsbrad\" (Level 24, Horde). Laut Guide: Start NPC \"High Executor Darthalia\" in Hillsbrad Foothills bei 62.33, 20.45; Abgabe \"High Executor Darthalia\" in Hillsbrad Foothills bei 62.33, 20.45."
+},
+{
+"id": "528",
+"prompt": "Quest 528 \"Battle of Hillsbrad\" (Level 25, Horde). Laut Guide: Start NPC \"High Executor Darthalia\" in Hillsbrad Foothills bei 62.33, 20.45; Abgabe \"High Executor Darthalia\" in Hillsbrad Foothills bei 62.33, 20.45."
+},
+{
+"id": "529",
+"prompt": "Quest 529 \"Battle of Hillsbrad\" (Level 26, Horde). Laut Guide: Start NPC \"High Executor Darthalia\" in Hillsbrad Foothills bei 62.33, 20.45; Abgabe \"High Executor Darthalia\" in Hillsbrad Foothills bei 62.33, 20.45."
+},
+{
+"id": "544",
+"prompt": "Quest 544 \"Prison Break In\" (Level 33, Horde). Laut Guide: Start NPC \"Magus Wordeen Voidglare\" in Hillsbrad Foothills bei 61.6, 20.85; Abgabe \"Magus Wordeen Voidglare\" in Hillsbrad Foothills bei 61.6, 20.85."
+},
+{
+"id": "552",
+"prompt": "Quest 552 \"Helcular's Revenge\" (Level 33, Horde). Laut Guide: Start NPC \"Novice Thaivand\" in Hillsbrad Foothills bei 63.88, 19.66; Abgabe \"Novice Thaivand\" in Hillsbrad Foothills bei 63.88, 19.66."
+},
+{
+"id": "556",
+"prompt": "Quest 556 \"Stone Tokens\" (Level 33, Horde). Laut Guide: Start NPC \"Keeper Bel'varil\" in Hillsbrad Foothills bei 61.5, 20.93; Abgabe \"Keeper Bel'varil\" in Hillsbrad Foothills bei 61.5, 20.93."
+},
+{
+"id": "557",
+"prompt": "Quest 557 \"Bracers of Binding\" (Level 33, Horde). Laut Guide: Start NPC \"Keeper Bel'varil\" in Hillsbrad Foothills bei 61.5, 20.93; Abgabe \"Keeper Bel'varil\" in Hillsbrad Foothills bei 61.5, 20.93."
+},
+{
+"id": "567",
+"prompt": "Quest 567 \"Dangerous!\" (Level 28, Horde). Laut Guide: Start Objekt \"Dangerous!\" in Hillsbrad Foothills bei 62.56, 19.66; Abgabe \"High Executor Darthalia\" in Hillsbrad Foothills bei 62.33, 20.45."
+},
+{
+"id": "676",
+"prompt": "Quest 676 \"The Hammer May Fall\" (Level 32, Horde). Laut Guide: Start NPC \"Tallow\" in Hillsbrad Foothills bei 61.87, 19.57; Abgabe \"Drum Fel\" in Arathi Highlands bei 74.24, 33.92."
+},
+{
+"id": "1431",
+"prompt": "Quest 1431 \"Alliance Relations\" (Level 30, Horde). Laut Guide: Start NPC \"Craven Drok\" in Orgrimmar bei 51.3, 45.9; Abgabe \"Keldran\" in Orgrimmar bei 22.56, 52.63."
+},
+{
+"id": "79948",
+"prompt": "Quest 79948 \"Defensive Magics 101\" (Level 35, Horde). Laut Guide: Start Objekt \"Manual\" in Alterac Mountains bei 48.4, 57.6; Abgabe \"Owen Thadd\" in Undercity bei 73.4, 33."
+},
+{
+"id": "79949",
+"prompt": "Quest 79949 \"A Web of Lies: Debunking Myths and Legends\" (Level 35, Horde). Laut Guide: Start Objekt \"Scrolls\" in Arathi Highlands bei 73.6, 65.2; Abgabe \"Owen Thadd\" in Undercity bei 73.4, 33."
+},
+{
+"id": "93680",
+"prompt": "Quest 93680 \"Key to the City\" (Level 33, Horde). Laut Guide: Start NPC \"Magus Wordeen Voidglare\" in Hillsbrad Foothills bei 61.6, 20.85; Abgabe \"Magus Wordeen Voidglare\" in Hillsbrad Foothills bei 61.6, 20.85."
+},
+{
+"id": "96986",
+"prompt": "Quest 96986 \"The Grave Knight\" (Level 33, Horde). Laut Guide: Start NPC \"Melisara\" in Hillsbrad Foothills bei 62.63, 20.65; Abgabe \"Melisara\" in Hillsbrad Foothills bei 62.63, 20.65."
+},
+{
+"id": "655",
+"prompt": "Quest 655 \"Hammerfall\" (Level 34, Horde). Laut Guide: Start NPC \"Gor'mul\" in Arathi Highlands bei 72.64, 33.93; Abgabe \"Tor'gan\" in Arathi Highlands bei 74.72, 36.29."
+},
+{
+"id": "671",
+"prompt": "Quest 671 \"Foul Magics\" (Level 33, Horde). Laut Guide: Start NPC \"Tor'gan\" in Arathi Highlands bei 74.72, 36.29; Abgabe \"Tor'gan\" in Arathi Highlands bei 74.72, 36.29."
+},
+{
+"id": "672",
+"prompt": "Quest 672 \"Raising Spirits\" (Level 34, Horde). Laut Guide: Start NPC \"Tor'gan\" in Arathi Highlands bei 74.72, 36.29; Abgabe \"Tor'gan\" in Arathi Highlands bei 74.72, 36.29."
+},
+{
+"id": "674",
+"prompt": "Quest 674 \"Raising Spirits\" (Level 34, Horde). Laut Guide: Start NPC \"Tor'gan\" in Arathi Highlands bei 74.72, 36.29; Abgabe \"Gor'mul\" in Arathi Highlands bei 72.64, 33.93."
+},
+{
+"id": "675",
+"prompt": "Quest 675 \"Raising Spirits\" (Level 34, Horde). Laut Guide: Start NPC \"Gor'mul\" in Arathi Highlands bei 72.64, 33.93; Abgabe \"Tor'gan\" in Arathi Highlands bei 74.72, 36.29."
+},
+{
+"id": "677",
+"prompt": "Quest 677 \"Call to Arms\" (Level 32, Horde). Laut Guide: Start NPC \"Drum Fel\" in Arathi Highlands bei 74.24, 33.92; Abgabe \"Drum Fel\" in Arathi Highlands bei 74.24, 33.92."
+},
+{
+"id": "701",
+"prompt": "Quest 701 \"Guile of the Raptor\" (Level 37, Horde). Laut Guide: Start NPC \"Tor'gan\" in Arathi Highlands bei 74.72, 36.29; Abgabe \"Tor'gan\" in Arathi Highlands bei 74.72, 36.29."
+},
+{
+"id": "702",
+"prompt": "Quest 702 \"Guile of the Raptor\" (Level 37, Horde). Laut Guide: Start NPC \"Tor'gan\" in Arathi Highlands bei 74.72, 36.29; Abgabe \"Gor'mul\" in Arathi Highlands bei 72.64, 33.93."
+},
+{
+"id": "847",
+"prompt": "Quest 847 \"Guile of the Raptor\" (Level 37, Horde). Laut Guide: Start NPC \"Gor'mul\" in Arathi Highlands bei 72.64, 33.93; Abgabe \"Tor'gan\" in Arathi Highlands bei 74.72, 36.29."
+},
+{
+"id": "97539",
+"prompt": "Quest 97539 \"Silky Sutures\" (Level 36, Horde). Laut Guide: Start NPC \"Doctor Gregory Victor\" in Arathi Highlands bei 73.41, 36.89; Abgabe \"Doctor Gregory Victor\" in Arathi Highlands bei 73.41, 36.89."
+},
+{
+"id": "185",
+"prompt": "Quest 185 \"Tiger Mastery\" (Level 31, Horde). Laut Guide: Start NPC \"Ajeck Rouack\" in Stranglethorn Vale bei 35.62, 10.62; Abgabe \"Ajeck Rouack\" in Stranglethorn Vale bei 35.62, 10.62."
+},
+{
+"id": "186",
+"prompt": "Quest 186 \"Tiger Mastery\" (Level 33, Horde). Laut Guide: Start NPC \"Ajeck Rouack\" in Stranglethorn Vale bei 35.62, 10.62; Abgabe \"Ajeck Rouack\" in Stranglethorn Vale bei 35.62, 10.62."
+},
+{
+"id": "187",
+"prompt": "Quest 187 \"Tiger Mastery\" (Level 35, Horde). Laut Guide: Start NPC \"Ajeck Rouack\" in Stranglethorn Vale bei 35.62, 10.62; Abgabe \"Ajeck Rouack\" in Stranglethorn Vale bei 35.62, 10.62."
+},
+{
+"id": "189",
+"prompt": "Quest 189 \"Bloodscalp Ears\" (Level 35, Horde). Laut Guide: Start NPC \"Kebok\" in Stranglethorn Vale bei 27, 77.13; Abgabe \"Kebok\" in Stranglethorn Vale bei 27, 77.13."
+},
+{
+"id": "190",
+"prompt": "Quest 190 \"Panther Mastery\" (Level 31, Horde). Laut Guide: Start NPC \"Sir S. J. Erlgadin\" in Stranglethorn Vale bei 35.55, 10.55; Abgabe \"Sir S. J. Erlgadin\" in Stranglethorn Vale bei 35.55, 10.55."
+},
+{
+"id": "191",
+"prompt": "Quest 191 \"Panther Mastery\" (Level 33, Horde). Laut Guide: Start NPC \"Sir S. J. Erlgadin\" in Stranglethorn Vale bei 35.55, 10.55; Abgabe \"Sir S. J. Erlgadin\" in Stranglethorn Vale bei 35.55, 10.55."
+},
+{
+"id": "194",
+"prompt": "Quest 194 \"Raptor Mastery\" (Level 34, Horde). Laut Guide: Start NPC \"Hemet Nesingwary\" in Stranglethorn Vale bei 35.66, 10.81; Abgabe \"Hemet Nesingwary\" in Stranglethorn Vale bei 35.66, 10.81."
+},
+{
+"id": "195",
+"prompt": "Quest 195 \"Raptor Mastery\" (Level 36, Horde). Laut Guide: Start NPC \"Hemet Nesingwary\" in Stranglethorn Vale bei 35.66, 10.81; Abgabe \"Hemet Nesingwary\" in Stranglethorn Vale bei 35.66, 10.81."
+},
+{
+"id": "201",
+"prompt": "Quest 201 \"Investigate the Camp\" (Level 32, Horde). Laut Guide: Start NPC \"Krazek\" in Stranglethorn Vale bei 26.95, 77.21; Abgabe \"Krazek\" in Stranglethorn Vale bei 26.95, 77.21."
+},
+{
+"id": "213",
+"prompt": "Quest 213 \"Hostile Takeover\" (Level 36, Horde). Laut Guide: Start NPC \"Kebok\" in Stranglethorn Vale bei 27, 77.13; Abgabe \"Kebok\" in Stranglethorn Vale bei 27, 77.13."
+},
+{
+"id": "568",
+"prompt": "Quest 568 \"The Defense of Grom'gol\" (Level 36, Horde). Laut Guide: Start NPC \"Commander Aggro'gosh\" in Stranglethorn Vale bei 32.17, 28.9; Abgabe \"Commander Aggro'gosh\" in Stranglethorn Vale bei 32.17, 28.9."
+},
+{
+"id": "569",
+"prompt": "Quest 569 \"The Defense of Grom'gol\" (Level 37, Horde). Laut Guide: Start NPC \"Commander Aggro'gosh\" in Stranglethorn Vale bei 32.17, 28.9; Abgabe \"Commander Aggro'gosh\" in Stranglethorn Vale bei 32.17, 28.9."
+},
+{
+"id": "575",
+"prompt": "Quest 575 \"Supply and Demand\" (Level 31, Horde). Laut Guide: Start NPC \"Drizzlik\" in Stranglethorn Vale bei 28.29, 77.59; Abgabe \"Drizzlik\" in Stranglethorn Vale bei 28.29, 77.59."
+},
+{
+"id": "581",
+"prompt": "Quest 581 \"Hunt for Yenniku\" (Level 34, Horde). Laut Guide: Start NPC \"Nimboya\" in Stranglethorn Vale bei 32.16, 27.72; Abgabe \"Nimboya\" in Stranglethorn Vale bei 32.16, 27.72."
+},
+{
+"id": "582",
+"prompt": "Quest 582 \"Headhunting\" (Level 37, Horde). Laut Guide: Start NPC \"Nimboya\" in Stranglethorn Vale bei 32.16, 27.72; Abgabe \"Nimboya\" in Stranglethorn Vale bei 32.16, 27.72."
+},
+{
+"id": "583",
+"prompt": "Quest 583 \"Welcome to the Jungle\" (Level 30, Horde). Laut Guide: Start NPC \"Barnil Stonepot\" in Stranglethorn Vale bei 35.66, 10.53; Abgabe \"Hemet Nesingwary\" in Stranglethorn Vale bei 35.66, 10.81."
+},
+{
+"id": "596",
+"prompt": "Quest 596 \"Bloody Bone Necklaces\" (Level 37, Horde). Laut Guide: Start NPC \"Kin'weelay\" in Stranglethorn Vale bei 32.27, 27.71; Abgabe \"Kin'weelay\" in Stranglethorn Vale bei 32.27, 27.71."
+},
+{
+"id": "605",
+"prompt": "Quest 605 \"Singing Blue Shards\" (Level 35, Horde). Laut Guide: Start NPC \"Crank Fizzlebub\" in Stranglethorn Vale bei 27.12, 77.21; Abgabe \"Crank Fizzlebub\" in Stranglethorn Vale bei 27.12, 77.21."
+},
+{
+"id": "629",
+"prompt": "Quest 629 \"The Vile Reef\" (Level 37, Horde). Laut Guide: Start NPC \"Kin'weelay\" in Stranglethorn Vale bei 32.27, 27.71; Abgabe \"Kin'weelay\" in Stranglethorn Vale bei 32.27, 27.71."
+},
+{
+"id": "97328",
+"prompt": "Quest 97328 \"Anything of Value\" (Level 35, Horde). Laut Guide: Start Objekt \"Thoroughly Scavenged Supplies\" in Stranglethorn Vale bei 31.47, 12.88; Abgabe \"Wharfmaster Lozgil\" in Stranglethorn Vale bei 26.35, 73.56."
+},
+{
+"id": "97329",
+"prompt": "Quest 97329 \"Where's the Key?\" (Level 35, Horde). Laut Guide: Start NPC \"Zimmix Sputterspark\" in Stranglethorn Vale bei 23.46, 12.79; Abgabe \"Zimmix Sputterspark\" in Stranglethorn Vale bei 23.46, 12.79."
+},
+{
+"id": "97453",
+"prompt": "Quest 97453 \"Weed Whacked\" (Level 38, Horde). Laut Guide: Start NPC \"Gemmil\" in Stranglethorn Vale bei 32.77, 28.45; Abgabe \"Nerrist\" in Stranglethorn Vale bei 32.7, 29.23."
+},
+{
+"id": "570",
+"prompt": "Quest 570 \"Mok'thardin's Enchantment\" (Level 38, Horde). Laut Guide: Start NPC \"Far Seer Mok'thardin\" in Stranglethorn Vale bei 32.12, 29.24; Abgabe \"Far Seer Mok'thardin\" in Stranglethorn Vale bei 32.12, 29.24."
+},
+{
+"id": "577",
+"prompt": "Quest 577 \"Some Assembly Required\" (Level 36, Horde). Laut Guide: Start NPC \"Drizzlik\" in Stranglethorn Vale bei 28.29, 77.59; Abgabe \"Drizzlik\" in Stranglethorn Vale bei 28.29, 77.59."
+},
+{
+"id": "93786",
+"prompt": "Quest 93786 \"A Message in Blood\" (Level 36, Horde). Laut Guide: Start NPC \"Krom'rosh\" in Riverglades bei 59.39, 45.63; Abgabe \"Krom'rosh\" in Riverglades bei 59.39, 45.63."
+},
+{
+"id": "93787",
+"prompt": "Quest 93787 \"Food for the Taking\" (Level 36, Horde). Laut Guide: Start NPC \"Krom'rosh\" in Riverglades bei 59.39, 45.63; Abgabe \"Krom'rosh\" in Riverglades bei 59.39, 45.63."
+},
+{
+"id": "93788",
+"prompt": "Quest 93788 \"Borrowed Blades\" (Level 38, Horde). Laut Guide: Start NPC \"Kreza Darkthorn\" in Riverglades bei 59.92, 45.97; Abgabe \"Kreza Darkthorn\" in Riverglades bei 59.92, 45.97."
+},
+{
+"id": "93976",
+"prompt": "Quest 93976 \"The Goblin Trader\" (Level 36, Horde). Laut Guide: Start NPC \"Kreza Darkthorn\" in Riverglades bei 59.92, 45.97; Abgabe \"Friz Frazzlespark\" in Riverglades bei 77.1, 52.9."
+},
+{
+"id": "94480",
+"prompt": "Quest 94480 \"A Gift From Our Enemies\" (Level 36, Horde). Laut Guide: Start NPC \"Krom'rosh\" in Riverglades bei 59.39, 45.63; Abgabe \"Gorg\" in Riverglades bei 58.58, 44.61."
+},
+{
+"id": "94481",
+"prompt": "Quest 94481 \"A Serving of Strength\" (Level 38, Horde). Laut Guide: Start NPC \"Gorg\" in Riverglades bei 58.58, 44.61; Abgabe \"Gorg\" in Riverglades bei 58.58, 44.61."
+},
+{
+"id": "94483",
+"prompt": "Quest 94483 \"Show Them How It's Done\" (Level 39, Horde). Laut Guide: Start NPC \"Krom'rosh\" in Riverglades bei 59.39, 45.63; Abgabe \"Krom'rosh\" in Riverglades bei 59.39, 45.63."
+},
+{
+"id": "94532",
+"prompt": "Quest 94532 \"Gnoll Infestation\" (Level 38, Horde). Laut Guide: Start NPC \"Neza Bloodsnout\" in Riverglades bei 60.46, 47.86; Abgabe \"Neza Bloodsnout\" in Riverglades bei 60.46, 47.86."
+},
+{
+"id": "94535",
+"prompt": "Quest 94535 \"Bristle Hills Bandits\" (Level 38, Horde). Laut Guide: Start NPC \"Kreza Darkthorn\" in Riverglades bei 59.92, 45.97; Abgabe \"Kreza Darkthorn\" in Riverglades bei 59.92, 45.97."
+},
+{
+"id": "94961",
+"prompt": "Quest 94961 \"Biting the Hand\" (Level 40, Horde). Laut Guide: Start NPC \"Fuzzle\" in Riverglades bei 47.31, 51.41; Abgabe \"Fuzzle\" in Riverglades bei 47.31, 51.41."
+},
+{
+"id": "95062",
+"prompt": "Quest 95062 \"Frazzlespark's Crate\" (Level 36, Horde). Laut Guide: Start NPC \"Friz Frazzlespark\" in Riverglades bei 77.1, 52.9; Abgabe \"Krom'rosh\" in Riverglades bei 59.39, 45.63."
+},
+{
+"id": "95121",
+"prompt": "Quest 95121 \"A Taste of the Sea\" (Level 40, Horde). Laut Guide: Start NPC \"Fimbo Greasemitz\" in Riverglades bei 79.02, 54.2; Abgabe \"Fimbo Greasemitz\" in Riverglades bei 79.02, 54.2."
+},
+{
+"id": "95141",
+"prompt": "Quest 95141 \"Report to Rog'mar\" (Level 38, Horde). Laut Guide: Start NPC \"Commander Aggro'gosh\" in Stranglethorn Vale bei 32.17, 28.9; Abgabe \"Krom'rosh\" in Riverglades bei 59.39, 45.63."
+},
+{
+"id": "95144",
+"prompt": "Quest 95144 \"Overseas Delivery\" (Level 38, Horde). Laut Guide: Start NPC \"Innkeeper Fizzgrimble\" in Tanaris bei 52.51, 27.91; Abgabe \"Friz Frazzlespark\" in Riverglades bei 77.1, 52.9."
+},
+{
+"id": "95951",
+"prompt": "Quest 95951 \"Fetch 'n' Fletch\" (Level 38, Horde). Laut Guide: Start NPC \"Tan'jani\" in Riverglades bei 58.13, 45.32; Abgabe \"Tan'jani\" in Riverglades bei 58.13, 45.32."
+},
+{
+"id": "95955",
+"prompt": "Quest 95955 \"Stick 'Em\" (Level 39, Horde). Laut Guide: Start NPC \"Tan'jani\" in Riverglades bei 58.13, 45.32; Abgabe \"Tan'jani\" in Riverglades bei 58.13, 45.32."
+},
+{
+"id": "96103",
+"prompt": "Quest 96103 \"A Feast for Buzzards\" (Level 38, Horde). Laut Guide: Start NPC \"Picked Carcass\" in Riverglades bei 61.64, 58.82; Abgabe \"Neza Bloodsnout\" in Riverglades bei 60.46, 47.86."
+},
+{
+"id": "96104",
+"prompt": "Quest 96104 \"Song of the Strider\" (Level 39, Horde). Laut Guide: Start NPC \"Neza Bloodsnout\" in Riverglades bei 60.46, 47.86; Abgabe \"Neza Bloodsnout\" in Riverglades bei 60.46, 47.86."
+},
+{
+"id": "96107",
+"prompt": "Quest 96107 \"Feathers for Fletching\" (Level 40, Horde). Laut Guide: Start NPC \"Neza Bloodsnout\" in Riverglades bei 60.46, 47.86; Abgabe \"Neza Bloodsnout\" in Riverglades bei 60.46, 47.86."
+},
+{
+"id": "96108",
+"prompt": "Quest 96108 \"Poison Tips\" (Level 40, Horde). Laut Guide: Start NPC \"Neza Bloodsnout\" in Riverglades bei 60.46, 47.86; Abgabe \"Neza Bloodsnout\" in Riverglades bei 60.46, 47.86."
+},
+{
+"id": "96109",
+"prompt": "Quest 96109 \"A Hunter's Quiver\" (Level 40, Horde). Laut Guide: Start NPC \"Neza Bloodsnout\" in Riverglades bei 60.46, 47.86; Abgabe \"Neza Bloodsnout\" in Riverglades bei 60.46, 47.86."
+},
+{
+"id": "94556",
+"prompt": "Quest 94556 \"Jom-jom's Escape\" (Level 42, Horde). Laut Guide: Start NPC \"Jom-jom\" in Riverglades bei 73.39, 24.72; Abgabe \"Clugfist\" in Riverglades bei 64.5, 14.69."
+},
+{
+"id": "94672",
+"prompt": "Quest 94672 \"Encroaching Twilight\" (Level 41, Horde). Laut Guide: Start NPC \"Tran'gul\" in Riverglades bei 59.51, 43.96; Abgabe \"Tran'gul\" in Riverglades bei 59.51, 43.96."
+},
+{
+"id": "94680",
+"prompt": "Quest 94680 \"Twilight Missives\" (Level 41, Horde). Laut Guide: Start NPC \"Tran'gul\" in Riverglades bei 59.51, 43.96; Abgabe \"Tran'gul\" in Riverglades bei 59.51, 43.96."
+},
+{
+"id": "94727",
+"prompt": "Quest 94727 \"Digging for Answers\" (Level 40, Horde). Laut Guide: Start NPC \"Tran'gul\" in Riverglades bei 59.51, 43.96; Abgabe \"Clubtoe\" in Riverglades bei 49.95, 46.99."
+},
+{
+"id": "95118",
+"prompt": "Quest 95118 \"Saltwater Savages\" (Level 41, Horde). Laut Guide: Start NPC \"Wharfmaster Whizzbuzz\" in Riverglades bei 79.45, 52.71; Abgabe \"Wharfmaster Whizzbuzz\" in Riverglades bei 79.45, 52.71."
+},
+{
+"id": "95162",
+"prompt": "Quest 95162 \"Paletusk Harvesting\" (Level 41, Horde). Laut Guide: Start NPC \"Na'zok\" in Riverglades bei 70.73, 28.09; Abgabe \"Na'zok\" in Riverglades bei 70.73, 28.09."
+},
+{
+"id": "95417",
+"prompt": "Quest 95417 \"The Purple Ones\" (Level 40, Horde). Laut Guide: Start NPC \"Clubtoe\" in Riverglades bei 49.95, 46.99; Abgabe \"Twilight Brute\" in Riverglades bei 47.95, 48.02."
+},
+{
+"id": "95601",
+"prompt": "Quest 95601 \"The Purple Ones\" (Level 40, Horde). Laut Guide: Start NPC \"Twilight Brute\" in Riverglades bei 47.95, 48.02; Abgabe \"Clubtoe\" in Riverglades bei 49.95, 46.99."
+},
+{
+"id": "95602",
+"prompt": "Quest 95602 \"Sickening Lights\" (Level 40, Horde). Laut Guide: Start NPC \"Clubtoe\" in Riverglades bei 49.95, 46.99; Abgabe \"Clubtoe\" in Riverglades bei 49.95, 46.99."
+},
+{
+"id": "95792",
+"prompt": "Quest 95792 \"Clear 'em Out\" (Level 42, Horde). Laut Guide: Start NPC \"Gelinda Coppergleam\" in Riverglades bei 30.21, 69.07; Abgabe \"Gelinda Coppergleam\" in Riverglades bei 30.21, 69.07."
+},
+{
+"id": "95934",
+"prompt": "Quest 95934 \"Proof of Profit\" (Level 42, Horde). Laut Guide: Start NPC \"Gelinda Coppergleam\" in Riverglades bei 30.21, 69.07; Abgabe \"Gelinda Coppergleam\" in Riverglades bei 30.21, 69.07."
+},
+{
+"id": "95119",
+"prompt": "Quest 95119 \"Unfriendly Competition\" (Level 43, Horde). Laut Guide: Start NPC \"Wharfmaster Whizzbuzz\" in Riverglades bei 79.45, 52.71; Abgabe \"Wharfmaster Whizzbuzz\" in Riverglades bei 79.45, 52.71."
+},
+{
+"id": "95122",
+"prompt": "Quest 95122 \"Unchecked Expansion\" (Level 44, Horde). Laut Guide: Start NPC \"Wharfmaster Whizzbuzz\" in Riverglades bei 79.45, 52.71; Abgabe \"Wharfmaster Whizzbuzz\" in Riverglades bei 79.45, 52.71."
+},
+{
+"id": "95123",
+"prompt": "Quest 95123 \"A Blast Ye Scurvy Dogs!\" (Level 44, Horde). Laut Guide: Start NPC \"Wharfmaster Whizzbuzz\" in Riverglades bei 79.45, 52.71; Abgabe \"Wharfmaster Whizzbuzz\" in Riverglades bei 79.45, 52.71."
+},
+{
+"id": "95165",
+"prompt": "Quest 95165 \"See Ya, Scallywags!\" (Level 44, Horde). Laut Guide: Start NPC \"Wharfmaster Whizzbuzz\" in Riverglades bei 79.45, 52.71; Abgabe \"Wharfmaster Whizzbuzz\" in Riverglades bei 79.45, 52.71."
+},
+{
+"id": "95288",
+"prompt": "Quest 95288 \"Smuggler's Paradise\" (Level 43, Horde). Laut Guide: Start NPC \"Friz Frazzlespark\" in Riverglades bei 77.1, 52.9; Abgabe \"Friz Frazzlespark\" in Riverglades bei 77.1, 52.9."
+},
+{
+"id": "95163",
+"prompt": "Quest 95163 \"Drive Them Back\" (Level 40, Horde). Laut Guide: Start NPC \"Na'zok\" in Riverglades bei 70.73, 28.09; Abgabe \"Na'zok\" in Riverglades bei 70.73, 28.09."
+},
+{
+"id": "95183",
+"prompt": "Quest 95183 \"Step One: Rock\" (Level 41, Horde). Laut Guide: Start NPC \"Gorgegut\" in Riverglades bei 69.64, 25.93; Abgabe \"Hamur\" in Riverglades bei 67.24, 21.75."
+},
+{
+"id": "95254",
+"prompt": "Quest 95254 \"WANTED: Trapclaw\" (Level 42, Horde). Laut Guide: Start Objekt \"WANTED!\" in Riverglades bei 78.49, 53.94; Abgabe \"Fimbo Greasemitz\" in Riverglades bei 79.02, 54.2."
+},
+{
+"id": "95260",
+"prompt": "Quest 95260 \"Terrors From the Deep\" (Level 42, Horde). Laut Guide: Start Objekt \"Painted Hide\" in Riverglades bei 72.36, 61.9; Abgabe \"Argo Brinewhistle\" in Riverglades bei 79.95, 52.49."
+},
+{
+"id": "95261",
+"prompt": "Quest 95261 \"It Takes Guts\" (Level 42, Horde). Laut Guide: Start NPC \"Argo Brinewhistle\" in Riverglades bei 79.95, 52.49; Abgabe \"Argo Brinewhistle\" in Riverglades bei 79.95, 52.49."
+},
+{
+"id": "95293",
+"prompt": "Quest 95293 \"Smuggler's Special\" (Level 42, Horde). Laut Guide: Start NPC \"Friz Frazzlespark\" in Riverglades bei 77.1, 52.9; Abgabe \"Captain Bentcoin\" in Riverglades bei 91.26, 39.72."
+},
+{
+"id": "95294",
+"prompt": "Quest 95294 \"Smuggler's Bargain\" (Level 42, Horde). Laut Guide: Start NPC \"Captain Haynes\" in Riverglades bei 91.2, 39.75; Abgabe \"Friz Frazzlespark\" in Riverglades bei 77.1, 52.9."
+},
+{
+"id": "96063",
+"prompt": "Quest 96063 \"Gaseous Gold\" (Level 38, Horde). Laut Guide: Start NPC \"Sleebo Fizzlespout\" in Riverglades bei 68.15, 48.57; Abgabe \"Sleebo Fizzlespout\" in Riverglades bei 68.15, 48.57."
+},
+{
+"id": "96067",
+"prompt": "Quest 96067 \"Rock 'em and Sock 'em\" (Level 40, Horde). Laut Guide: Start NPC \"Sleebo Fizzlespout\" in Riverglades bei 68.15, 48.57; Abgabe \"Sleebo Fizzlespout\" in Riverglades bei 68.15, 48.57."
+},
+{
+"id": "992",
+"prompt": "Quest 992 \"Gadgetzan Water Survey\" (Level 46, Horde). Laut Guide: Start NPC \"Senior Surveyor Fizzledowser\" in Tanaris bei 50.21, 27.48; Abgabe \"Senior Surveyor Fizzledowser\" in Tanaris bei 50.21, 27.48."
+},
+{
+"id": "1690",
+"prompt": "Quest 1690 \"Wastewander Justice\" (Level 43, Horde). Laut Guide: Start NPC \"Chief Engineer Bilgewhizzle\" in Tanaris bei 52.46, 28.51; Abgabe \"Chief Engineer Bilgewhizzle\" in Tanaris bei 52.46, 28.51."
+},
+{
+"id": "1691",
+"prompt": "Quest 1691 \"More Wastewander Justice\" (Level 44, Horde). Laut Guide: Start NPC \"Chief Engineer Bilgewhizzle\" in Tanaris bei 52.46, 28.51; Abgabe \"Chief Engineer Bilgewhizzle\" in Tanaris bei 52.46, 28.51."
+},
+{
+"id": "1707",
+"prompt": "Quest 1707 \"Water Pouch Bounty\" (Level 44, Horde). Laut Guide: Start NPC \"Spigot Operator Luglunket\" in Tanaris bei 52.49, 28.45; Abgabe \"Spigot Operator Luglunket\" in Tanaris bei 52.49, 28.45."
+},
+{
+"id": "2875",
+"prompt": "Quest 2875 \"WANTED: Andre Firebeard\" (Level 45, Horde). Laut Guide: Start Objekt \"Wanted Poster\" in Tanaris bei 66.82, 22.29; Abgabe \"Security Chief Bilgewhizzle\" in Tanaris bei 67.06, 23.89."
+},
+{
+"id": "8365",
+"prompt": "Quest 8365 \"Pirate Hats Ahoy!\" (Level 45, Horde). Laut Guide: Start NPC \"Haughty Modiste\" in Tanaris bei 66.56, 22.27; Abgabe \"Haughty Modiste\" in Tanaris bei 66.56, 22.27."
+},
+{
+"id": "8366",
+"prompt": "Quest 8366 \"Southsea Shakedown\" (Level 45, Horde). Laut Guide: Start NPC \"Security Chief Bilgewhizzle\" in Tanaris bei 67.06, 23.89; Abgabe \"Security Chief Bilgewhizzle\" in Tanaris bei 67.06, 23.89."
+},
+{
+"id": "95296",
+"prompt": "Quest 95296 \"Shipping and Handling\" (Level 40, Horde). Laut Guide: Start NPC \"Friz Frazzlespark\" in Riverglades bei 77.1, 52.9; Abgabe \"Wharfmaster Steamfizzle\" in Tanaris bei 67.6, 23.15."
+},
+{
+"id": "95312",
+"prompt": "Quest 95312 \"Coming to Collect\" (Level 40, Horde). Laut Guide: Start NPC \"Tazzik\" in Tanaris bei 67.35, 23.98; Abgabe \"Fizbuz Mithril\" in Tanaris bei 51.66, 27.83."
+},
+{
+"id": "95383",
+"prompt": "Quest 95383 \"Shipping and Handling\" (Level 40, Horde). Laut Guide: Start NPC \"Wharfmaster Steamfizzle\" in Tanaris bei 67.6, 23.15; Abgabe \"Tazzik\" in Tanaris bei 67.35, 23.98."
+},
+{
+"id": "2822",
+"prompt": "Quest 2822 \"The Mark of Quality\" (Level 46, Horde). Laut Guide: Start NPC \"Jangdor Swiftstrider\" in Feralas bei 74.43, 42.91; Abgabe \"Jangdor Swiftstrider\" in Feralas bei 74.43, 42.91."
+},
+{
+"id": "2862",
+"prompt": "Quest 2862 \"War on the Woodpaw\" (Level 42, Horde). Laut Guide: Start NPC \"Hadoken Swiftstrider\" in Feralas bei 74.91, 42.46; Abgabe \"Hadoken Swiftstrider\" in Feralas bei 74.91, 42.46."
+},
+{
+"id": "2863",
+"prompt": "Quest 2863 \"Alpha Strike\" (Level 43, Horde). Laut Guide: Start NPC \"Hadoken Swiftstrider\" in Feralas bei 74.91, 42.46; Abgabe \"Hadoken Swiftstrider\" in Feralas bei 74.91, 42.46."
+},
+{
+"id": "2902",
+"prompt": "Quest 2902 \"Woodpaw Investigation\" (Level 43, Horde). Laut Guide: Start NPC \"Hadoken Swiftstrider\" in Feralas bei 74.91, 42.46; Abgabe \"Woodpaw Battle Map\" in Feralas bei 71.63, 55.92."
+},
+{
+"id": "2903",
+"prompt": "Quest 2903 \"The Battle Plans\" (Level 43, Horde). Laut Guide: Start Objekt \"Woodpaw Battle Map\" in Feralas bei 71.63, 55.92; Abgabe \"Hadoken Swiftstrider\" in Feralas bei 74.91, 42.46."
+},
+{
+"id": "2973",
+"prompt": "Quest 2973 \"A New Cloak's Sheen\" (Level 45, Horde). Laut Guide: Start NPC \"Krueg Skullsplitter\" in Feralas bei 75.94, 42.74; Abgabe \"Krueg Skullsplitter\" in Feralas bei 75.94, 42.74."
+},
+{
+"id": "2974",
+"prompt": "Quest 2974 \"A Grim Discovery\" (Level 45, Horde). Laut Guide: Start NPC \"Krueg Skullsplitter\" in Feralas bei 75.94, 42.74; Abgabe \"Krueg Skullsplitter\" in Feralas bei 75.94, 42.74."
+},
+{
+"id": "2975",
+"prompt": "Quest 2975 \"The Ogres of Feralas\" (Level 43, Horde). Laut Guide: Start NPC \"Rok Orhan\" in Feralas bei 75.8, 43.58; Abgabe \"Rok Orhan\" in Feralas bei 75.8, 43.58."
+},
+{
+"id": "2980",
+"prompt": "Quest 2980 \"The Ogres of Feralas\" (Level 44, Horde). Laut Guide: Start NPC \"Rok Orhan\" in Feralas bei 75.8, 43.58; Abgabe \"Rok Orhan\" in Feralas bei 75.8, 43.58."
+},
+{
+"id": "2987",
+"prompt": "Quest 2987 \"Gordunni Cobalt\" (Level 43, Horde). Laut Guide: Start NPC \"Orwin Gizzmick\" in Feralas bei 75.7, 44.31; Abgabe \"Orwin Gizzmick\" in Feralas bei 75.7, 44.31."
+},
+{
+"id": "7730",
+"prompt": "Quest 7730 \"Zukk'ash Infestation\" (Level 45, Horde). Laut Guide: Start NPC \"Hadoken Swiftstrider\" in Feralas bei 74.91, 42.46; Abgabe \"Hadoken Swiftstrider\" in Feralas bei 74.91, 42.46."
+},
+{
+"id": "7731",
+"prompt": "Quest 7731 \"Stinglasher\" (Level 47, Horde). Laut Guide: Start NPC \"Hadoken Swiftstrider\" in Feralas bei 74.91, 42.46; Abgabe \"Hadoken Swiftstrider\" in Feralas bei 74.91, 42.46."
+},
+{
+"id": "7734",
+"prompt": "Quest 7734 \"Improved Quality\" (Level 48, Horde). Laut Guide: Start NPC \"Jangdor Swiftstrider\" in Feralas bei 74.43, 42.91; Abgabe \"Jangdor Swiftstrider\" in Feralas bei 74.43, 42.91."
+},
+{
+"id": "92914",
+"prompt": "Quest 92914 \"Strange Pylons\" (Level 43, Horde). Laut Guide: Start Objekt \"Shen'dralar Pylon\" in Shen'dralas bei 43.68, 34.74; Abgabe \"Mordent Evenshade\" in Shen'dralas bei 35.17, 46.61."
+},
+{
+"id": "93016",
+"prompt": "Quest 93016 \"A Brief History Lesson\" (Level 43, Horde). Laut Guide: Start NPC \"Mordent Evenshade\" in Shen'dralas bei 35.17, 46.61; Abgabe \"Mordent Evenshade\" in Shen'dralas bei 35.17, 46.61."
+},
+{
+"id": "93341",
+"prompt": "Quest 93341 \"Forlorn Gardens\" (Level 43, Horde). Laut Guide: Start NPC \"Mithera\" in Shen'dralas bei 53.32, 76.02; Abgabe \"Mithera\" in Shen'dralas bei 53.32, 76.02."
+},
+{
+"id": "93362",
+"prompt": "Quest 93362 \"What They've Done to My Peonies\" (Level 43, Horde). Laut Guide: Start NPC \"Mithera\" in Shen'dralas bei 53.32, 76.02; Abgabe \"Mithera\" in Shen'dralas bei 53.32, 76.02."
+},
+{
+"id": "93394",
+"prompt": "Quest 93394 \"Meeting the Magister\" (Level 43, Horde). Laut Guide: Start NPC \"Mordent Evenshade\" in Shen'dralas bei 35.17, 46.61; Abgabe \"Magister Kirandis\" in Shen'dralas bei 47.37, 76.46."
+},
+{
+"id": "93594",
+"prompt": "Quest 93594 \"Word of the Woods\" (Level 43, Horde). Laut Guide: Start NPC \"Mithera\" in Shen'dralas bei 53.32, 76.02; Abgabe \"Woodwyrd\" in Shen'dralas bei 69.66, 71.78."
+},
+{
+"id": "96010",
+"prompt": "Quest 96010 \"Fragments of the Pylons\" (Level 41, Horde). Laut Guide: Start NPC \"Mordent Evenshade\" in Shen'dralas bei 35.17, 46.61; Abgabe \"Mordent Evenshade\" in Shen'dralas bei 35.17, 46.61."
+},
+{
+"id": "96018",
+"prompt": "Quest 96018 \"Powering the Pylons\" (Level 43, Horde). Laut Guide: Start NPC \"Mordent Evenshade\" in Shen'dralas bei 35.17, 46.61; Abgabe \"Mordent Evenshade\" in Shen'dralas bei 35.17, 46.61."
+},
+{
+"id": "99257",
+"prompt": "Quest 99257 \"A Heart of Crystal\" (Level 43, Horde). Laut Guide: Start NPC \"Historian Biraxas\" in Shen'dralas bei 46, 78.22; Abgabe \"Historian Biraxas\" in Shen'dralas bei 46, 78.22."
+},
+{
+"id": "10",
+"prompt": "Quest 10 \"The Scrimshank Redemption\" (Level 48, Horde). Laut Guide: Start NPC \"Senior Surveyor Fizzledowser\" in Tanaris bei 50.21, 27.48; Abgabe \"Senior Surveyor Fizzledowser\" in Tanaris bei 50.21, 27.48."
+},
+{
+"id": "82",
+"prompt": "Quest 82 \"Noxious Lair Investigation\" (Level 47, Horde). Laut Guide: Start NPC \"Senior Surveyor Fizzledowser\" in Tanaris bei 50.21, 27.48; Abgabe \"Alchemist Pestlezugg\" in Tanaris bei 50.89, 26.96."
+},
+{
+"id": "110",
+"prompt": "Quest 110 \"Insect Part Analysis\" (Level 48, Horde). Laut Guide: Start NPC \"Senior Surveyor Fizzledowser\" in Tanaris bei 50.21, 27.48; Abgabe \"Alchemist Pestlezugg\" in Tanaris bei 50.89, 26.96."
+},
+{
+"id": "113",
+"prompt": "Quest 113 \"Insect Part Analysis\" (Level 48, Horde). Laut Guide: Start NPC \"Alchemist Pestlezugg\" in Tanaris bei 50.89, 26.96; Abgabe \"Senior Surveyor Fizzledowser\" in Tanaris bei 50.21, 27.48."
+},
+{
+"id": "2781",
+"prompt": "Quest 2781 \"WANTED: Caliph Scorpidsting\" (Level 46, Horde). Laut Guide: Start Objekt \"Wanted Poster\" in Tanaris bei 66.82, 22.29; Abgabe \"Chief Engineer Bilgewhizzle\" in Tanaris bei 52.46, 28.51."
+},
+{
+"id": "2873",
+"prompt": "Quest 2873 \"Stoley's Shipment\" (Level 45, Horde). Laut Guide: Start NPC \"Stoley\" in Tanaris bei 67.11, 23.98; Abgabe \"Stoley\" in Tanaris bei 67.11, 23.98."
+},
+{
+"id": "3161",
+"prompt": "Quest 3161 \"Gahz'ridian\" (Level 48, Horde). Laut Guide: Start NPC \"Marvon Rivetseeker\" in Tanaris bei 52.71, 45.92; Abgabe \"Marvon Rivetseeker\" in Tanaris bei 52.71, 45.92."
+},
+{
+"id": "97534",
+"prompt": "Quest 97534 \"Gritty Business\" (Level 45, Horde). Laut Guide: Start NPC \"Quinn\" in Tanaris bei 51.12, 27.88; Abgabe \"Quinn\" in Tanaris bei 51.12, 27.88."
+},
+{
+"id": "2605",
+"prompt": "Quest 2605 \"The Thirsty Goblin\" (Level 49, Horde). Laut Guide: Start NPC \"Marin Noggenfogger\" in Tanaris bei 51.81, 28.66; Abgabe \"Marin Noggenfogger\" in Tanaris bei 51.81, 28.66."
+},
+{
+"id": "2606",
+"prompt": "Quest 2606 \"In Good Taste\" (Level 49, Horde). Laut Guide: Start NPC \"Marin Noggenfogger\" in Tanaris bei 51.81, 28.66; Abgabe \"Sprinkle\" in Tanaris bei 51.06, 26.87."
+},
+{
+"id": "5863",
+"prompt": "Quest 5863 \"The Dunemaul Compound\" (Level 49, Horde). Laut Guide: Start NPC \"Andi Lynn\" in Tanaris bei 52.82, 27.4; Abgabe \"Andi Lynn\" in Tanaris bei 52.82, 27.4."
+},
+{
+"id": "348",
+"prompt": "Quest 348 \"Stranglethorn Fever\" (Level 45, Horde). Laut Guide: Start NPC \"Fin Fizracket\" in Stranglethorn Vale bei 27.61, 76.74; Abgabe \"Fin Fizracket\" in Stranglethorn Vale bei 27.61, 76.74."
+},
+{
+"id": "576",
+"prompt": "Quest 576 \"Keep An Eye Out\" (Level 42, Horde). Laut Guide: Start NPC \"Dizzy One-Eye\" in Stranglethorn Vale bei 28.59, 75.9; Abgabe \"Dizzy One-Eye\" in Stranglethorn Vale bei 28.59, 75.9."
+},
+{
+"id": "580",
+"prompt": "Quest 580 \"Whiskey Slim's Lost Grog\" (Level 50, Horde). Laut Guide: Start NPC \"Whiskey Slim\" in Stranglethorn Vale bei 27.14, 77.45; Abgabe \"Whiskey Slim\" in Stranglethorn Vale bei 27.14, 77.45."
+},
+{
+"id": "587",
+"prompt": "Quest 587 \"Up to Snuff\" (Level 41, Horde). Laut Guide: Start NPC \"Deeg\" in Stranglethorn Vale bei 26.92, 77.35; Abgabe \"Deeg\" in Stranglethorn Vale bei 26.92, 77.35."
+},
+{
+"id": "595",
+"prompt": "Quest 595 \"The Bloodsail Buccaneers\" (Level 41, Horde). Laut Guide: Start NPC \"First Mate Crazz\" in Stranglethorn Vale bei 28.1, 76.22; Abgabe \"Bloodsail Correspondence\" in Stranglethorn Vale bei 27.28, 69.52."
+},
+{
+"id": "597",
+"prompt": "Quest 597 \"The Bloodsail Buccaneers\" (Level 41, Horde). Laut Guide: Start Objekt \"Bloodsail Correspondence\" in Stranglethorn Vale bei 27.28, 69.52; Abgabe \"First Mate Crazz\" in Stranglethorn Vale bei 28.1, 76.22."
+},
+{
+"id": "599",
+"prompt": "Quest 599 \"The Bloodsail Buccaneers\" (Level 41, Horde). Laut Guide: Start NPC \"First Mate Crazz\" in Stranglethorn Vale bei 28.1, 76.22; Abgabe \"Fleet Master Seahorn\" in Stranglethorn Vale bei 27.17, 77.01."
+},
+{
+"id": "604",
+"prompt": "Quest 604 \"The Bloodsail Buccaneers\" (Level 43, Horde). Laut Guide: Start NPC \"Fleet Master Seahorn\" in Stranglethorn Vale bei 27.17, 77.01; Abgabe \"Fleet Master Seahorn\" in Stranglethorn Vale bei 27.17, 77.01."
+},
+{
+"id": "608",
+"prompt": "Quest 608 \"The Bloodsail Buccaneers\" (Level 45, Horde). Laut Guide: Start NPC \"Fleet Master Seahorn\" in Stranglethorn Vale bei 27.17, 77.01; Abgabe \"Fleet Master Seahorn\" in Stranglethorn Vale bei 27.17, 77.01."
+},
+{
+"id": "617",
+"prompt": "Quest 617 \"Akiris by the Bundle\" (Level 43, Horde). Laut Guide: Start NPC \"Privateer Bloads\" in Stranglethorn Vale bei 26.76, 76.38; Abgabe \"Privateer Bloads\" in Stranglethorn Vale bei 26.76, 76.38."
+},
+{
+"id": "621",
+"prompt": "Quest 621 \"Zanzil's Secret\" (Level 44, Horde). Laut Guide: Start NPC \"Crank Fizzlebub\" in Stranglethorn Vale bei 27.12, 77.21; Abgabe \"Crank Fizzlebub\" in Stranglethorn Vale bei 27.12, 77.21."
+},
+{
+"id": "2641",
+"prompt": "Quest 2641 \"Sprinkle's Secret Ingredient\" (Level 49, Horde). Laut Guide: Start NPC \"Sprinkle\" in Tanaris bei 51.06, 26.87; Abgabe \"Sprinkle\" in Tanaris bei 51.06, 26.87."
+},
+{
+"id": "2661",
+"prompt": "Quest 2661 \"Delivery for Marin\" (Level 49, Horde). Laut Guide: Start NPC \"Sprinkle\" in Tanaris bei 51.06, 26.87; Abgabe \"Marin Noggenfogger\" in Tanaris bei 51.81, 28.66."
+},
+{
+"id": "2662",
+"prompt": "Quest 2662 \"Noggenfogger Elixir\" (Level 49, Horde). Laut Guide: Start NPC \"Marin Noggenfogger\" in Tanaris bei 51.81, 28.66; Abgabe \"Marin Noggenfogger\" in Tanaris bei 51.81, 28.66."
+},
+{
+"id": "2742",
+"prompt": "Quest 2742 \"Rin'ji is Trapped!\" (Level 47, Horde). Laut Guide: Start NPC \"Rin'ji\" in The Hinterlands bei 30.73, 46.9; Abgabe \"Rin'ji's Secret\" in The Hinterlands bei 86.3, 59.01."
+},
+{
+"id": "2864",
+"prompt": "Quest 2864 \"Tran'rek\" (Level 45, Horde). Laut Guide: Start NPC \"Krazek\" in Stranglethorn Vale bei 26.95, 77.21; Abgabe \"Tran'rek\" in Tanaris bei 51.57, 26.76."
+},
+{
+"id": "2872",
+"prompt": "Quest 2872 \"Stoley's Debt\" (Level 45, Horde). Laut Guide: Start NPC \"\\\"Sea Wolf\\\" MacKinley\" in Stranglethorn Vale bei 27.78, 77.07; Abgabe \"Stoley\" in Tanaris bei 67.11, 23.98."
+},
+{
+"id": "2874",
+"prompt": "Quest 2874 \"Deliver to MacKinley\" (Level 45, Horde). Laut Guide: Start NPC \"Stoley\" in Tanaris bei 67.11, 23.98; Abgabe \"\\\"Sea Wolf\\\" MacKinley\" in Stranglethorn Vale bei 27.78, 77.07."
+},
+{
+"id": "3362",
+"prompt": "Quest 3362 \"Thistleshrub Valley\" (Level 50, Horde). Laut Guide: Start NPC \"Tran'rek\" in Tanaris bei 51.57, 26.76; Abgabe \"Tran'rek\" in Tanaris bei 51.57, 26.76."
+},
+{
+"id": "3441",
+"prompt": "Quest 3441 \"Divine Retribution\" (Level 48, Horde). Laut Guide: Start NPC \"Velarok Windblade\" in Searing Gorge bei 39.06, 38.99; Abgabe \"Velarok Windblade\" in Searing Gorge bei 39.06, 38.99."
+},
+{
+"id": "3442",
+"prompt": "Quest 3442 \"The Flawless Flame\" (Level 48, Horde). Laut Guide: Start NPC \"Velarok Windblade\" in Searing Gorge bei 39.06, 38.99; Abgabe \"Velarok Windblade\" in Searing Gorge bei 39.06, 38.99."
+},
+{
+"id": "3443",
+"prompt": "Quest 3443 \"Forging the Shaft\" (Level 48, Horde). Laut Guide: Start NPC \"Velarok Windblade\" in Searing Gorge bei 39.06, 38.99; Abgabe \"Velarok Windblade\" in Searing Gorge bei 39.06, 38.99."
+},
+{
+"id": "7723",
+"prompt": "Quest 7723 \"Curse These Fat Fingers\" (Level 49, Horde). Laut Guide: Start NPC \"Hansel Heavyhands\" in Searing Gorge bei 38.58, 27.81; Abgabe \"Hansel Heavyhands\" in Searing Gorge bei 38.58, 27.81."
+},
+{
+"id": "7724",
+"prompt": "Quest 7724 \"Fiery Menace!\" (Level 49, Horde). Laut Guide: Start NPC \"Hansel Heavyhands\" in Searing Gorge bei 38.58, 27.81; Abgabe \"Hansel Heavyhands\" in Searing Gorge bei 38.58, 27.81."
+},
+{
+"id": "7727",
+"prompt": "Quest 7727 \"Incendosaurs? Whateverosaur is More Like It\" (Level 49, Horde). Laut Guide: Start NPC \"Hansel Heavyhands\" in Searing Gorge bei 38.58, 27.81; Abgabe \"Hansel Heavyhands\" in Searing Gorge bei 38.58, 27.81."
+},
+{
+"id": "7728",
+"prompt": "Quest 7728 \"STOLEN: Smithing Tuyere and Lookout's Spyglass\" (Level 48, Horde). Laut Guide: Start Objekt \"Wanted/Missing/Lost & Found\" in Searing Gorge bei 37.65, 26.47; Abgabe \"Taskmaster Scrange\" in Searing Gorge bei 38.97, 27.51."
+},
+{
+"id": "7729",
+"prompt": "Quest 7729 \"JOB OPPORTUNITY: Culling the Competition\" (Level 48, Horde). Laut Guide: Start Objekt \"Wanted/Missing/Lost & Found\" in Searing Gorge bei 37.65, 26.47; Abgabe \"Taskmaster Scrange\" in Searing Gorge bei 38.97, 27.51."
+},
+{
+"id": "7815",
+"prompt": "Quest 7815 \"?\" (Level 0, Horde). Laut Guide: Start NPC \"Katoom the Angler\" in The Hinterlands bei 80.33, 81.54; Abgabe \"Katoom the Angler\" in The Hinterlands bei 80.33, 81.54."
+},
+{
+"id": "7828",
+"prompt": "Quest 7828 \"Stalking the Stalkers\" (Level 48, Horde). Laut Guide: Start NPC \"Huntsman Markhor\" in The Hinterlands bei 79.16, 79.53; Abgabe \"Huntsman Markhor\" in The Hinterlands bei 79.16, 79.53."
+},
+{
+"id": "7829",
+"prompt": "Quest 7829 \"Hunt the Savages\" (Level 48, Horde). Laut Guide: Start NPC \"Huntsman Markhor\" in The Hinterlands bei 79.16, 79.53; Abgabe \"Huntsman Markhor\" in The Hinterlands bei 79.16, 79.53."
+},
+{
+"id": "7830",
+"prompt": "Quest 7830 \"Avenging the Fallen\" (Level 48, Horde). Laut Guide: Start NPC \"Huntsman Markhor\" in The Hinterlands bei 79.16, 79.53; Abgabe \"Huntsman Markhor\" in The Hinterlands bei 79.16, 79.53."
+},
+{
+"id": "7839",
+"prompt": "Quest 7839 \"Vilebranch Hooligans\" (Level 48, Horde). Laut Guide: Start NPC \"Smith Slagtree\" in The Hinterlands bei 77.23, 80.13; Abgabe \"Smith Slagtree\" in The Hinterlands bei 77.23, 80.13."
+},
+{
+"id": "7840",
+"prompt": "Quest 7840 \"Lard Lost His Lunch\" (Level 49, Horde). Laut Guide: Start NPC \"Lard\" in The Hinterlands bei 78.14, 81.38; Abgabe \"Lard\" in The Hinterlands bei 78.14, 81.38."
+},
+{
+"id": "7841",
+"prompt": "Quest 7841 \"Message to the Wildhammer\" (Level 48, Horde). Laut Guide: Start NPC \"Otho Moji'ko\" in The Hinterlands bei 79.38, 79.08; Abgabe \"Otho Moji'ko\" in The Hinterlands bei 79.38, 79.08."
+},
+{
+"id": "7842",
+"prompt": "Quest 7842 \"Another Message to the Wildhammer\" (Level 48, Horde). Laut Guide: Start NPC \"Otho Moji'ko\" in The Hinterlands bei 79.38, 79.08; Abgabe \"Otho Moji'ko\" in The Hinterlands bei 79.38, 79.08."
+},
+{
+"id": "7844",
+"prompt": "Quest 7844 \"Cannibalistic Cousins\" (Level 48, Horde). Laut Guide: Start NPC \"Mystic Yayo'jin\" in The Hinterlands bei 78.8, 78.25; Abgabe \"Mystic Yayo'jin\" in The Hinterlands bei 78.8, 78.25."
+},
+{
+"id": "97530",
+"prompt": "Quest 97530 \"Dunemaul Dues\" (Level 47, Horde). Laut Guide: Start NPC \"Security Chief Bilgewhizzle\" in Tanaris bei 67.06, 23.89; Abgabe \"Security Chief Bilgewhizzle\" in Tanaris bei 67.06, 23.89."
+},
+{
+"id": "98203",
+"prompt": "Quest 98203 \"Witch Doctor Ti'ik\" (Level 49, Horde). Laut Guide: Start NPC \"Qujo\" in The Hinterlands bei 77.95, 77.83; Abgabe \"Qujo\" in The Hinterlands bei 77.95, 77.83."
+},
+{
+"id": "3063",
+"prompt": "Quest 3063 \"Vengeance on the Northspring\" (Level 50, Horde). Laut Guide: Start NPC \"Talo Thornhoof\" in Feralas bei 76.18, 43.83; Abgabe \"Talo Thornhoof\" in Feralas bei 76.18, 43.83."
+},
+{
+"id": "3844",
+"prompt": "Quest 3844 \"It's a Secret to Everybody\" (Level 52, Horde). Laut Guide: Start Objekt \"A Wrecked Raft\" in Un'Goro Crater bei 63.02, 68.6; Abgabe \"A Small Pack\" in Un'Goro Crater bei 63.11, 69.06."
+},
+{
+"id": "3845",
+"prompt": "Quest 3845 \"It's a Secret to Everybody\" (Level 52, Horde). Laut Guide: Start Objekt \"A Small Pack\" in Un'Goro Crater bei 63.11, 69.06; Abgabe \"Linken\" in Un'Goro Crater bei 44.66, 8.1."
+},
+{
+"id": "4284",
+"prompt": "Quest 4284 \"Crystals of Power\" (Level 53, Horde). Laut Guide: Start NPC \"J.D. Collie\" in Un'Goro Crater bei 41.92, 2.7; Abgabe \"J.D. Collie\" in Un'Goro Crater bei 41.92, 2.7."
+},
+{
+"id": "4285",
+"prompt": "Quest 4285 \"The Northern Pylon\" (Level 53, Horde). Laut Guide: Start NPC \"J.D. Collie\" in Un'Goro Crater bei 41.92, 2.7; Abgabe \"J.D. Collie\" in Un'Goro Crater bei 41.92, 2.7."
+},
+{
+"id": "4287",
+"prompt": "Quest 4287 \"The Eastern Pylon\" (Level 53, Horde). Laut Guide: Start NPC \"J.D. Collie\" in Un'Goro Crater bei 41.92, 2.7; Abgabe \"J.D. Collie\" in Un'Goro Crater bei 41.92, 2.7."
+},
+{
+"id": "4288",
+"prompt": "Quest 4288 \"The Western Pylon\" (Level 53, Horde). Laut Guide: Start NPC \"J.D. Collie\" in Un'Goro Crater bei 41.92, 2.7; Abgabe \"J.D. Collie\" in Un'Goro Crater bei 41.92, 2.7."
+},
+{
+"id": "4321",
+"prompt": "Quest 4321 \"Making Sense of It\" (Level 53, Horde). Laut Guide: Start NPC \"J.D. Collie\" in Un'Goro Crater bei 41.92, 2.7; Abgabe \"J.D. Collie\" in Un'Goro Crater bei 41.92, 2.7."
+},
+{
+"id": "7003",
+"prompt": "Quest 7003 \"Zapped Giants\" (Level 48, Horde). Laut Guide: Start NPC \"Zorbin Fandazzle\" in Feralas bei 44.81, 43.42; Abgabe \"Zorbin Fandazzle\" in Feralas bei 44.81, 43.42."
+},
+{
+"id": "7721",
+"prompt": "Quest 7721 \"Fuel for the Zapping\" (Level 48, Horde). Laut Guide: Start NPC \"Zorbin Fandazzle\" in Feralas bei 44.81, 43.42; Abgabe \"Zorbin Fandazzle\" in Feralas bei 44.81, 43.42."
+},
+{
+"id": "649",
+"prompt": "Quest 649 \"Ripple Recovery\" (Level 48, Horde). Laut Guide: Start NPC \"Dran Droffers\" in Orgrimmar bei 59.49, 36.57; Abgabe \"Malton Droffers\" in Orgrimmar bei 59.65, 36.94."
+},
+{
+"id": "3517",
+"prompt": "Quest 3517 \"Stealing Knowledge\" (Level 52, Horde). Laut Guide: Start NPC \"Jediga\" in Azshara bei 22.56, 51.42; Abgabe \"Jediga\" in Azshara bei 22.56, 51.42."
+},
+{
+"id": "3541",
+"prompt": "Quest 3541 \"Delivery to Jes'rimon\" (Level 52, Horde). Laut Guide: Start NPC \"Jediga\" in Azshara bei 22.56, 51.42; Abgabe \"Jes'rimon\" in Orgrimmar bei 55.52, 34.08."
+},
+{
+"id": "3561",
+"prompt": "Quest 3561 \"Delivery to Archmage Xylem\" (Level 52, Horde). Laut Guide: Start NPC \"Jediga\" in Azshara bei 22.56, 51.42; Abgabe \"Archmage Xylem\" in Azshara bei 29.25, 40.21."
+},
+{
+"id": "3563",
+"prompt": "Quest 3563 \"Jes'rimon's Payment to Jediga\" (Level 52, Horde). Laut Guide: Start NPC \"Jes'rimon\" in Orgrimmar bei 55.52, 34.08; Abgabe \"Jediga\" in Azshara bei 22.56, 51.42."
+},
+{
+"id": "3565",
+"prompt": "Quest 3565 \"Xylem's Payment to Jediga\" (Level 52, Horde). Laut Guide: Start NPC \"Archmage Xylem\" in Azshara bei 29.25, 40.21; Abgabe \"Jediga\" in Azshara bei 22.56, 51.42."
+},
+{
+"id": "3601",
+"prompt": "Quest 3601 \"?\" (Level 0, Horde). Laut Guide: Start NPC \"Kim'jael\" in Azshara bei 53.45, 21.82; Abgabe \"Kim'jael\" in Azshara bei 53.45, 21.82."
+},
+{
+"id": "5534",
+"prompt": "Quest 5534 \"Kim'jael's \\\"Missing\\\" Equipment\" (Level 53, Horde). Laut Guide: Start NPC \"Kim'jael\" in Azshara bei 53.45, 21.82; Abgabe \"Kim'jael\" in Azshara bei 53.45, 21.82."
+},
+{
+"id": "5535",
+"prompt": "Quest 5535 \"Spiritual Unrest\" (Level 47, Horde). Laut Guide: Start NPC \"Loh'atu\" in Azshara bei 11.37, 78.17; Abgabe \"Loh'atu\" in Azshara bei 11.37, 78.17."
+},
+{
+"id": "5536",
+"prompt": "Quest 5536 \"A Land Filled with Hatred\" (Level 47, Horde). Laut Guide: Start NPC \"Loh'atu\" in Azshara bei 11.37, 78.17; Abgabe \"Loh'atu\" in Azshara bei 11.37, 78.17."
+},
+{
+"id": "91488",
+"prompt": "Quest 91488 \"Home on the Range\" (Level 48, Horde). Laut Guide: Start NPC \"Kurll\" in Azshara bei 21.82, 52.1; Abgabe \"Kurll\" in Azshara bei 21.82, 52.1."
+},
+{
+"id": "91568",
+"prompt": "Quest 91568 \"Long Walks on the Beach\" (Level 51, Horde). Laut Guide: Start NPC \"Izvi Gildfizz\" in Azshara bei 22.46, 51.89; Abgabe \"Izvi Gildfizz\" in Azshara bei 22.46, 51.89."
+},
+{
+"id": "91569",
+"prompt": "Quest 91569 \"Blue Gold\" (Level 53, Horde). Laut Guide: Start NPC \"Izvi Gildfizz\" in Azshara bei 22.46, 51.89; Abgabe \"Izvi Gildfizz\" in Azshara bei 22.46, 51.89."
+},
+{
+"id": "91608",
+"prompt": "Quest 91608 \"Gettin' Buzzed\" (Level 48, Horde). Laut Guide: Start NPC \"Kurll\" in Azshara bei 21.82, 52.1; Abgabe \"Kurll\" in Azshara bei 21.82, 52.1."
+},
+{
+"id": "4102",
+"prompt": "Quest 4102 \"Cleansing Felwood\" (Level 55, Horde). Laut Guide: Start NPC \"Maybess Riverbreeze\" in Felwood bei 46.75, 83.13; Abgabe \"Maybess Riverbreeze\" in Felwood bei 46.75, 83.13."
+},
+{
+"id": "4505",
+"prompt": "Quest 4505 \"Well of Corruption\" (Level 54, Horde). Laut Guide: Start NPC \"Winna Hazzard\" in Felwood bei 34.21, 52.34; Abgabe \"Winna Hazzard\" in Felwood bei 34.21, 52.34."
+},
+{
+"id": "5155",
+"prompt": "Quest 5155 \"Forces of Jaedenar\" (Level 51, Horde). Laut Guide: Start NPC \"Greta Mosshoof\" in Felwood bei 51.21, 82.11; Abgabe \"Greta Mosshoof\" in Felwood bei 51.21, 82.11."
+},
+{
+"id": "5156",
+"prompt": "Quest 5156 \"Verifying the Corruption\" (Level 54, Horde). Laut Guide: Start NPC \"Taronn Redfeather\" in Felwood bei 50.89, 81.62; Abgabe \"Taronn Redfeather\" in Felwood bei 50.89, 81.62."
+},
+{
+"id": "5157",
+"prompt": "Quest 5157 \"Collection of the Corrupt Water\" (Level 52, Horde). Laut Guide: Start NPC \"Greta Mosshoof\" in Felwood bei 51.21, 82.11; Abgabe \"Greta Mosshoof\" in Felwood bei 51.21, 82.11."
+},
+{
+"id": "5158",
+"prompt": "Quest 5158 \"Seeking Spiritual Aid\" (Level 52, Horde). Laut Guide: Start NPC \"Greta Mosshoof\" in Felwood bei 51.21, 82.11; Abgabe \"Islen Waterseer\" in The Barrens bei 65.83, 43.78."
+},
+{
+"id": "6162",
+"prompt": "Quest 6162 \"A Husband's Last Battle\" (Level 51, Horde). Laut Guide: Start NPC \"Dreka'Sur\" in Felwood bei 34.8, 52.73; Abgabe \"Dreka'Sur\" in Felwood bei 34.8, 52.73."
+},
+{
+"id": "8460",
+"prompt": "Quest 8460 \"Timbermaw Ally\" (Level 48, Horde). Laut Guide: Start NPC \"Grazle\" in Felwood bei 50.93, 85.01; Abgabe \"Grazle\" in Felwood bei 50.93, 85.01."
+},
+{
+"id": "86577",
+"prompt": "Quest 86577 \"A Sampling of Putrescence\" (Level 55, Horde). Laut Guide: Start NPC \"Kelek Skykeeper\" in Felwood bei 51.14, 81.75; Abgabe \"Kelek Skykeeper\" in Felwood bei 51.14, 81.75."
+},
+{
+"id": "86612",
+"prompt": "Quest 86612 \"Stag Lord's Bauble\" (Level 55, Horde). Laut Guide: Start Objekt \"Statue of Malorne\" in Felwood bei 42.07, 47.29; Abgabe \"Winna Hazzard\" in Felwood bei 34.21, 52.34."
+},
+{
+"id": "3881",
+"prompt": "Quest 3881 \"Expedition Salvation\" (Level 53, Horde). Laut Guide: Start NPC \"Williden Marshal\" in Un'Goro Crater bei 43.95, 7.14; Abgabe \"Williden Marshal\" in Un'Goro Crater bei 43.95, 7.14."
+},
+{
+"id": "3882",
+"prompt": "Quest 3882 \"Roll the Bones\" (Level 51, Horde). Laut Guide: Start NPC \"Spark Nilminer\" in Un'Goro Crater bei 43.5, 7.42; Abgabe \"Spark Nilminer\" in Un'Goro Crater bei 43.5, 7.42."
+},
+{
+"id": "3883",
+"prompt": "Quest 3883 \"Alien Ecology\" (Level 52, Horde). Laut Guide: Start NPC \"Hol'anyee Marshal\" in Un'Goro Crater bei 43.89, 7.24; Abgabe \"Hol'anyee Marshal\" in Un'Goro Crater bei 43.89, 7.24."
+},
+{
+"id": "4243",
+"prompt": "Quest 4243 \"Chasing A-Me 01\" (Level 53, Horde). Laut Guide: Start NPC \"Karna Remtravel\" in Un'Goro Crater bei 46.38, 13.44; Abgabe \"A-Me 01\" in Un'Goro Crater bei 67.66, 16.76."
+},
+{
+"id": "4289",
+"prompt": "Quest 4289 \"The Apes of Un'Goro\" (Level 55, Horde). Laut Guide: Start NPC \"Torwa Pathfinder\" in Un'Goro Crater bei 71.64, 75.96; Abgabe \"Torwa Pathfinder\" in Un'Goro Crater bei 71.64, 75.96."
+},
+{
+"id": "4290",
+"prompt": "Quest 4290 \"The Fare of Lar'korwi\" (Level 53, Horde). Laut Guide: Start NPC \"Torwa Pathfinder\" in Un'Goro Crater bei 71.64, 75.96; Abgabe \"Torwa Pathfinder\" in Un'Goro Crater bei 71.64, 75.96."
+},
+{
+"id": "4291",
+"prompt": "Quest 4291 \"The Scent of Lar'korwi\" (Level 53, Horde). Laut Guide: Start NPC \"Torwa Pathfinder\" in Un'Goro Crater bei 71.64, 75.96; Abgabe \"Torwa Pathfinder\" in Un'Goro Crater bei 71.64, 75.96."
+},
+{
+"id": "4501",
+"prompt": "Quest 4501 \"?\" (Level 0, Horde). Laut Guide: Start Objekt \"Beware of Pterrordax\" in Un'Goro Crater bei 43.53, 8.44; Abgabe \"Spraggle Frock\" in Un'Goro Crater bei 43.62, 8.5."
+},
+{
+"id": "4502",
+"prompt": "Quest 4502 \"Volcanic Activity\" (Level 55, Horde). Laut Guide: Start NPC \"Liv Rizzlefix\" in The Barrens bei 62.45, 38.73; Abgabe \"Liv Rizzlefix\" in The Barrens bei 62.45, 38.73."
+},
+{
+"id": "4503",
+"prompt": "Quest 4503 \"Shizzle's Flyer\" (Level 51, Horde). Laut Guide: Start NPC \"Shizzle\" in Un'Goro Crater bei 44.23, 11.59; Abgabe \"Shizzle\" in Un'Goro Crater bei 44.23, 11.59."
+},
+{
+"id": "5159",
+"prompt": "Quest 5159 \"Cleansed Water Returns to Felwood\" (Level 54, Horde). Laut Guide: Start NPC \"Islen Waterseer\" in The Barrens bei 65.83, 43.78; Abgabe \"Greta Mosshoof\" in Felwood bei 51.21, 82.11."
+},
+{
+"id": "87492",
+"prompt": "Quest 87492 \"Uncanny Crystal\" (Level 55, Horde). Laut Guide: Start NPC \"Torwa Pathfinder\" in Un'Goro Crater bei 71.64, 75.96; Abgabe \"Torwa Pathfinder\" in Un'Goro Crater bei 71.64, 75.96."
+},
+{
+"id": "974",
+"prompt": "Quest 974 \"Finding the Source\" (Level 55, Horde). Laut Guide: Start NPC \"Krakle\" in Un'Goro Crater bei 30.93, 50.44; Abgabe \"Krakle\" in Un'Goro Crater bei 30.93, 50.44."
+},
+{
+"id": "980",
+"prompt": "Quest 980 \"The New Springs\" (Level 55, Horde). Laut Guide: Start NPC \"Krakle\" in Un'Goro Crater bei 30.93, 50.44; Abgabe \"Donova Snowden\" in Winterspring bei 31.27, 45.16."
+},
+{
+"id": "3908",
+"prompt": "Quest 3908 \"It's a Secret to Everybody\" (Level 52, Horde). Laut Guide: Start NPC \"Linken\" in Un'Goro Crater bei 44.66, 8.1; Abgabe \"Donova Snowden\" in Winterspring bei 31.27, 45.16."
+},
+{
+"id": "4842",
+"prompt": "Quest 4842 \"Strange Sources\" (Level 56, Horde). Laut Guide: Start NPC \"Donova Snowden\" in Winterspring bei 31.27, 45.16; Abgabe \"Donova Snowden\" in Winterspring bei 31.27, 45.16."
+},
+{
+"id": "5165",
+"prompt": "Quest 5165 \"Dousing the Flames of Protection\" (Level 55, Horde). Laut Guide: Start NPC \"Greta Mosshoof\" in Felwood bei 51.21, 82.11; Abgabe \"Greta Mosshoof\" in Felwood bei 51.21, 82.11."
+},
+{
+"id": "8461",
+"prompt": "Quest 8461 \"Deadwood of the North\" (Level 55, Horde). Laut Guide: Start NPC \"Nafien\" in Felwood bei 64.77, 8.13; Abgabe \"Nafien\" in Felwood bei 64.77, 8.13."
+},
+{
+"id": "8462",
+"prompt": "Quest 8462 \"Speak to Nafien\" (Level 55, Horde). Laut Guide: Start NPC \"Grazle\" in Felwood bei 50.93, 85.01; Abgabe \"Nafien\" in Felwood bei 64.77, 8.13."
+},
+{
+"id": "8465",
+"prompt": "Quest 8465 \"Speak to Salfa\" (Level 55, Horde). Laut Guide: Start NPC \"Nafien\" in Felwood bei 64.77, 8.13; Abgabe \"Salfa\" in Winterspring bei 27.73, 34.5."
+},
+{
+"id": "3783",
+"prompt": "Quest 3783 \"?\" (Level 0, Horde). Laut Guide: Start NPC \"Umi Rumplesnicker\" in Winterspring bei 60.88, 37.62; Abgabe \"Umi Rumplesnicker\" in Winterspring bei 60.88, 37.62."
+},
+{
+"id": "5082",
+"prompt": "Quest 5082 \"Threat of the Winterfall\" (Level 56, Horde). Laut Guide: Start NPC \"Donova Snowden\" in Winterspring bei 31.27, 45.16; Abgabe \"Donova Snowden\" in Winterspring bei 31.27, 45.16."
+},
+{
+"id": "6603",
+"prompt": "Quest 6603 \"Trouble in Winterspring!\" (Level 56, Horde). Laut Guide: Start NPC \"Meggi Peppinrocker\" in Winterspring bei 60.66, 38.17; Abgabe \"Donova Snowden\" in Winterspring bei 31.27, 45.16."
+},
+{
+"id": "6605",
+"prompt": "Quest 6605 \"A Strange One\" (Level 54, Horde). Laut Guide: Start NPC \"Harlo Wigglesworth\" in Winterspring bei 61.12, 38.43; Abgabe \"Winna Hazzard\" in Felwood bei 34.21, 52.34."
+},
+{
+"id": "4521",
+"prompt": "Quest 4521 \"Wild Guardians\" (Level 56, Horde). Laut Guide: Start NPC \"Trull Failbane\" in Felwood bei 34.73, 52.79; Abgabe \"Trull Failbane\" in Felwood bei 34.73, 52.79."
+},
+{
+"id": "5083",
+"prompt": "Quest 5083 \"Winterfall Firewater\" (Level 56, Horde). Laut Guide: Start ? \"None\" in None bei None; Abgabe \"Donova Snowden\" in Winterspring bei 31.27, 45.16."
+},
+{
+"id": "5084",
+"prompt": "Quest 5084 \"Falling to Corruption\" (Level 56, Horde). Laut Guide: Start NPC \"Donova Snowden\" in Winterspring bei 31.27, 45.16; Abgabe \"Deadwood Cauldron\" in Felwood bei 60.2, 5.84."
+},
+{
+"id": "5085",
+"prompt": "Quest 5085 \"Mystery Goo\" (Level 56, Horde). Laut Guide: Start Objekt \"Deadwood Cauldron\" in Felwood bei 60.2, 5.84; Abgabe \"Donova Snowden\" in Winterspring bei 31.27, 45.16."
+},
+{
+"id": "5086",
+"prompt": "Quest 5086 \"Toxic Horrors\" (Level 56, Horde). Laut Guide: Start NPC \"Donova Snowden\" in Winterspring bei 31.27, 45.16; Abgabe \"Donova Snowden\" in Winterspring bei 31.27, 45.16."
+},
+{
+"id": "977",
+"prompt": "Quest 977 \"?\" (Level 0, Horde). Laut Guide: Start NPC \"Umi Rumplesnicker\" in Winterspring bei 60.88, 37.62; Abgabe \"Umi Rumplesnicker\" in Winterspring bei 60.88, 37.62."
+},
+{
+"id": "4741",
+"prompt": "Quest 4741 \"Wild Guardians\" (Level 58, Horde). Laut Guide: Start NPC \"Trull Failbane\" in Felwood bei 34.73, 52.79; Abgabe \"Trull Failbane\" in Felwood bei 34.73, 52.79."
+},
+{
+"id": "8464",
+"prompt": "Quest 8464 \"Winterfall Activity\" (Level 58, Horde). Laut Guide: Start NPC \"Salfa\" in Winterspring bei 27.73, 34.5; Abgabe \"Salfa\" in Winterspring bei 27.73, 34.5."
+},
+{
+"id": "91754",
+"prompt": "Quest 91754 \"Rub Some Dirt In It\" (Level 56, Horde). Laut Guide: Start NPC \"Hyacinth\" in Mount Hyjal bei 54.05, 84.39; Abgabe \"Hyacinth\" in Mount Hyjal bei 54.05, 84.39."
+},
+{
+"id": "91755",
+"prompt": "Quest 91755 \"Leaves to Ligatures\" (Level 56, Horde). Laut Guide: Start NPC \"Hyacinth\" in Mount Hyjal bei 54.05, 84.39; Abgabe \"Hyacinth\" in Mount Hyjal bei 54.05, 84.39."
+},
+{
+"id": "91770",
+"prompt": "Quest 91770 \"Bark Bite\" (Level 56, Horde). Laut Guide: Start NPC \"Hyacinth\" in Mount Hyjal bei 54.05, 84.39; Abgabe \"Fraxinus\" in Mount Hyjal bei 53.33, 84.26."
+},
+{
+"id": "92008",
+"prompt": "Quest 92008 \"Premiere Parts\" (Level 56, Horde). Laut Guide: Start NPC \"Kaylaena Springwhisper\" in Mount Hyjal bei 60.1, 61.18; Abgabe \"Nami\" in Winterspring bei 61.32, 36.9."
+},
+{
+"id": "92594",
+"prompt": "Quest 92594 \"Kindling, Kinda\" (Level 56, Horde). Laut Guide: Start NPC \"Kaylaena Springwhisper\" in Mount Hyjal bei 60.1, 61.18; Abgabe \"Kaylaena Springwhisper\" in Mount Hyjal bei 60.1, 61.18."
+},
+{
+"id": "92859",
+"prompt": "Quest 92859 \"Shroud of the Winter Wilds\" (Level 60, Horde). Laut Guide: Start NPC \"Evie Whirlbrew\" in Winterspring bei 60.75, 37.78; Abgabe \"Evie Whirlbrew\" in Winterspring bei 60.75, 37.78."
+},
+{
+"id": "93828",
+"prompt": "Quest 93828 \"Herbs of the Hollow\" (Level 57, Horde). Laut Guide: Start NPC \"Fennar Mossmane\" in Mount Hyjal bei 20.16, 77.99; Abgabe \"Fennar Mossmane\" in Mount Hyjal bei 20.16, 77.99."
+},
+{
+"id": "93832",
+"prompt": "Quest 93832 \"Shatter the Stonewatchers\" (Level 58, Horde). Laut Guide: Start NPC \"Elder Mistpaw\" in Mount Hyjal bei 21.77, 78.98; Abgabe \"Elder Mistpaw\" in Mount Hyjal bei 21.77, 78.98."
+},
+{
+"id": "93833",
+"prompt": "Quest 93833 \"Wicked Wisdom\" (Level 57, Horde). Laut Guide: Start NPC \"Elder Pinespeaker\" in Mount Hyjal bei 21.77, 79.37; Abgabe \"Elder Pinespeaker\" in Mount Hyjal bei 21.77, 79.37."
+},
+{
+"id": "95107",
+"prompt": "Quest 95107 \"Deeproar Down\" (Level 58, Horde). Laut Guide: Start NPC \"Elder Mistpaw\" in Mount Hyjal bei 21.77, 78.98; Abgabe \"Elder Pinespeaker\" in Mount Hyjal bei 21.77, 79.37."
+},
+{
+"id": "95108",
+"prompt": "Quest 95108 \"Mystic Mix\" (Level 58, Horde). Laut Guide: Start NPC \"Elder Pinespeaker\" in Mount Hyjal bei 21.77, 79.37; Abgabe \"Elder Mistpaw\" in Mount Hyjal bei 21.77, 78.98."
+},
+{
+"id": "95316",
+"prompt": "Quest 95316 \"The Experimental Method\" (Level 57, Horde). Laut Guide: Start NPC \"Curious Crow\" in Mount Hyjal bei 48.26, 85.72; Abgabe \"Curious Crow\" in Mount Hyjal bei 48.26, 85.72."
+},
+{
+"id": "95317",
+"prompt": "Quest 95317 \"Notation, Notation, Notation\" (Level 57, Horde). Laut Guide: Start NPC \"Curious Crow\" in Mount Hyjal bei 48.26, 85.72; Abgabe \"Curious Crow\" in Mount Hyjal bei 48.26, 85.72."
+},
+{
+"id": "95318",
+"prompt": "Quest 95318 \"Taste of Ash\" (Level 57, Horde). Laut Guide: Start NPC \"Felflick\" in Mount Hyjal bei 48.58, 73.54; Abgabe \"Felflick\" in Mount Hyjal bei 48.58, 73.54."
+},
+{
+"id": "95319",
+"prompt": "Quest 95319 \"Crystalline Collection\" (Level 57, Horde). Laut Guide: Start NPC \"Felflick\" in Mount Hyjal bei 48.58, 73.54; Abgabe \"Felflick\" in Mount Hyjal bei 48.58, 73.54."
+},
+{
+"id": "95320",
+"prompt": "Quest 95320 \"A Curious Question\" (Level 57, Horde). Laut Guide: Start NPC \"Curious Crow\" in Mount Hyjal bei 48.26, 85.72; Abgabe \"Felflick\" in Mount Hyjal bei 48.58, 73.54."
+},
+{
+"id": "95380",
+"prompt": "Quest 95380 \"A Prolific Source\" (Level 57, Horde). Laut Guide: Start NPC \"Curious Crow\" in Mount Hyjal bei 48.26, 85.72; Abgabe \"Curious Crow\" in Mount Hyjal bei 48.26, 85.72."
+},
+{
+"id": "95766",
+"prompt": "Quest 95766 \"Fine Feathered Friend\" (Level 56, Horde). Laut Guide: Start NPC \"Fraxinus\" in Mount Hyjal bei 53.33, 84.26; Abgabe \"Curious Crow\" in Mount Hyjal bei 48.26, 85.72."
+},
+{
+"id": "96262",
+"prompt": "Quest 96262 \"Prickly Pinecones\" (Level 57, Horde). Laut Guide: Start NPC \"Curious Crow\" in Mount Hyjal bei 48.26, 85.72; Abgabe \"Curious Crow\" in Mount Hyjal bei 48.26, 85.72."
+},
+{
+"id": "96321",
+"prompt": "Quest 96321 \"The Dying God\" (Level 58, Horde). Laut Guide: Start NPC \"Velician\" in Mount Hyjal bei 36.67, 78.23; Abgabe \"Curious Crow\" in Mount Hyjal bei 48.26, 85.72."
+},
+{
+"id": "96666",
+"prompt": "Quest 96666 \"Burrow Bonding\" (Level 57, Horde). Laut Guide: Start NPC \"Elder Pinespeaker\" in Mount Hyjal bei 21.77, 79.37; Abgabe \"Elder Pinespeaker\" in Mount Hyjal bei 21.77, 79.37."
+},
+{
+"id": "97264",
+"prompt": "Quest 97264 \"Shardtooth Pulling\" (Level 58, Horde). Laut Guide: Start NPC \"Sarna Brownhorn\" in Winterspring bei 58.3, 12.79; Abgabe \"Sarna Brownhorn\" in Winterspring bei 58.3, 12.79."
+},
+{
+"id": "91696",
+"prompt": "Quest 91696 \"Open Season\" (Level 58, Horde). Laut Guide: Start NPC \"Barkskin Matriarch\" in Mount Hyjal bei 31.5, 58.59; Abgabe \"Brerufa\" in Mount Hyjal bei 20.56, 71.73."
+},
+{
+"id": "91697",
+"prompt": "Quest 91697 \"Meet the Elders\" (Level 57, Horde). Laut Guide: Start NPC \"Osi Mistpaw\" in Mount Hyjal bei 21.08, 80.19; Abgabe \"Elder Mistpaw\" in Mount Hyjal bei 21.77, 78.98."
+},
+{
+"id": "91698",
+"prompt": "Quest 91698 \"Barkskin Breakout\" (Level 58, Horde). Laut Guide: Start NPC \"Barkskin Matriarch\" in Mount Hyjal bei 31.5, 58.59; Abgabe \"Barkskin Matriarch\" in Mount Hyjal bei 31.5, 58.59."
+},
+{
+"id": "92111",
+"prompt": "Quest 92111 \"Of Friend and Fur\" (Level 57, Horde). Laut Guide: Start NPC \"Brerufa\" in Mount Hyjal bei 20.56, 71.73; Abgabe \"Osi Mistpaw\" in Mount Hyjal bei 21.08, 80.19."
+},
+{
+"id": "92147",
+"prompt": "Quest 92147 \"Highfeather Helper\" (Level 58, Horde). Laut Guide: Start NPC \"Phoebe Highfeather\" in Mount Hyjal bei 54.48, 63.91; Abgabe \"Phoebe Highfeather\" in Mount Hyjal bei 54.48, 63.91."
+},
+{
+"id": "93825",
+"prompt": "Quest 93825 \"Barkbound Blessings\" (Level 57, Horde). Laut Guide: Start NPC \"Suma Mossmane\" in Mount Hyjal bei 20.82, 79.81; Abgabe \"Suma Mossmane\" in Mount Hyjal bei 20.82, 79.81."
+},
+{
+"id": "93826",
+"prompt": "Quest 93826 \"Deal Dread to Deadwood\" (Level 57, Horde). Laut Guide: Start NPC \"Elder Mistpaw\" in Mount Hyjal bei 21.77, 78.98; Abgabe \"Elder Pinespeaker\" in Mount Hyjal bei 21.77, 79.37."
+},
+{
+"id": "93827",
+"prompt": "Quest 93827 \"Windswept Wards\" (Level 58, Horde). Laut Guide: Start NPC \"Thobon Sapclaw\" in Mount Hyjal bei 18.52, 78.6; Abgabe \"Thobon Sapclaw\" in Mount Hyjal bei 18.52, 78.6."
+},
+{
+"id": "93831",
+"prompt": "Quest 93831 \"Sweetpaw Jam\" (Level 57, Horde). Laut Guide: Start NPC \"Osi Mistpaw\" in Mount Hyjal bei 21.08, 80.19; Abgabe \"Osi Mistpaw\" in Mount Hyjal bei 21.08, 80.19."
+},
+{
+"id": "93834",
+"prompt": "Quest 93834 \"Burrow Beetles\" (Level 57, Horde). Laut Guide: Start NPC \"Dala Fairmaw\" in Mount Hyjal bei 21.08, 78.51; Abgabe \"Dala Fairmaw\" in Mount Hyjal bei 21.08, 78.51."
+},
+{
+"id": "93952",
+"prompt": "Quest 93952 \"Balance Through Strength\" (Level 57, Horde). Laut Guide: Start NPC \"Brerufa\" in Mount Hyjal bei 20.56, 71.73; Abgabe \"Brerufa\" in Mount Hyjal bei 20.56, 71.73."
+},
+{
+"id": "94782",
+"prompt": "Quest 94782 \"The Western Post\" (Level 57, Horde). Laut Guide: Start NPC \"Curious Crow\" in Mount Hyjal bei 48.26, 85.72; Abgabe \"Zet'gan\" in Mount Hyjal bei 13.82, 54.75."
+},
+{
+"id": "95378",
+"prompt": "Quest 95378 \"The Hydra's Head\" (Level 58, Horde). Laut Guide: Start NPC \"Felflick\" in Mount Hyjal bei 48.58, 73.54; Abgabe \"Felflick\" in Mount Hyjal bei 48.58, 73.54."
+},
+{
+"id": "95379",
+"prompt": "Quest 95379 \"A Revenge So Sweet\" (Level 58, Horde). Laut Guide: Start NPC \"Felflick\" in Mount Hyjal bei 48.58, 73.54; Abgabe \"Felflick\" in Mount Hyjal bei 48.58, 73.54."
+},
+{
+"id": "96145",
+"prompt": "Quest 96145 \"Past Wing and Claw\" (Level 58, Horde). Laut Guide: Start NPC \"Lisbael Highfeather\" in Mount Hyjal bei 42.07, 52.08; Abgabe \"Phoebe Highfeather\" in Mount Hyjal bei 54.48, 63.91."
+},
+{
+"id": "96252",
+"prompt": "Quest 96252 \"Tarnished Treasures\" (Level 58, Horde). Laut Guide: Start NPC \"Phoebe Highfeather\" in Mount Hyjal bei 54.48, 63.91; Abgabe \"Phoebe Highfeather\" in Mount Hyjal bei 54.48, 63.91."
+},
+{
+"id": "96435",
+"prompt": "Quest 96435 \"A Fitting End\" (Level 58, Horde). Laut Guide: Start NPC \"Felflick\" in Mount Hyjal bei 48.58, 73.54; Abgabe \"Bone Pile\" in Mount Hyjal bei 40.83, 80.26."
+},
+{
+"id": "96601",
+"prompt": "Quest 96601 \"CLUCK! CLUCK!\" (Level 54, Horde). Laut Guide: Start NPC \"Wild Chicken\" in Mount Hyjal bei 14.4, 47.12; Abgabe \"Wild Chicken\" in Mount Hyjal bei 14.4, 47.12."
+},
+{
+"id": "90865",
+"prompt": "Quest 90865 \"Eyes of the Watchers\" (Level 58, Horde). Laut Guide: Start NPC \"Eluneth\" in Mount Hyjal bei 18.78, 62.01; Abgabe \"Eluneth\" in Mount Hyjal bei 18.78, 62.01."
+},
+{
+"id": "92100",
+"prompt": "Quest 92100 \"Anywhere But Here\" (Level 58, Horde). Laut Guide: Start NPC \"Veteran of the Third War\" in Mount Hyjal bei 20.35, 59.29; Abgabe \"Embroidered Scabbard\" in Mount Hyjal bei 8.75, 46.48."
+},
+{
+"id": "92592",
+"prompt": "Quest 92592 \"Final Death\" (Level 59, Horde). Laut Guide: Start NPC \"Zet'gan\" in Mount Hyjal bei 13.82, 54.75; Abgabe \"Zet'gan\" in Mount Hyjal bei 13.82, 54.75."
+},
+{
+"id": "92609",
+"prompt": "Quest 92609 \"Feathers in Flight\" (Level 57, Horde). Laut Guide: Start NPC \"Zet'gan\" in Mount Hyjal bei 13.82, 54.75; Abgabe \"Zet'gan\" in Mount Hyjal bei 13.82, 54.75."
+},
+{
+"id": "93584",
+"prompt": "Quest 93584 \"Cult Closure\" (Level 60, Horde). Laut Guide: Start NPC \"Thisalee Crow\" in Mount Hyjal bei 68.99, 49.99; Abgabe \"Thisalee Crow\" in Mount Hyjal bei 68.99, 49.99."
+},
+{
+"id": "93615",
+"prompt": "Quest 93615 \"Kits and Cats\" (Level 57, Horde). Laut Guide: Start NPC \"Shalla'kal\" in Mount Hyjal bei 31.3, 50.3; Abgabe \"Shalla'kal\" in Mount Hyjal bei 31.3, 50.3."
+},
+{
+"id": "95026",
+"prompt": "Quest 95026 \"Blight No More\" (Level 58, Horde). Laut Guide: Start NPC \"Zet'gan\" in Mount Hyjal bei 13.82, 54.75; Abgabe \"Zet'gan\" in Mount Hyjal bei 13.82, 54.75."
+},
+{
+"id": "95248",
+"prompt": "Quest 95248 \"To the Summit of Eternity\" (Level 59, Horde). Laut Guide: Start NPC \"Zet'gan\" in Mount Hyjal bei 13.82, 54.75; Abgabe \"Thisalee Crow\" in Mount Hyjal bei 68.99, 49.99."
+},
+{
+"id": "96550",
+"prompt": "Quest 96550 \"Battle Recall\" (Level 58, Horde). Laut Guide: Start Objekt \"Embroidered Scabbard\" in Mount Hyjal bei 8.75, 46.48; Abgabe \"Veteran of the Third War\" in Mount Hyjal bei 8.8, 46.48."
+},
+{
+"id": "96616",
+"prompt": "Quest 96616 \"Herbs for the Bruised and Weary\" (Level 57, Horde). Laut Guide: Start NPC \"Ortak Lomgok\" in Mount Hyjal bei 12.93, 52.85; Abgabe \"Ortak Lomgok\" in Mount Hyjal bei 12.93, 52.85."
+},
+{
+"id": "96622",
+"prompt": "Quest 96622 \"A Rest Without Pain\" (Level 57, Horde). Laut Guide: Start NPC \"Ortak Lomgok\" in Mount Hyjal bei 12.93, 52.85; Abgabe \"Ortak Lomgok\" in Mount Hyjal bei 12.93, 52.85."
+},
+{
+"id": "96979",
+"prompt": "Quest 96979 \"Sacred Refreshment\" (Level 57, Horde). Laut Guide: Start NPC \"Galvinquam Leafsyre\" in Mount Hyjal bei 32.89, 54.44; Abgabe \"Galvinquam Leafsyre\" in Mount Hyjal bei 32.89, 54.44."
+},
+{
+"id": "96991",
+"prompt": "Quest 96991 \"Trail Assist\" (Level 59, Horde). Laut Guide: Start NPC \"Galvinquam Leafsyre\" in Mount Hyjal bei 32.89, 54.44; Abgabe \"Marn Euhorn\" in Mount Hyjal bei 68.3, 46.71."
+},
+{
+"id": "6606",
+"prompt": "Quest 6606 \"A Little Luck\" (Level 60, Horde). Laut Guide: Start NPC \"Harlo Wigglesworth\" in Winterspring bei 61.12, 38.43; Abgabe \"Witch Doctor Mau'ari\" in Winterspring bei 61.92, 38.3."
+},
+{
+"id": "91794",
+"prompt": "Quest 91794 \"Flags of Our Forebears\" (Level 59, Horde). Laut Guide: Start NPC \"Kal'tinzan\" in Mount Hyjal bei 13.77, 53.06; Abgabe \"Kal'tinzan\" in Mount Hyjal bei 13.77, 53.06."
+},
+{
+"id": "91883",
+"prompt": "Quest 91883 \"Spear of the Skylord\" (Level 59, Horde). Laut Guide: Start NPC \"Skylord Omnuron\" in Mount Hyjal bei 54.31, 63.95; Abgabe \"Skylord Omnuron\" in Mount Hyjal bei 54.31, 63.95."
+},
+{
+"id": "92017",
+"prompt": "Quest 92017 \"Cleansing Winds\" (Level 59, Horde). Laut Guide: Start NPC \"Marn Euhorn\" in Mount Hyjal bei 68.3, 46.71; Abgabe \"Marn Euhorn\" in Mount Hyjal bei 68.3, 46.71."
+},
+{
+"id": "93197",
+"prompt": "Quest 93197 \"Mending Communications\" (Level 58, Horde). Laut Guide: Start NPC \"Sebelia\" in Mount Hyjal bei 70.87, 51.55; Abgabe \"Innkeeper Vizzie\" in Winterspring bei 61.36, 38.83."
+},
+{
+"id": "93269",
+"prompt": "Quest 93269 \"Top of the Post\" (Level 58, Horde). Laut Guide: Start NPC \"Innkeeper Vizzie\" in Winterspring bei 61.36, 38.83; Abgabe \"Sebelia\" in Mount Hyjal bei 70.87, 51.55."
+},
+{
+"id": "93406",
+"prompt": "Quest 93406 \"Unfrozen Deliveries\" (Level 56, Horde). Laut Guide: Start NPC \"Innkeeper Vizzie\" in Winterspring bei 61.36, 38.83; Abgabe \"Innkeeper Vizzie\" in Winterspring bei 61.36, 38.83."
+},
+{
+"id": "96296",
+"prompt": "Quest 96296 \"Fetid Corruption\" (Level 58, Horde). Laut Guide: Start Objekt \"Corrupted Growth\" in Mount Hyjal bei 48.54, 56.33; Abgabe \"Phoebe Highfeather\" in Mount Hyjal bei 54.48, 63.91."
+},
+{
+"id": "96830",
+"prompt": "Quest 96830 \"Farsight Guided\" (Level 57, Horde). Laut Guide: Start NPC \"Thark Gorax\" in Mount Hyjal bei 79.94, 70.69; Abgabe \"Ortak Lomgok\" in Mount Hyjal bei 12.93, 52.85."
+},
+{
+"id": "96998",
+"prompt": "Quest 96998 \"Tribal Colors\" (Level 58, Horde). Laut Guide: Start Objekt \"Troll Remains\" in Mount Hyjal bei 61.6, 41.49; Abgabe \"Zet'gan\" in Mount Hyjal bei 13.82, 54.75."
+},
+{
+"id": "97403",
+"prompt": "Quest 97403 \"Two-Headed Ravagers\" (Level 59, Horde). Laut Guide: Start NPC \"Rilan Howard\" in Winterspring bei 58.26, 12.87; Abgabe \"Rilan Howard\" in Winterspring bei 58.26, 12.87."
+},
+{
+"id": "92016",
+"prompt": "Quest 92016 \"Rootwork\" (Level 60, Horde). Laut Guide: Start NPC \"Marn Euhorn\" in Mount Hyjal bei 68.3, 46.71; Abgabe \"Marn Euhorn\" in Mount Hyjal bei 68.3, 46.71."
+},
+{
+"id": "92960",
+"prompt": "Quest 92960 \"Siphoned Ephemeral Essence\" (Level 59, Horde). Laut Guide: Start NPC \"Elaena Moonwhisper\" in Mount Hyjal bei 43.77, 32.24; Abgabe \"Elaena Moonwhisper\" in Mount Hyjal bei 43.77, 32.24."
+},
+{
+"id": "93127",
+"prompt": "Quest 93127 \"Summit Sentries\" (Level 60, Horde). Laut Guide: Start NPC \"Tiala Whitemane\" in Mount Hyjal bei 68.85, 50.6; Abgabe \"Tiala Whitemane\" in Mount Hyjal bei 68.85, 50.6."
+},
+{
+"id": "93407",
+"prompt": "Quest 93407 \"A Thorn in the Paw\" (Level 60, Horde). Laut Guide: Start NPC \"Tiala Whitemane\" in Mount Hyjal bei 68.85, 50.6; Abgabe \"Tiala Whitemane\" in Mount Hyjal bei 68.85, 50.6."
+},
+{
+"id": "93547",
+"prompt": "Quest 93547 \"A Thorny Solution\" (Level 60, Horde). Laut Guide: Start NPC \"Tiala Whitemane\" in Mount Hyjal bei 68.85, 50.6; Abgabe \"Tiala Whitemane\" in Mount Hyjal bei 68.85, 50.6."
+},
+{
+"id": "96302",
+"prompt": "Quest 96302 \"Arch Absolution\" (Level 60, Horde). Laut Guide: Start NPC \"Marn Euhorn\" in Mount Hyjal bei 68.3, 46.71; Abgabe \"Marn Euhorn\" in Mount Hyjal bei 68.3, 46.71."
+},
+{
+"id": "96959",
+"prompt": "Quest 96959 \"Blademaster's Bonfires\" (Level 59, Horde). Laut Guide: Start NPC \"Yashiro\" in Mount Hyjal bei 49.33, 32.63; Abgabe \"Yashiro\" in Mount Hyjal bei 49.33, 32.63."
+},
+{
+"id": "97009",
+"prompt": "Quest 97009 \"Maerion's Misery\" (Level 59, Horde). Laut Guide: Start NPC \"Maerion Thaelemaches\" in Mount Hyjal bei 63.41, 26.1; Abgabe \"Maerion Thaelemaches\" in Mount Hyjal bei 63.41, 26.1."
+},
+{
+"id": "97010",
+"prompt": "Quest 97010 \"Blind Vengeance\" (Level 59, Horde). Laut Guide: Start NPC \"Maerion Thaelemaches\" in Mount Hyjal bei 63.41, 26.1; Abgabe \"Maerion Thaelemaches\" in Mount Hyjal bei 63.41, 26.1."
+}
+]
+}
