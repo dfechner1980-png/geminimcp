@@ -1,0 +1,12 @@
+services:
+  gemini-mcp:
+    build: .
+    image: gemini-mcp:latest
+    container_name: gemini-mcp
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    environment:
+      GEMINI_API_KEY: "HIER_DEIN_GEMINI_SCHLUESSEL"
+      MCP_TOKEN: "HIER_EIN_LANGES_ZUFALLSTOKEN"
+      GEMINI_MODEL: "gemini-flash-latest"
