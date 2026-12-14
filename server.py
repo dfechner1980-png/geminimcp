@@ -172,13 +172,28 @@ async def gemini_extract(urls: list[str], task: str, output_format: str = "json"
     fmt = ("Antworte ausschließlich mit gültigem JSON, ohne Markdown-Codeblock und ohne Erklärtext."
            if output_format == "json" else "Antworte knapp und sachlich.")
     pages = await asyncio.gather(*[_fetch(u) for u in urls])
-    body = "\n\n".join(f"=== Seite {i + 1}: {u}\nTitel: {t}\n{txt}" for i, (u, (t, txt)) in enumerate(zip(urls, pages)))
-    prompt = (f"Aufgabe: {task}\n\nNutze nur Informationen aus den folgenden Seiteninhalten"
-              + (" (und bei Bedarf Google-Suche)" if allow_search else "")
-              + f". Fehlt etwas, setze null statt zu raten. {fmt}\n\n{body}")
-    text, src = await _ask(prompt, False, allow_search)
-    src = [({"url": u, "title": t, "chars": len(txt)} if not txt.startswith("[Seite nicht abrufbar")
-            else {"url": u, "fetch_error": txt[1:-1]}) for u, (t, txt) in zip(urls, pages)] + src
+    ok = [(u, t, txt) for u, (t, txt) in zip(urls, pages) if not txt.startswith("[Seite nicht abrufbar")]
+    blocked = [u for u, (t, txt) in zip(urls, pages) if txt.startswith("[Seite nicht abrufbar")]
+    body = "\n\n".join(f"=== Seite: {u}\nTitel: {t}\n{txt}" for u, t, txt in ok)
+    rule = f"Fehlt etwas, setze null statt zu raten. {fmt}"
+    src = [{"url": u, "title": t, "chars": len(txt), "via": "server"} for u, t, txt in ok]
+    text = None
+    if blocked:
+        # Seiten, die den Server sperren (z. B. 403): Gemini holt sie selbst über URL-Context
+        p = (f"Aufgabe: {task}\n\nLies diese Webseiten selbst:\n" + "\n".join(blocked)
+             + (f"\n\nZusätzlich liegen diese Seiteninhalte vor:\n\n{body}" if body else "")
+             + f"\n\nNutze nur Informationen aus diesen Seiten. {rule}")
+        text, s2 = await _ask(p, True, allow_search)
+        if text.startswith("Gemini-Fehler"):
+            src += [{"url": u, "fetch_error": "vom Server gesperrt, URL-Context fehlgeschlagen"} for u in blocked]
+            text = None if body else text
+        else:
+            src += [{"url": u, "via": "gemini-url-context"} for u in blocked] + s2
+    if text is None:
+        p = (f"Aufgabe: {task}\n\nNutze nur Informationen aus den folgenden Seiteninhalten"
+             + (" (und bei Bedarf Google-Suche)" if allow_search else "") + f". {rule}\n\n{body}")
+        text, s2 = await _ask(p, False, allow_search)
+        src += s2
     if output_format == "json":
         t = text.strip()
         if t.startswith("```"):
